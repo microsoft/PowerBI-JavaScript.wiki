@@ -1,6 +1,8 @@
 # Understanding the embed process
 What actually happens when you call `powerbi.embed(element, embedConfig);`?
 
+![The Embed Process](https://raw.githubusercontent.com/wiki/microsoft/powerbi-javascript/images/TheEmbedProcess.png)
+
 1. Determine if we are embedding on an element which is contains embedded content.
 
 	If the content already embedded is of the same type, we can re-use the existing iframe and simply send a new load command to it rather than reloading the entire contents of the iframe which is much slower since there is significant amount of JavaScript to download.
@@ -16,4 +18,4 @@ What actually happens when you call `powerbi.embed(element, embedConfig);`?
 
 3. Call `embed.load` which will take the normalized load configuration which sends the loadConfiguration object (which is a subset of the embedConfiguration) to the iframe via window.postMessage.
 
-4. Send window.postMessage 
+4. Send window.postMessage
