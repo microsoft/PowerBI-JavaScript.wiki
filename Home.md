@@ -11,3 +11,18 @@ Reports:
 - [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Settings)
 - [Page Navigation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Page-Navigation)
 - [Filters](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters)
+
+## Related Links
+Dependent Repositories:
+- [window-post-message-proxy](https://github.com/Microsoft/window-post-message-proxy)
+- [http-post-message](https://github.com/Microsoft/http-post-message)
+- [powerbi-models](https://github.com/Microsoft/powerbi-models)
+- [powerbi-router](https://github.com/Microsoft/powerbi-router)
+
+Framework Extensions:
+- [angular-powerbi](https://github.com/Microsoft/powerbi-angular)
+- [ember-powerbi](https://github.com/Microsoft/powerbi-ember) (Includes Sample Application)
+- [jquery-powerbi](https://github.com/Microsoft/powerbi-jquery)
+
+Samples:
+- [powerbi-angular-client](https://github.com/Azure-Samples/powerbi-angular-client)
