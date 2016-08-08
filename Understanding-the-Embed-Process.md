@@ -1,4 +1,3 @@
-# Understanding the embed process
 What actually happens when you call `powerbi.embed(element, embedConfig);`?
 
 ![The Embed Process](https://raw.githubusercontent.com/wiki/microsoft/powerbi-javascript/images/TheEmbedProcess.png)
