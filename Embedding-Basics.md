@@ -68,3 +68,18 @@ var report = powerbi.embed($reportContainer.get(0), embedConfiguration);
 > Note: You can still choose to supply a SaaS access token (issued by AAD instead of your own service) in the embed configuration. This allows you to have apps that embed reports using SaaS and PaaS authentication.
 
 > Also, notice how the embed experience across both SaaS and PaaS is nearly identical except for how you specify the access token.
+
+## Setting the size of embedded components
+The report will automatically be embedded based on the size of it's container.
+To override the default size of the embeds simply add a CSS class attribute or inline styles for width & height.
+
+## Launch an embedded report in fullscreen mode
+(Assumes element with id `myReport` already contained embedded report)
+
+```javascript
+var element = document.getElementById('#myReport');
+var report = powerbi.get(element);
+
+report.fullscreen();
+```
+
