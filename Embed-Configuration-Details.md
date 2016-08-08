@@ -1,4 +1,3 @@
-# Embed configuration and other options
 The embed configuration is an object that describes what and how to embed.  It's full signature is:
 ```
 export interface IEmbedConfiguration {
