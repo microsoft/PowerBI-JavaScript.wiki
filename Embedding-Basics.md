@@ -1,4 +1,3 @@
-# Embedding
 Power BI reports can now be embedded into your own applications.  There are two different authentication methods for embedding.  Both use access tokens, but tokens used for PaaS method is issued by your own service and is specific to a report, while the tokens used for SaaS are issued by Azure Active Directory and are specific to a user.
 
 ## PaaS (Platform as a Service)
