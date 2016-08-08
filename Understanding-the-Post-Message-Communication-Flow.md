@@ -15,7 +15,7 @@ Examples:
 - Getting pages on a report: `GET /report/pages`
 - Getting visuals on a page: `GET /report/pages/ReportSection/visuals`
 
-// TODO: Include sequence diagram with requests flow and possible returns
+![Sequence Diagram](https://raw.githubusercontent.com/wiki/microsoft/powerbi-javascript/images/CommunicationFlow.png)
 
 There is more complexity in understanding the communication flow when the requests are state changing operations such as changing pages or setting filters.  These operations can be initiated programmatically by the SDK or manually by the user and in order to have a constent way of dealing with this in code the API's are asynchronous.
 
