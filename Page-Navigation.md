@@ -18,6 +18,7 @@ This process of first retrieving pages and then calling setActive on a page inst
 const page = report.page('ReportSection1');
 page.setActive();
 ```
+> Keep in mind that because this page was manually created there is not a guarantee it exists in the report and the request to change pages could fail.
 
 ## Keeping your application in sync with the report
 When building a custom page navigation control it will be required to keep this updated with the state of the report.
