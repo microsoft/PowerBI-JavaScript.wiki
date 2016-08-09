@@ -11,7 +11,7 @@ export interface IEmbedConfiguration {
     filters?: (models.IBasicFilter | models.IAdvancedFilter)[];
 }
 ```
-This object is used when calling `powerbi.embed(element, embedConfiguration)` because it is a superset of the load configuration properties, it is re-used as the load configuration later in the process.
+This object is used when calling `powerbi.embed(element, embedConfiguration)`. The type is needed to know what type of embed to instantiate and the embedUrl is needed to set src of the iframe.  It is a superset of the load configuration properties and re-used as the load configuration later in the process.
 
 ```
 export interface ILoadConfiguration {
