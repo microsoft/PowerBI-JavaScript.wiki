@@ -27,3 +27,14 @@ Framework Extensions:
 
 Samples:
 - [powerbi-angular-client](https://github.com/Azure-Samples/powerbi-angular-client)
+- [powerbi-dotnet-server-aspnet-web-api](https://github.com/Azure-Samples/powerbi-dotnet-server-aspnet-web-api)
+- [powerbi-node-cli](https://github.com/Microsoft/PowerBI-Node)
+  Node CLI to create workspaces, import pbix, update connection strings, generate tokens, etc.
+- [powerbi-csharp-cli](https://github.com/Azure-Samples/power-bi-embedded-integrate-report-into-web-app/tree/master/ProvisionSample)
+  Console app CLI to create worksapces, import pbix, update connection strings, generate tokens, etc.
+
+CLI Tools:
+- [azure-arm-powerbiembedded](https://www.npmjs.com/package/azure-arm-powerbiembedded)
+  Node CLI to manage Power BI Azure resources: create workspace collections, get access tokens, regenerate tokens, etc.
+- [azure-powershell](https://github.com/Azure/azure-powershell)
+  PowerShell CLI to manage Power BI Azure resources: create workspace collections, get access tokens, regenerate tokens, etc.
