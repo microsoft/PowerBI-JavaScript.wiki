@@ -40,3 +40,6 @@ CLI Tools for managing Power BI Embedded Resources:<br />(create workspaces, upl
 - [powerbi-node-cli](https://github.com/Microsoft/PowerBI-Node)
 - [powerbi-csharp-cli](https://github.com/Azure-Samples/power-bi-embedded-integrate-report-into-web-app/tree/master/ProvisionSample)
 
+Help us Improve Power BI:
+- [Power BI UserVoice](https://ideas.powerbi.com)
+- [StackOverflow powerbi-embedded](http://stackoverflow.com/questions/tagged/powerbi-embedded)
