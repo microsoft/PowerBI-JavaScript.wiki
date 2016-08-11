@@ -12,6 +12,7 @@ Reports:
 - [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Settings)
 - [Page Navigation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Page-Navigation)
 - [Filters](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters)
+- [Data Selection](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Data-Selection)
 
 ## Related Links
 Dependent Repositories:
