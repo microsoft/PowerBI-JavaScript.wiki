@@ -34,7 +34,7 @@ Samples:
 - [Asp.Net MVC sample](https://github.com/Azure-Samples/power-bi-embedded-integrate-report-into-web-app/tree/master/EmbedSample)
 
 Sample REST API for embedding reports:
-- [http://powerbipaasapi.azurewebsites.net/](http://powerbipaasapi.azurewebsites.net/)
+- [https://powerbiembedapi.azurewebsites.net/](https://powerbiembedapi.azurewebsites.net/)
 
 CLI Tools for Managing Azure Resources:<br />(create workspace collections, get access tokens, regenerate tokens, etc)
 - [azure-cli](https://www.npmjs.com/package/azure-cli)
