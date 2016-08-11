@@ -31,6 +31,7 @@ Framework Extensions:
 Samples:
 - [powerbi-angular-client](https://github.com/Azure-Samples/powerbi-angular-client)
 - [powerbi-dotnet-server-aspnet-web-api](https://github.com/Azure-Samples/powerbi-dotnet-server-aspnet-web-api)
+- [Asp.Net MVC sample](https://github.com/Azure-Samples/power-bi-embedded-integrate-report-into-web-app/tree/master/EmbedSample)
 
 Sample REST API for embedding reports:
 - [http://powerbipaasapi.azurewebsites.net/](http://powerbipaasapi.azurewebsites.net/)
