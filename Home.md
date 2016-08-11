@@ -15,6 +15,8 @@ Reports:
 - [Data Selection](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Data-Selection)
 
 ## Related Links
+- [Azure Documentation](https://azure.microsoft.com/en-us/documentation/services/power-bi-embedded/)
+
 Dependent Repositories:
 - [window-post-message-proxy](https://github.com/Microsoft/window-post-message-proxy)
 - [http-post-message](https://github.com/Microsoft/http-post-message)
