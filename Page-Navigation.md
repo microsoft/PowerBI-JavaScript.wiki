@@ -22,7 +22,7 @@ page.setActive();
 
 ## Keeping your application in sync with the report
 When building a custom page navigation control it will be required to keep this updated with the state of the report.
-You can do this by add an event handler for the `pageChanged` event as shown below:
+You can do this by adding an event handler for the `pageChanged` event as shown below:
 
 ```javascript
 report.on('pageChanged', event => {
