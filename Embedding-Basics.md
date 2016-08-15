@@ -48,7 +48,7 @@ Provide embed configuration using attributes (notice access token does not need 
 ```html
 <div
 	powerbi-type="report"
-        powerbi-report-id="5dac7a4a-4452-46b3-99f6-a25915e0fe55"
+	powerbi-report-id="5dac7a4a-4452-46b3-99f6-a25915e0fe55"
 	powerbi-embed-url="https://embedded.powerbi.com/appTokenReportEmbed"
 ></div>
 ```
