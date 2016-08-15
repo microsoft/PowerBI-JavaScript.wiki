@@ -35,7 +35,7 @@ var report = powerbi.embed($reportContainer.get(0), embedConfiguration);
 ## SaaS (Software as a Service)
 When using SaaS model the tokens issued are for a specific user who can view many different reports. This means you can add this as a global token reused for all embedded visuals as shown below:
 
-It is not required, but you can assign global token on instane of Power BI service which will be used as a fallback if a token isn't provided for the specific instance.
+It is not required, but you can assign a global access token on an instance of the Power BI service which will be used as a fallback if a local token isn't provided.
 
 ```html
 <script>
