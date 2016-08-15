@@ -33,6 +33,10 @@ Samples:
 - [powerbi-dotnet-server-aspnet-web-api](https://github.com/Azure-Samples/powerbi-dotnet-server-aspnet-web-api)
 - [Asp.Net MVC sample](https://github.com/Azure-Samples/power-bi-embedded-integrate-report-into-web-app/tree/master/EmbedSample)
 
+Live Demos:
+- [Angular](powerbiangular.azurewebsites.net/dist)
+- [Ember](https://microsoft.github.io/PowerBI-Ember)
+
 Sample REST API for embedding reports:
 - [https://powerbiembedapi.azurewebsites.net/](https://powerbiembedapi.azurewebsites.net/)
 
