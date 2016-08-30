@@ -1,4 +1,4 @@
-As you may have read from the [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details) page, you can apply additional filters when loading a report.  You can also change filters dynamically which allows you to create your own custom filter pane which can match the brand of your application or automatically apply filters on some other context of your application to help show the user the correct visual/information.
+As you may have read from the [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details) page, you can apply additional filters when loading a report.  You can also change filters dynamically. This allows you to create your own custom filter pane to match the brand of your application, and to automatically apply filters on some other context of your application to help show the user the correct visual/information.
 
 Retrieving filters:
 ```javascript
@@ -20,7 +20,7 @@ report.setFilters([filter])
 ```
 
 ## Keeping your application in sync with the report
-When building a custom filter pane control it will be required to keep this updated with the state of the report.
+When building a custom filter pane control you must keep the pane updated with the state of the report.
 You can do this by adding an event handler for the `filtersApplied` event as shown below:
 
 ```javascript
@@ -41,7 +41,7 @@ As you may have read in [Understanding the Object Hierarchy](https://github.com/
 It's important to understand that all of these filters are independent and adding or removing to one level does not implicitly change another.
 
 # <a name="contructingfilters">Constructing Filters</a>
-Filters are just javascript objects which have a special set of properties.  There are two types of filters: Basic and Advanced which match the types of filters you can create through the filter pane.  There are corresponding interfaces `IBasicFilter` and `IAdvancedFilter` which describe their required properties. These interfaces come from the [powerbi-models](https://github.com/Microsoft/powerbi-models) repo where you can see more details.
+Filters are just javascript objects that have a special set of properties.  There are two types of filters, Basic and Advanced, which match the types of filters you can create through the filter pane.  There are corresponding interfaces `IBasicFilter` and `IAdvancedFilter` that describe their required properties. These interfaces come from the [powerbi-models](https://github.com/Microsoft/powerbi-models) repo where you can see more details.
 
 Sample of filters:
 ```typescript
@@ -79,11 +79,11 @@ const advancedFilter: pbi.models.IAdvancedFilter = {
 
 ## Differences between the types of filters
 - Basic filters have a single operator with 1 or more values
-- Advanced filters have a logical operator and accept 1 or 2 conditions which have their own operator and value.
+- Advanced filters have a logical operator and accept 1 or 2 conditions that have their own operator and value.
 
-There are two constructor functions `pbi.models.BasicFilter` and `pbi.models.AdvancedFilter` which help with the creation of these objects.
+There are two constructor functions, `pbi.models.BasicFilter` and `pbi.models.AdvancedFilter`, which help with the creation of these objects.
 
-> Note: If you are creating an AdvancedFilter with only a single condition then the `logicalOperator` should be set to `"And"`.  This reason is that the logical operator is ignored when being parsed by Power BI since there is only one condition and when it is serialized it will default to `"And"` and this ensures the filters returned when calling `getFilters` match the ones you set using `setFilters`.  The `AdvancedFilter` helper method will help ensure you follow this practice.
+> Note: If you are creating an AdvancedFilter with only a single condition then the `logicalOperator` should be set to `"And"`.  The reason is that the logical operator is ignored when being parsed by Power BI because there is only one condition and when it is serialized it will default to `"And"`. This ensures the filters returned when calling `getFilters` match the ones you set using `setFilters`.  The `AdvancedFilter` helper method will help ensure you follow this practice.
 
 ```typescript
 const advancedFilter = new pbi.models.AdvancedFilter({
