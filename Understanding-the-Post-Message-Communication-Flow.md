@@ -1,4 +1,4 @@
-Although `powerbi-client` is bundled as a single script for ease of use there are 4 other dependent libraries which enable familiar Promise-based programming style for communication across windows.
+Although `powerbi-client` is bundled as a single script for ease of use, there are 4 other dependent libraries that enable familiar Promise-based programming style for communication across windows.
 
 1. [window-post-message-proxy](https://github.com/Microsoft/window-post-message-proxy)
 2. [http-post-message](https://github.com/Microsoft/http-post-message)
