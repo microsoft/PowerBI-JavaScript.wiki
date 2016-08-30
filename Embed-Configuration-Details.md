@@ -1,4 +1,4 @@
-The embed configuration is an object that describes what and how to embed.  It's full signature is:
+The embed configuration is an object that describes what and how to embed.  Its full signature is:
 ```
 export interface IEmbedConfiguration {
     type?: string;
@@ -11,7 +11,7 @@ export interface IEmbedConfiguration {
     filters?: (models.IBasicFilter | models.IAdvancedFilter)[];
 }
 ```
-This object is used when calling `powerbi.embed(element, embedConfiguration)`. The type is needed to know what type of embed to instantiate and the embedUrl is needed to set src of the iframe.  It is a superset of the load configuration properties and re-used as the load configuration later in the process.
+This object is used when calling `powerbi.embed(element, embedConfiguration)`. The type is needed to know what type of embed to instantiate and the embedUrl is needed to set the source of the iframe.  It is a superset of the load configuration properties and re-used as the load configuration later in the process.
 
 ```
 export interface ILoadConfiguration {
@@ -23,13 +23,13 @@ export interface ILoadConfiguration {
 }
 ```
 
-When embedding the minimum requirements are to have a type, embedUrl, accessToken and id.  These can be specified in the embed configuration object as shown above or as attributes on the element which is why these properties are optional here.
+When embedding, the minimum requirements are to have a type, embedUrl, accessToken and id.  These can be specified in the embed configuration object as shown above or as attributes on the element which is why these properties are optional here.
 
-The are extra properties `settings`, `pageName`, and `filters`.
+There are additional properties `settings`, `pageName`, and `filters`.
 
 ### Settings
 
-All settings can be provided as attributes prefixed with `powerbi-settings-` on the containing html element.
+All settings can be provided as attributes prefixed with `powerbi-settings-` on the containing HTML element.
 
 1. **Filter Pane**
 
@@ -78,7 +78,7 @@ By default the report will load the first page; however, this can be overwritten
 	```
 
 2. **Pre-applied Filters**
-By default the report will load with the filters which are saved to the report; however, you can programmatically apply additional filters by setting the filters property.
+By default the report will load with the filters that are saved to the report; however, you can programmatically apply additional filters by setting the filters property.
 
 	```javascript
 	var embedConfig = {
