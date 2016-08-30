@@ -14,10 +14,10 @@ powerbi.init();
 ```
 This will search for elements with the `powerbi-embed-url` attribute and attempt to embed within them using the attribute data.
 
-## Get a reference to an existing Power BI component given the containing element.
+## Get a reference to an existing Power BI component given the containing element
 `var report = powerbi.get(element);`
 
-## Find the embed instance by unique id or name.
+## Find the embed instance by unique id or name
 `var report = powerbi.find('customReportName');`
 
 ## Reset an element
