@@ -1,9 +1,9 @@
-Power BI reports can now be embedded into your own applications.  There are two different authentication methods for embedding.  Both use access tokens, but tokens used for PaaS method are issued by your own service and are specific to a report, while the tokens used for SaaS are issued by Azure Active Directory and are specific to a user.
+Power BI reports can now be embedded into your own applications.  There are two different authentication methods for embedding.  Both use access tokens, but tokens used for the PaaS model are issued by your own service and are specific to a report, while the tokens used for SaaS are issued by Azure Active Directory (AAD) and are specific to a user.
 
 ## PaaS (Platform as a Service)
-When using PaaS model, the tokens issued are for a specific report or tile and the token should be associated with the embed url on the same element to ensure each has a unique token. This allows embedding multiple reports using the same service instance.
+When using the PaaS model, the tokens issued are for a specific report or tile, and the token should be associated with the embed URL on the same element to ensure each has a unique token. This allows embedding multiple reports using the same service instance.
 
-Provide embed configuration using attributes:
+Provide an embed configuration using attributes:
 
 ```html
 <div
@@ -33,7 +33,7 @@ var report = powerbi.embed($reportContainer.get(0), embedConfiguration);
 > Notice how the attributes and embed configuration hold the same data, just provided to the service in different ways.
 
 ## SaaS (Software as a Service)
-When using SaaS model the tokens issued are for a specific user who can view many different reports. This means you can add this as a global token reused for all embedded visuals as shown below:
+When using the SaaS model the tokens issued are for a specific user who can view many different reports. This means you can add this as a global token reused for all embedded visuals as shown below.
 
 It is not required, but you can assign a global access token on an instance of the Power BI service which will be used as a fallback if a local token isn't provided.
 
@@ -43,7 +43,7 @@ It is not required, but you can assign a global access token on an instance of t
 </script>
 ```
 
-Provide embed configuration using attributes (notice access token does not need to be supplied because it will fallback to use the global token)
+Provide embed configuration using attributes (notice that the access token does not need to be supplied because it will fall back to using the global token):
 
 ```html
 <div
@@ -69,12 +69,12 @@ var report = powerbi.embed($reportContainer.get(0), embedConfiguration);
 
 > Also, notice how the embed experience across both SaaS and PaaS is nearly identical except for how you specify the access token.
 
-## Setting the size of embedded components
-The report will automatically be embedded based on the size of it's container.
+## Set the size of embedded components
+The report will automatically be embedded based on the size of its container.
 To override the default size of the embeds simply add a CSS class attribute or inline styles for width & height.
 
 ## Launch an embedded report in fullscreen mode
-(Assumes element with id `myReport` already contained embedded report)
+(Assumes element with ID `myReport` already contains an embedded report)
 
 ```javascript
 var element = document.getElementById('#myReport');
