@@ -74,7 +74,7 @@ The report will automatically be embedded based on the size of its container.
 To override the default size of the embeds simply add a CSS class attribute or inline styles for width & height.
 
 ## Launch an embedded report in fullscreen mode
-The code below assumes element with ID `myReport` already contains an embedded report:
+The code below assumes element with id `myReport` already contains an embedded report:
 
 ```javascript
 var element = document.getElementById('#myReport');
