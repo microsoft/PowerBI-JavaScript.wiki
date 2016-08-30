@@ -9,9 +9,7 @@ Check out those repositories for individual descriptions and example usage.
 
 In summary, we simulate HTTP protocol over window.postMessage.
 This makes reasoning about message structure intuitive for web developers instead of being another arbitrary protocol.
-This also makes understanding the flow just like any other client server relationship.
-
-Examples:
+This also makes understanding the flow just like any other client server relationship. Examples include:
 - Getting pages on a report: `GET /report/pages`
 - Getting visuals on a page: `GET /report/pages/ReportSection/visuals`
 
