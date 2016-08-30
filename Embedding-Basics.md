@@ -1,7 +1,7 @@
 Power BI reports can now be embedded into your own applications.  There are two different authentication methods for embedding.  Both use access tokens, but tokens used for the PaaS model are issued by your own service and are specific to a report, while the tokens used for SaaS are issued by Azure Active Directory (AAD) and are specific to a user.
 
-## PaaS (Platform as a Service)
-When using the PaaS model, the tokens issued are for a specific report or tile, and the token should be associated with the embed URL on the same element to ensure each has a unique token. This allows embedding multiple reports using the same service instance.
+## Power BI Embedded (Azure)
+When using Power BI Embedded, the tokens issued are for a specific report, and the token should be associated with the embed URL on the same element to ensure each has a unique token. This allows embedding multiple reports using the same service instance.
 
 Provide an embed configuration using attributes:
 
@@ -32,8 +32,8 @@ var report = powerbi.embed($reportContainer.get(0), embedConfiguration);
 
 > Notice how the attributes and embed configuration hold the same data, just provided to the service in different ways.
 
-## SaaS (Software as a Service)
-When using the SaaS model the tokens issued are for a specific user who can view many different reports. This means you can add this as a global token reused for all embedded visuals as shown below.
+## PowerBI.com
+When using PowerBI.com the tokens issued are for a specific user who can view many different reports. This means you can add this as a global token reused for all embedded visuals as shown below.
 
 It is not required, but you can assign a global access token on an instance of the Power BI service which will be used as a fallback if a local token isn't provided.
 
@@ -65,9 +65,9 @@ var $reportContainer = $('#reportContainer');
 var report = powerbi.embed($reportContainer.get(0), embedConfiguration);
 ```
 
-> Note: You can still choose to supply a SaaS access token (issued by AAD instead of your own service) in the embed configuration. This allows you to have apps that embed reports using SaaS and PaaS authentication.
+> Note: You can still choose to supply a AAD access token (instead of one issued from your own service) in the embed configuration. This allows you to have apps that embed reports using both authentication methods.
 
-> Also, notice how the embed experience across both SaaS and PaaS is nearly identical except for how you specify the access token.
+> Also, notice how the embed experience across both services is nearly identical except for how you specify the access token.
 
 ## Set the size of embedded components
 The report will automatically be embedded based on the size of its container.
