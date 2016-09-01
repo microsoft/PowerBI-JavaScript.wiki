@@ -49,7 +49,7 @@ Provide embed configuration using attributes (notice that the access token does 
 <div
 	powerbi-type="report"
 	powerbi-report-id="5dac7a4a-4452-46b3-99f6-a25915e0fe55"
-	powerbi-embed-url="https://embedded.powerbi.com/appTokenReportEmbed"
+	powerbi-embed-url="https://app.powerbi.com/reportEmbed"
 ></div>
 ```
 
@@ -59,7 +59,7 @@ Embed using javascript:
 var embedConfiguration = {
 	type: 'report',
 	id: '5dac7a4a-4452-46b3-99f6-a25915e0fe55',
-	embedUrl: 'https://embedded.powerbi.com/appTokenReportEmbed'
+	embedUrl: 'https://app.powerbi.com/reportEmbed'
 };
 var $reportContainer = $('#reportContainer');
 var report = powerbi.embed($reportContainer.get(0), embedConfiguration);
