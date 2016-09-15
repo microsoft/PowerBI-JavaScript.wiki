@@ -41,6 +41,7 @@ Live Demos:
 
 Sample REST API for embedding reports:
 - [https://powerbiembedapi.azurewebsites.net/](https://powerbiembedapi.azurewebsites.net/)
+- [https://powerbiembedapinode.azurewebsites.net/](https://powerbiembedapinode.azurewebsites.net/)
 
 CLI Tools for Managing Azure Resources:<br />(create workspace collections, get access tokens, regenerate tokens, etc)
 - [azure-cli](https://www.npmjs.com/package/azure-cli)
