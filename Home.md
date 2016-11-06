@@ -1,11 +1,8 @@
 Welcome to the PowerBI-JavaScript wiki!
 
+Embed:
 - [Embedding Basics](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics)
-- [Understanding the Embed Process](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-Embed-Process)
 - [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details)
-- [Understanding the Post Message Communication Flow](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-Post-Message-Communication-Flow)
-- [Understanding the Object Hierarchy](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-object-hierarchy)
-- [Handling Events](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Handling-Events)
 - [Service Configuration](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Service-Details)
 
 Reports:
@@ -15,6 +12,14 @@ Reports:
 - [Print a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#print-a-report)
 - [Reload a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#reload-a-report)
 - [Open in Fullscreen](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#launch-an-embedded-report-in-fullscreen-mode)
+
+Events:
+- [Handling Events](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Handling-Events)
+
+Behind the scenes:
+- [Understanding the Post Message Communication Flow](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-Post-Message-Communication-Flow)
+- [Understanding the Object Hierarchy](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-object-hierarchy)
+- [Understanding the Embed Process](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-Embed-Process)
 
 ## Related Links
 - [Azure Documentation](https://azure.microsoft.com/en-us/documentation/services/power-bi-embedded/)
