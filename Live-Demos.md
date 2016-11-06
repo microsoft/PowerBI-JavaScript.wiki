@@ -1,3 +1,0 @@
-- [JavaScript](https://microsoft.github.io/PowerBI-JavaScript/demo/)
-- [Angular](http://azure-samples.github.io/powerbi-angular-client)
-- [Ember](https://microsoft.github.io/PowerBI-Ember)
