@@ -15,6 +15,7 @@ Reports:
 - [Filters](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters)
 - [Print a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Print-a-Report)
 - [Reload a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Reload-a-report)
+- [Open in Fullscreen](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#launch-an-embedded-report-in-fullscreen-mode)
 
 ## Related Links
 - [Azure Documentation](https://azure.microsoft.com/en-us/documentation/services/power-bi-embedded/)
