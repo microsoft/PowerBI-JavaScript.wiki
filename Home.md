@@ -6,13 +6,15 @@ Welcome to the PowerBI-JavaScript wiki!
 - [Understanding the Post Message Communication Flow](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-Post-Message-Communication-Flow)
 - [Understanding the Object Hierarchy](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-object-hierarchy)
 - [Handling Events](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Handling-Events)
+- [Handling Errors](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Error-Handling)
 - [Service Configuration](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Service-Details)
 
 Reports:
-- [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Settings)
+- [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
 - [Page Navigation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Page-Navigation)
 - [Filters](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters)
-- [Data Selection](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Data-Selection)
+- [Print a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Print-a-Report)
+- [Reload a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Reload-a-report)
 
 ## Related Links
 - [Azure Documentation](https://azure.microsoft.com/en-us/documentation/services/power-bi-embedded/)
