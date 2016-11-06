@@ -13,8 +13,8 @@ Reports:
 - [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
 - [Page Navigation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Page-Navigation)
 - [Filters](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters)
-- [Print a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Print-a-Report)
-- [Reload a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Reload-a-report)
+- [Print a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#print-a-report)
+- [Reload a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#reload-a-report)
 - [Open in Fullscreen](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#launch-an-embedded-report-in-fullscreen-mode)
 
 ## Related Links
