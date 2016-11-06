@@ -17,13 +17,21 @@ Reports
 
 ```
 pageChanged
-	newPage
-filtersApplied
+	newPage: Page
+
+filtersApplied (Not supported yet)
 	filters
-dataSelected (Coming soon)
-	filter
-	data (Array of points)
-	visual
+
+dataSelected
+	report: Report
+	page: Page
+	visual: Visual (Will be defined)
+	filters: IFilter[]
+	dataPoints: (Array of data points)
+		each point has:
+		1) **identity** array
+		2) **values** array (In Progress)
+	
 ```
 
 ### Example
