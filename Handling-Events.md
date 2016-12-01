@@ -38,10 +38,11 @@ dataSelected
 You must wait for the report to be fully loaded before you can send commands to it.  This is very similar to waiting for the DOM to be ready before attempting to take action on the elements. In order to do this you must listen for the loaded event and then issue new commands:
 
 ```typescript
-report.on('loaded', event => {
-	report.getPages()
-		.then(pages => {
-			this.reportPages = pages;
-		});
+report.on('loaded', function(event)
+{
+	report.getPages().then(function(pages)
+	{
+		this.reportPages = pages;
+	});
 });
 ```
