@@ -4,4 +4,4 @@ The embeds that the service tracks are all implementations of the abstract `Embe
 
 Within these top-level embed objects, there is a logical composition of other objects.  For example, reports have pages and pages have visuals; and each of these objects has different types of actions that can be performed on it.
 
-![UML Diagram](https://raw.githubusercontent.com/wiki/microsoft/powerbi-javascript/images/ObjectHierarchy.png)
+![UML Diagram](https://cloud.githubusercontent.com/assets/23071967/21133147/28e4358a-c120-11e6-92eb-957ad58b4350.png)
