@@ -22,7 +22,7 @@ Behind the scenes:
 - [Understanding the Embed Process](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-Embed-Process)
 
 ## New Live Demo
-[new JavaScript live demo is available.](https://microsoft.github.io/PowerBI-JavaScript/demo/)
+[New JavaScript live demo is available.](https://microsoft.github.io/PowerBI-JavaScript/demo/)
 ![image](https://cloud.githubusercontent.com/assets/23071967/21962282/c47ce608-db2a-11e6-84fe-aa827cb8384d.png)
 
 ## Related Links
