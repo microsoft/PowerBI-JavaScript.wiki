@@ -23,7 +23,7 @@ Behind the scenes:
 
 ## New Live Demo
 [New JavaScript live demo is available.](https://microsoft.github.io/PowerBI-JavaScript/demo/)
-![image](https://cloud.githubusercontent.com/assets/23071967/21962282/c47ce608-db2a-11e6-84fe-aa827cb8384d.png)
+![image](https://cloud.githubusercontent.com/assets/23071967/21962308/5cf80aac-db2b-11e6-8fd1-af342ab5f198.png)
 
 ## Related Links
 - [Azure Documentation](https://azure.microsoft.com/en-us/documentation/services/power-bi-embedded/)
