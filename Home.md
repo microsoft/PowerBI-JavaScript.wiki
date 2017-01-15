@@ -21,6 +21,10 @@ Behind the scenes:
 - [Understanding the Object Hierarchy](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-object-hierarchy)
 - [Understanding the Embed Process](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-Embed-Process)
 
+## New Live Demo
+[new JavaScript live demo is available.](https://microsoft.github.io/PowerBI-JavaScript/demo/)
+![image](https://cloud.githubusercontent.com/assets/23071967/21962272/6ad04924-db2a-11e6-927d-56a929dc2341.png)
+
 ## Related Links
 - [Azure Documentation](https://azure.microsoft.com/en-us/documentation/services/power-bi-embedded/)
 
