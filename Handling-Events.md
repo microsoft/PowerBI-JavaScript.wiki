@@ -16,6 +16,9 @@ error
 Reports
 
 ```
+rendered
+	Called when a report is fully rendered. For example, if all visuals are rendered on loading report or after user interaction.
+
 pageChanged
 	newPage: Page
 
