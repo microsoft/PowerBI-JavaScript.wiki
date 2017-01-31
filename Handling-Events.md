@@ -11,15 +11,20 @@ loaded
 	configuration
 error
 	this is the structure of the error object:
+
         interface IError {
            message: string; // A general message that describes the operation that failed (example: "Could not set page")
            detailedMessage?: string; // Detailed message that describes the error
            errorCode?: string;  //  Short message that describes the error
            technicalDetails?: ITechnicalDetails;
         }
+
         interface ITechnicalDetails {
            requestId?: string; // Id for debugging - should be provided when reporting a bug
         }
+       
+        Note, that only "message" property is required, other properties may be undefined.
+
 ```
 
 Reports
