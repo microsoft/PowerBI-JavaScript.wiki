@@ -10,7 +10,7 @@ All Embeds
 loaded
 	configuration
 error
-	this is the structure of the error object:
+	This is the structure of the error object:
 
         interface IError {
            message: string; // A general message that describes the operation that failed (example: "Could not set page")
