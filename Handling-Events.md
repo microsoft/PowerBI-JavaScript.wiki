@@ -10,7 +10,7 @@ All Embeds
 loaded
 	configuration
 error
-	this is the structure of the error object (These interfaces come from the [powerbi-nodels](https://github.com/Microsoft/powerbi-models) repo where you can see
+	this is the structure of the error object (These interfaces come from the [powerbi-models](https://github.com/Microsoft/powerbi-models) repo where you can see
         more details.
 
         interface IError {
