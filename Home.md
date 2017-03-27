@@ -11,6 +11,7 @@ Reports:
 - [Filters](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters)
 - [Print a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#print-a-report)
 - [Reload a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#reload-a-report)
+- [Refresh a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#refresh-a-report)
 - [Open in Fullscreen](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#launch-an-embedded-report-in-fullscreen-mode)
 
 Events:
