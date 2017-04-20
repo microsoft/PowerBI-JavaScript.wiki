@@ -7,6 +7,7 @@ Embed:
 
 Reports:
 - [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
+- [Update Embed Token](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Embed-Token)
 - [Page Navigation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Page-Navigation)
 - [Filters](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters)
 - [Print a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#print-a-report)
