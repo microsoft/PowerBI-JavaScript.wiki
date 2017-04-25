@@ -3,12 +3,14 @@ Power BI Embedded reports can now be created from a dataset in your own applicat
 ## Embed Token
 
 Relevant access token needed to create new report.
+
 Token should has the following scopes: "Dataset.Read Workspace.Report.Create".
+
 Find full article in [Microsoft Docs](https://docs.microsoft.com/en-us/azure/power-bi-embedded/power-bi-embedded-create-report-from-dataset)
 
 ## JavaScript to create a new blank report
 
-`
+    ```
     var embedCreateConfiguration = {
         accessToken: 'eyJ0eXAiO...Qron7qYpY9MI',
         embedUrl: 'https://embedded.powerbi.com/appTokenReportEmbed',
@@ -20,20 +22,20 @@ Find full article in [Microsoft Docs](https://docs.microsoft.com/en-us/azure/pow
 
     // Create report
     var report = powerbi.createReport(reportContainer, embedCreateConfiguration);
-`
+    ```
 
 ## Save new reports
 
 The report will not actually be created until you call the save as operation. This can be done from file menu or from JavaScript.
 
-`
+    ```
     var saveAsParameters = {
         name: "newReport"
     };
 
     // SaveAs report
     report.saveAs(saveAsParameters);
-`
+    ```
 
 ### Important
 
@@ -43,7 +45,7 @@ A new report is created only after save as is called. After you save, the canvas
 
 In order to interact with the new report you need to embed it in the same way the application embeds a regular report, meaning, a new token must be issued specifically for the new report and then call the embed method.
 
-`
+    ```
     var embedConfiguration = {
         accessToken: 'eyJ0eXAiO...Qron7qYpY9MJ',
         embedUrl: 'https://embedded.powerbi.com/appTokenReportEmbed',
@@ -55,7 +57,7 @@ In order to interact with the new report you need to embed it in the same way th
 
     // Embed report
     var report = powerbi.embed(reportContainer, embedConfiguration);
-`
+    ```
 
 ## Automate save and load of a new report using the "saved" event
 
