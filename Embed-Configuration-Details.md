@@ -15,17 +15,7 @@ export interface IEmbedConfiguration {
     viewMode?: models.ViewMode;
 }
 ```
-This object is used when calling `powerbi.embed(element, embedConfiguration)`. The type is needed to know what type of embed to instantiate and the embedUrl is needed to set the source of the iframe.  It is a superset of the load configuration properties and re-used as the load configuration later in the process.
-
-```
-export interface ILoadConfiguration {
-    accessToken: string;
-    id: string;
-    settings?: ISettings;
-    pageName?: string;
-    filters?: (IBasicFilter | IAdvancedFilter)[];
-}
-```
+This object is used when calling `powerbi.embed(element, embedConfiguration)`. The type is needed to know what type of embed to instantiate and the embedUrl is needed to set the source of the iframe.
 
 When embedding, the minimum requirements are to have a type, embedUrl, accessToken and id.  These can be specified in the embed configuration object as shown above or as attributes on the element which is why these properties are optional here.
 
