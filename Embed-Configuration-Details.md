@@ -92,7 +92,7 @@ By default the report will load with the filters that are saved to the report; h
 	```
 
 3. **Opening in Edit mode**
-By default the report will loaded in View mode. To open a report in Edit mode, pass viewMode parameter as View and give relevant permissions.
+By default the report will loaded in View mode. To open a report in Edit mode, pass viewMode parameter as Edit and give relevant permissions.
 
 	```javascript
 	var embedConfig = {
@@ -104,14 +104,19 @@ By default the report will loaded in View mode. To open a report in Edit mode, p
 #### viewMode possible values
 
 View - Opens report in View mode.
+
 Edit - Opens report in Edit mode.
 
 #### permissions possible values
 
 Read - Allows view report only.
+
 ReadWrite - Allows view, Edit and Save report.
+
 Copy - Allows Save a copy of a report using Save As.
+
 Create - Allows creating a new report.
+
 All - Allows everything.
 
 Note: permission passed in Load configuration works only if Embed Token acquired with relevant privileges.
@@ -125,7 +130,7 @@ You can use the following JavaScript to switch into view mode, if you are in edi
 	report.switchMode("view");
 	```
 
-You can use the following JavaScript to switch into view mode, if you are in edit mode
+You can use the following JavaScript to switch into edit mode, if you are in view mode
 
 	```javascript
 	// Switch to edit mode.
