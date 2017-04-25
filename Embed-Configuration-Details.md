@@ -8,7 +8,11 @@ export interface IEmbedConfiguration {
     accessToken?: string;
     settings?: models.ISettings;
     pageName?: string;
-    filters?: (models.IBasicFilter | models.IAdvancedFilter)[];
+    filters?: models.IFilter[];
+    pageView?: models.PageView;
+    datasetId?: string;
+    permissions?: models.Permissions;
+    viewMode?: models.ViewMode;
 }
 ```
 This object is used when calling `powerbi.embed(element, embedConfiguration)`. The type is needed to know what type of embed to instantiate and the embedUrl is needed to set the source of the iframe.  It is a superset of the load configuration properties and re-used as the load configuration later in the process.
@@ -87,3 +91,43 @@ By default the report will load with the filters that are saved to the report; h
 	};
 	```
 
+3. **Opening in Edit mode**
+By default the report will loaded in View mode. To open a report by Edit mode, pass viewMode parameter as View and give relevant permissions.
+
+	```javascript
+	var embedConfig = {
+	  ...
+	  permissions: models.Permissions.All
+	  viewMode: models.ViewMode.Edit
+	```
+
+#### viewMode possible values
+
+View - Opens report in View mode.
+Edit - Opens report in Edit mode.
+
+#### permissions possible values
+
+Read - Allows view report only.
+ReadWrite - Allows view, Edit and Save report.
+Copy - Allows Save a copy of a report using Save As.
+Create - Allows creating a new report.
+All - Allows everything.
+
+Note: permission passed in Load configuration works only if Embed Token acquired with relevant privileges.
+
+### Switching between View and Edit mode
+
+You can use the following JavaScript to switch into view mode, if you are in edit mode
+
+	```javascript
+	// Switch to view mode.
+	report.switchMode("view");
+	```
+
+You can use the following JavaScript to switch into view mode, if you are in edit mode
+
+	```javascript
+	// Switch to edit mode.
+	report.switchMode("edit");
+	```
