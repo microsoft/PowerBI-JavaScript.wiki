@@ -10,19 +10,19 @@ Find full article in [Microsoft Docs](https://docs.microsoft.com/en-us/azure/pow
 
 ## JavaScript to create a new blank report
 
-	```javascript
-    var embedCreateConfiguration = {
-        accessToken: 'eyJ0eXAiO...Qron7qYpY9MI',
-        embedUrl: 'https://embedded.powerbi.com/appTokenReportEmbed',
-        datasetId: '5dac7a4a-4452-46b3-99f6-a25915e0fe55',
-    };
+`
+var embedCreateConfiguration = {
+    accessToken: 'eyJ0eXAiO...Qron7qYpY9MI',
+    embedUrl: 'https://embedded.powerbi.com/appTokenReportEmbed',
+    datasetId: '5dac7a4a-4452-46b3-99f6-a25915e0fe55',
+};
 
-    // Grab the reference to the div HTML element that will host the report
-    var reportContainer = $('#reportContainer')[0];
+// Grab the reference to the div HTML element that will host the report
+var reportContainer = $('#reportContainer')[0];
 
-    // Create report
-    var report = powerbi.createReport(reportContainer, embedCreateConfiguration);
-	```
+// Create report
+var report = powerbi.createReport(reportContainer, embedCreateConfiguration);
+`
 
 ## Save new reports
 
