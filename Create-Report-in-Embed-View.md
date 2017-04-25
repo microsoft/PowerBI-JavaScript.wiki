@@ -10,7 +10,7 @@ Find full article in [Microsoft Docs](https://docs.microsoft.com/en-us/azure/pow
 
 ## JavaScript to create a new blank report
 
-    ```
+    ```javascript
     var embedCreateConfiguration = {
         accessToken: 'eyJ0eXAiO...Qron7qYpY9MI',
         embedUrl: 'https://embedded.powerbi.com/appTokenReportEmbed',
@@ -28,7 +28,7 @@ Find full article in [Microsoft Docs](https://docs.microsoft.com/en-us/azure/pow
 
 The report will not actually be created until you call the save as operation. This can be done from file menu or from JavaScript.
 
-    ```
+    ```javascript
     var saveAsParameters = {
         name: "newReport"
     };
@@ -45,7 +45,7 @@ A new report is created only after save as is called. After you save, the canvas
 
 In order to interact with the new report you need to embed it in the same way the application embeds a regular report, meaning, a new token must be issued specifically for the new report and then call the embed method.
 
-    ```
+    ```javascript
     var embedConfiguration = {
         accessToken: 'eyJ0eXAiO...Qron7qYpY9MJ',
         embedUrl: 'https://embedded.powerbi.com/appTokenReportEmbed',
