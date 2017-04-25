@@ -92,7 +92,7 @@ By default the report will load with the filters that are saved to the report; h
 	```
 
 3. **Opening in Edit mode**
-By default the report will loaded in View mode. To open a report by Edit mode, pass viewMode parameter as View and give relevant permissions.
+By default the report will loaded in View mode. To open a report in Edit mode, pass viewMode parameter as View and give relevant permissions.
 
 	```javascript
 	var embedConfig = {
