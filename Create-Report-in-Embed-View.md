@@ -28,14 +28,14 @@ var report = powerbi.createReport(reportContainer, embedCreateConfiguration);
 
 The report will not actually be created until you call the save as operation. This can be done from file menu or from JavaScript.
 
-    ```javascript
-    var saveAsParameters = {
-        name: "newReport"
-    };
+```javascript
+var saveAsParameters = {
+    name: "newReport"
+};
 
-    // SaveAs report
-    report.saveAs(saveAsParameters);
-    ```
+// SaveAs report
+report.saveAs(saveAsParameters);
+```
 
 ### Important
 
@@ -45,19 +45,19 @@ A new report is created only after save as is called. After you save, the canvas
 
 In order to interact with the new report you need to embed it in the same way the application embeds a regular report, meaning, a new token must be issued specifically for the new report and then call the embed method.
 
-    ```javascript
-    var embedConfiguration = {
-        accessToken: 'eyJ0eXAiO...Qron7qYpY9MJ',
-        embedUrl: 'https://embedded.powerbi.com/appTokenReportEmbed',
-        reportId: '5dac7a4a-4452-46b3-99f6-a25915e0fe54',
-    };
+```javascript
+var embedConfiguration = {
+    accessToken: 'eyJ0eXAiO...Qron7qYpY9MJ',
+    embedUrl: 'https://embedded.powerbi.com/appTokenReportEmbed',
+    reportId: '5dac7a4a-4452-46b3-99f6-a25915e0fe54',
+};
 
-    // Grab the reference to the div HTML element that will host the report
-    var reportContainer = $('#reportContainer')[0];
+// Grab the reference to the div HTML element that will host the report
+var reportContainer = $('#reportContainer')[0];
 
-    // Embed report
-    var report = powerbi.embed(reportContainer, embedConfiguration);
-    ```
+// Embed report
+var report = powerbi.embed(reportContainer, embedConfiguration);
+```
 
 ## Automate save and load of a new report using the "saved" event
 
