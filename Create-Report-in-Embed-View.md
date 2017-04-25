@@ -10,7 +10,7 @@ Find full article in [Microsoft Docs](https://docs.microsoft.com/en-us/azure/pow
 
 ## JavaScript to create a new blank report
 
-```
+```javascript
 var embedCreateConfiguration = {
     accessToken: 'eyJ0eXAiO...Qron7qYpY9MI',
     embedUrl: 'https://embedded.powerbi.com/appTokenReportEmbed',
