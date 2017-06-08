@@ -4,7 +4,7 @@ Power BI Embedded reports can now be created from a dataset in your own applicat
 
 Relevant access token needed to create new report.
 
-Token should has the following scopes: "Dataset.Read Workspace.Report.Create".
+Token should have the following scopes: "Dataset.Read Workspace.Report.Create".
 
 Find full article in [Microsoft Docs](https://docs.microsoft.com/en-us/azure/power-bi-embedded/power-bi-embedded-create-report-from-dataset)
 
