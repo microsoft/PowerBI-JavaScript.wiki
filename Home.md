@@ -28,8 +28,11 @@ Behind the scenes:
 [JavaScript live demo is available.](https://microsoft.github.io/PowerBI-JavaScript/demo/)
 ![image](https://cloud.githubusercontent.com/assets/23071967/21962308/5cf80aac-db2b-11e6-8fd1-af342ab5f198.png)
 
-## Related Links
+## Getting started
 - [Documentation - Using Embed Token](https://powerbi.microsoft.com/en-us/documentation/powerbi-developer-using-embed-token/)
+- [Visual Studio Embed Solutions](https://github.com/microsoft/powerbi-developer-samples)
+
+## Related Links
 
 Dependent Repositories:
 - [window-post-message-proxy](https://github.com/Microsoft/window-post-message-proxy)
@@ -44,7 +47,6 @@ Framework Extensions:
 
 Samples:
 - [powerbi-angular-client](https://github.com/Azure-Samples/powerbi-angular-client)
-- [powerbi-developer-samples](https://github.com/microsoft/powerbi-developer-samples)
 
 Live Demos:
 - [JavaScript](https://microsoft.github.io/PowerBI-JavaScript/demo/v2-demo/index.html)
