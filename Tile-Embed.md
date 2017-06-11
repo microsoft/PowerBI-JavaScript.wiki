@@ -4,11 +4,11 @@ Power BI tiles can now be embedded into your own applications.
 In order to embed a tile using javascript you will need to create an embed configuration and call powerbi.embed().
 Tile embed configuration has the following options:
 * type - must be 'tile'
-* accessToken - should be Embed Token if you are using Power BI Embedding and Power BI Access Token(Aad Token) if you are using PowerBI.com embedding
 * embedUrl - the embed url
 * id - the tile id
 * dashboardId - the id of the dashboard that contains the tile
-* tokenType - specifies the type of the token, Aad for Power BI Access Token  and Embed for Embed Token. by default this is set to Aad which means embedding by PowerBI.com
+* accessToken - Embed Token which allows View permissions on the tile.
+* tokenType - specifies the type of the token, Aad or Embed. More details in Embed Token section.
 * height - the height of the tile. by default this will be the iframe height
 * width - the width of the tile. by default this will be the iframe width
 
