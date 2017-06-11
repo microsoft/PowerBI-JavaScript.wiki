@@ -24,12 +24,12 @@ Behind the scenes:
 - [Understanding the Object Hierarchy](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-object-hierarchy)
 - [Understanding the Embed Process](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-Embed-Process)
 
-## New Live Demo
-[New JavaScript live demo is available.](https://microsoft.github.io/PowerBI-JavaScript/demo/)
+## Live Demo
+[JavaScript live demo is available.](https://microsoft.github.io/PowerBI-JavaScript/demo/)
 ![image](https://cloud.githubusercontent.com/assets/23071967/21962308/5cf80aac-db2b-11e6-8fd1-af342ab5f198.png)
 
 ## Related Links
-- [Azure Documentation](https://azure.microsoft.com/en-us/documentation/services/power-bi-embedded/)
+- [Documentation - Using Embed Token](https://powerbi.microsoft.com/en-us/documentation/powerbi-developer-using-embed-token/)
 
 Dependent Repositories:
 - [window-post-message-proxy](https://github.com/Microsoft/window-post-message-proxy)
@@ -44,26 +44,12 @@ Framework Extensions:
 
 Samples:
 - [powerbi-angular-client](https://github.com/Azure-Samples/powerbi-angular-client)
-- [powerbi-dotnet-server-aspnet-web-api](https://github.com/Azure-Samples/powerbi-dotnet-server-aspnet-web-api)
-- [powerbi-node-server-express](https://github.com/Azure-Samples/powerbi-node-server-express.git)
-- [Asp.Net MVC sample](https://github.com/Azure-Samples/power-bi-embedded-integrate-report-into-web-app/tree/master/EmbedSample)
+- [powerbi-developer-samples](https://github.com/microsoft/powerbi-developer-samples)
 
 Live Demos:
-- [JavaScript](https://microsoft.github.io/PowerBI-JavaScript/demo/)
+- [JavaScript](https://microsoft.github.io/PowerBI-JavaScript/demo/v2-demo/index.html)
 - [Angular](http://azure-samples.github.io/powerbi-angular-client)
 - [Ember](https://microsoft.github.io/PowerBI-Ember)
-
-Sample REST API for embedding reports:
-- [https://powerbiembedapi.azurewebsites.net/](https://powerbiembedapi.azurewebsites.net/)
-- [https://powerbiembedapinode.azurewebsites.net/](https://powerbiembedapinode.azurewebsites.net/)
-
-CLI Tools for Managing Azure Resources:<br />(create workspace collections, get access tokens, regenerate tokens, etc)
-- [azure-cli](https://www.npmjs.com/package/azure-cli)
-- [azure-powershell](https://github.com/Azure/azure-powershell)
-
-CLI Tools for managing Power BI Embedded Resources:<br />(create workspaces, upload .PBIX files, generate embed tokens)
-- [powerbi-node-cli](https://github.com/Microsoft/PowerBI-Node)
-- [powerbi-csharp-cli](https://github.com/Azure-Samples/power-bi-embedded-integrate-report-into-web-app/tree/master/ProvisionSample)
 
 Help us Improve Power BI:
 - [Power BI UserVoice](https://ideas.powerbi.com)
