@@ -24,6 +24,9 @@ Behind the scenes:
 - [Understanding the Object Hierarchy](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-object-hierarchy)
 - [Understanding the Embed Process](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-Embed-Process)
 
+Power BI Azure Embedded:
+- [Embedding using Power BI Azure - Deprecated)] https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics-Using-Azure-Power-BI-Embedded-(Deprecated)
+
 ## Live Demo
 [JavaScript live demo is available.](https://microsoft.github.io/PowerBI-JavaScript/demo/)
 ![image](https://cloud.githubusercontent.com/assets/23071967/21962308/5cf80aac-db2b-11e6-8fd1-af342ab5f198.png)
