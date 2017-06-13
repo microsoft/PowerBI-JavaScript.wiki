@@ -5,6 +5,7 @@ export interface IEmbedConfiguration {
     id?: string;
     uniqueId?: string;
     embedUrl?: string;
+    tokenType: models.TokenType;
     accessToken?: string;
     settings?: models.ISettings;
     pageName?: string;
@@ -18,6 +19,7 @@ export interface IEmbedConfiguration {
 This object is used when calling `powerbi.embed(element, embedConfiguration)`. The type is needed to know what type of embed to instantiate and the embedUrl is needed to set the source of the iframe.
 
 When embedding, the minimum requirements are to have a type, embedUrl, accessToken and id.  These can be specified in the embed configuration object as shown above or as attributes on the element which is why these properties are optional here.
+Read more about AccessToken and TokenType in [Embedding Basics](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics) section.
 
 There are additional properties `settings`, `pageName`, and `filters`.
 
