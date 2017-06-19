@@ -23,7 +23,7 @@ var models = window['powerbi-client'].models;
 
 var embedConfiguration = {
 	type: 'tile',
-	accessToken: 'eyJ0eXAiO...Qron7qYpY9MI',
+	accessToken: 'H4sIAAAAAA...ATudIWLCCgAA',
 	id: '5dac7a4a-4452-46b3-99f6-a25915e0fe55',
 	embedUrl: 'https://embedded.powerbi.com/embed',
         dashboardId: '5dac7a4a-4452-46b3-99f6-a25915e0fe55',
