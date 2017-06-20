@@ -11,17 +11,17 @@ function embedReportAndSetTokenListener(setAccessToken = false, reportId, groupI
     .then(function( Token ) {
         var embedToken = Token.token;
         
-                  // set config for embedding report
+        // set config for embedding report
         var config = createConfig(embedToken,embedUrl,reportId);
         
-                   // Get a reference to the embedded report HTML element
+        // Get a reference to the embedded report HTML element
         var embedContainer = $('#embedContainer')[0];
         
-                  // Embed the report and display it within the div container.
+        // Embed the report and display it within the div container.
         var report = powerbi.embed(embedContainer, config);
         
         // Report.off removes a given event handler if it exists.        
-                  report.off("loaded");
+        report.off("loaded");
 
         // Report.on will add an event handler which prints to Log window.
         report.on("loaded", function() {
