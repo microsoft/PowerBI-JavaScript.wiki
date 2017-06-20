@@ -5,7 +5,13 @@ Here is one example for embedding a report and setting a listener on token expir
 * generateEmbedToken() is a function you need to implement, it calls the application Back End and returns the Embed Token
 
 ```javascript
-function embedReportAndSetTokenListener(setAccessToken = false, reportId, groupId, datasetId, accessLevel, baseUri, embedUrl) {
+function embedReportAndSetTokenListener(setAccessToken = false, 
+    reportId, 
+    groupId, 
+    datasetId, 
+    accessLevel, 
+    baseUri, 
+    embedUrl) {
     // Generate embed token
     generateEmbedToken(reportId, groupId)
     .then(function( Token ) {
@@ -26,12 +32,18 @@ function embedReportAndSetTokenListener(setAccessToken = false, reportId, groupI
         // Report.on will add an event handler which prints to Log window.
         report.on("loaded", function() {
         // Set token expiration listener
-        setTokenExpirationListener(Token.expiration,2 /*minutes before expiration*/, reportId, groupId);
+        setTokenExpirationListener(Token.expiration,
+        2 /*minutes before expiration*/, 
+        reportId, 
+        groupId);
         });
     });
 }
 
-function setTokenExpirationListener(tokenExpiration, minutesToRefresh = 2, reportId, groupId){
+function setTokenExpirationListener(tokenExpiration, 
+    minutesToRefresh = 2, 
+    reportId, 
+    groupId){
     // get current time
     var currentTime = Date.now();
     var expiration = Date.parse(tokenExpiration);
