@@ -11,10 +11,10 @@ Reports:
 - [Update Embed Token](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Embed-Token)
 - [Page Navigation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Page-Navigation)
 - [Filters](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters)
-- [Print a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#print-a-report)
-- [Reload a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#reload-a-report)
-- [Refresh a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#refresh-a-report)
-- [Open in Fullscreen](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics#launch-an-embedded-report-in-fullscreen-mode)
+- [Print a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#print-a-report)
+- [Reload a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#reload-a-report)
+- [Refresh a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#refresh-a-report)
+- [Open in Fullscreen](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#launch-an-embedded-report-in-fullscreen-mode)
 
 Events:
 - [Handling Events](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Handling-Events)
