@@ -13,7 +13,7 @@ var report = powerbi.get(element);
 report.fullscreen();
 ```
 
-#Print a report
+# Print a report
 
 The code below assumes element with id myReport already contains an embedded report:
 
@@ -25,7 +25,7 @@ report.print()
   .catch(error => { ... });
 ```
 
-#Reload a report
+# Reload a report
 
 The code below assumes element with id myReport already contains an embedded report:
 
