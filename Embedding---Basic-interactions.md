@@ -6,7 +6,7 @@ The report will automatically be embedded based on the size of its container. To
 
 The code below assumes element with id myReport already contains an embedded report:
 
-```
+```javascript
 var element = document.getElementById('#myReport');
 var report = powerbi.get(element);
 
@@ -17,7 +17,7 @@ report.fullscreen();
 
 The code below assumes element with id myReport already contains an embedded report:
 
-```
+```javascript
 var element = document.getElementById('#myReport');
 var report = powerbi.get(element);
 
@@ -29,10 +29,22 @@ report.print()
 
 The code below assumes element with id myReport already contains an embedded report:
 
-```
+```javascript
 var element = document.getElementById('#myReport');
 var report = powerbi.get(element);
 
 report.reload()
+  .catch(error => { ... });
+```
+
+# Refresh a report
+
+Refresh the underlined data of a report without reset current filters and user interactions. Works only in Direct Query mode. The code below assumes element with id myReport already contains an embedded report:
+
+```javascript
+var element = document.getElementById('#myReport');
+var report = powerbi.get(element);
+
+report.refresh()
   .catch(error => { ... });
 ```
