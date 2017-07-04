@@ -8,6 +8,8 @@ report.getPages()
 ```
 
 The pages in the returned list are instances of the Page class that can be directly used to change pages.
+The order of pages returned is in the same order as in the report.
+
 ```javascripot
 page.setActive();
 ```
