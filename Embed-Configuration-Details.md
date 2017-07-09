@@ -64,7 +64,7 @@ All settings can be provided as attributes prefixed with `powerbi-settings-` on 
 ### Options
 
 1. **Default Page**
-By default the report will load the first page; however, this can be overwritten by specifying a specific page name.
+By default the report will load the last modified page (i.e. the active page during the last save); however, this can be overwritten by specifying a specific page name.
 
 	```javascript
 	var embedConfig = {
