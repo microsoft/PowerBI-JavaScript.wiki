@@ -46,14 +46,14 @@ All settings can be provided as attributes prefixed with `powerbi-settings-` on 
 
 2. **Page Navigation**
 
-	Page navigation is enabled/visible by default but can be disabled/hidden by adding the attribute:
+	Page navigation is enabled/visible by default but can be disabled/hidden by adding the attribute on the element or specifying the setting in the embed configuration:
 
-	```javascript
+	```html
 	<div ... powerbi-settings-nav-content-pane-enabled="false"></div>
 	```
 
 	```javascript
-		var embedConfig = {
+	var embedConfig = {
 		...
 		settings: {
 			navContentPaneEnabled: false
