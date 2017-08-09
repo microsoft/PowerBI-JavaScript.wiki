@@ -60,6 +60,21 @@ All settings can be provided as attributes prefixed with `powerbi-settings-` on 
 		}
 	};
 	```
+3. **Locale Settings**
+
+	Locale settings are used to define the language and the formatting of the embedded report/dashboard. 
+**language** defines the language that powerBI uses for localization.
+**formatLocale** defines the text formatting that powerBI uses for dates, currency etc.
+
+	```javascript
+	var embedConfig = {
+		...
+		settings: {
+			language: en,
+                    formatLocale: es 
+		}
+	};
+	```
 
 ### Options
 
