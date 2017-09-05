@@ -70,8 +70,10 @@ All settings can be provided as attributes prefixed with `powerbi-settings-` on 
 	var embedConfig = {
 		...
 		settings: {
-			language: en,
-                    formatLocale: es 
+			localeSettings: {
+				language: en,
+				formatLocale: es
+			}
 		}
 	};
 	```
