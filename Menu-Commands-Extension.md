@@ -5,7 +5,7 @@ Options menu is opened by clicking the three dots icon on the top corner of the 
 ![image](https://user-images.githubusercontent.com/23071967/30876156-73094c20-a2fe-11e7-8a1a-c9d8e55fce9c.png)
 
 Context menu is opened by right click on the data. Example:
-![image](https://user-images.githubusercontent.com/23071967/30876224-9a0c7ce8-a2fe-11e7-82c0-2e0925146962.png)
+![image](https://user-images.githubusercontent.com/23071967/32697299-12f2361e-c796-11e7-9163-69b4a6151433.png)
 
 Both menus can be extended using command extensions.
 To extend the menus, define and pass extension object in settings object in embed configuration. See [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details) page for more details.
