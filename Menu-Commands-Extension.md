@@ -1,10 +1,11 @@
 ## Context menu and Options menu
 Power BI visuals have two menus: context menu and options menu.
 
-Options menu is opened by clicking the three dots icon on the top corner of the visual. Example:
+Options menu is opened by clicking the three dots icon on the top corner of a visual. Example:
 ![image](https://user-images.githubusercontent.com/23071967/32697314-64b0745c-c796-11e7-9506-f014bcde2c65.png)
 
-Context menu is opened by right click on the data. Example:
+
+Context menu is opened by right click on a data point. Example:
 ![image](https://user-images.githubusercontent.com/23071967/32697308-3d652ae6-c796-11e7-9de1-b23c27aba258.png)
 
 Both menus can be extended using command extensions.
