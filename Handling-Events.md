@@ -7,8 +7,6 @@ For example, a user can manually change pages by using the built-in page navigat
 All Embeds
 
 ```
-loaded
-	configuration
 error
 	This is the structure of the error object:
 
@@ -30,6 +28,8 @@ error
 Reports
 
 ```
+loaded
+	configuration
 rendered
 	Called when a report is fully rendered. For example, if all visuals are rendered on loading report or after user interaction.
 
@@ -48,7 +48,22 @@ dataSelected
 		each point has:
 		1) **identity** array
 		2) **values** array (In Progress)
-	
+
+commandTriggered
+       Raised when end user clicks on extension command.
+       See [Menu-Commands-Extension](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Menu-Commands-Extension)
+
+```
+
+Dashboards
+
+```
+tileClicked
+       Raised when end user clicks a tile. event properties are:
+           tileId: id of clicked tile.
+           reportEmbedUrl: Embed Url of the original report the tile created from (if any)
+           pageName: name of the page the tile created from (if any)
+           navigationUrl: Url which will be opened in powerbi.com if user clicks a tile.
 ```
 
 ### Example
