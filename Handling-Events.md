@@ -51,7 +51,7 @@ dataSelected
 
 commandTriggered
        Raised when end user clicks on extension command.
-       See [Menu-Commands-Extension](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Menu-Commands-Extension)
+       [Menu Commands Extension](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Menu-Commands-Extension)
 
 ```
 
