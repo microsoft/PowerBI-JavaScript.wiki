@@ -1,15 +1,15 @@
 ## Context menu and Options menu
-Power BI visuals have two menus: context menu and options menu.
+Power BI visuals have two menus: Context and Option.
 
-Options menu is opened by clicking the three dots icon on the top corner of a visual. Example:
+Open the Options by clicking the icon (indicated by three dots) in the top-right corner of the visual. When open, you'll see options for that visual.
 ![image](https://user-images.githubusercontent.com/23071967/32697314-64b0745c-c796-11e7-9506-f014bcde2c65.png)
 
 
-Context menu is opened by right click on a data point. Example:
+Open the Context menu by right clicking on the data. When open, you'll see the commands available for the visual.
 ![image](https://user-images.githubusercontent.com/23071967/32697308-3d652ae6-c796-11e7-9de1-b23c27aba258.png)
 
-Both menus can be extended using command extensions.
-To extend the menus, define and pass extension object in settings object in embed configuration. See [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details) page for more details.
+Both menus can be extended by using command extensions. Add personalized actions available to your users that enhance your apps experience.
+To extend the menus, define and pass an extension object in settings object in embed configuration. To learn more, see [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details).
 
 	```javascript
 	var embedConfig = {
@@ -20,7 +20,7 @@ To extend the menus, define and pass extension object in settings object in embe
 	};
 	```
 
-You can use updateSettings method to update the added items any time while the report is loaded. See [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
+Use the updateSettings method to update the added items when the report is loaded. To learn more, see [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings).
 
 ## Extensions interfaces
 
@@ -61,12 +61,12 @@ You can use updateSettings method to update the added items any time while the r
 
 
 ## How it works
-1) Define Extensions array which contains commands you want to populate on report visuals. For each command define:
+1) Define an Extensions array which contains the commands you want to include for report visuals. For each command, define:
 
 * Command name
 * Text
 * Icon
-* Extension points: extension points are points you want to attach the command to. Currently, two extension points are supported: visual context menu and visual options menu. You can decide to attach the command to one of them or both. Each extension point can be customized with different text and icon.
+* Extension points. These are points you want to attach the command to. Currently, two extension points are supported: visual context menu and visual options menu. You can decide to attach the command to just one or both. Each extension point can be customized with different text and icons.
 
 	```javascript
 	extensions: [
@@ -91,11 +91,11 @@ You can use updateSettings method to update the added items any time while the r
 	]
 	```
 
-2)	Pass Extensions object in settings object in report load. See full example below.
+2)	Pass the Extensions object in settings object in report load, as shown in the full code example below.
 	
-3)	When end users of the app clicks on an item added by extension defined in #1, commandTriggered event will be raised.
+3)	When app end-users click a menu item added by the extension array, the commandTriggered event is raised.
 
-4)	Listen on commandTriggered event using report.on and implement event handler.
+4)	Listen on the commandTriggered event by using report.on and implement an event handler.
 
 	```javascript
 	report.on(“commandTriggered”, function(command) {
