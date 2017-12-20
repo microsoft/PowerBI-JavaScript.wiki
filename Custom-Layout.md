@@ -1,52 +1,50 @@
-## Custom Layout 
-
 Use custom layout to embed a report with different layout than in original report.
 Defining a new layout varies between defining only a page size, or controlling visual sizes, position and visibility.
 
 To define a custom layout, define custom layout object and pass it into settings object in embed configuration. In addition, set LayoutType to Custom. See [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details) page for more details.
 
-	```javascript
-	var embedConfig = {
-		...
-		settings: {
-            layoutType: models.LayoutType.Custom
-			customLayout: {...}
-		}
-	};
-	```
+```javascript
+var embedConfig = {
+    ...
+    settings: {
+        layoutType: models.LayoutType.Custom
+        customLayout: {...}
+    }
+};
+```
 
 ### Custom Layout object Definition
 
-	```javascript
-	interface ICustomLayout {
-	  pageSize?: IPageSize;
-	  displayOption?: DisplayOption;
-	  pagesLayout?: PagesLayout;
-	}
+```javascript
+interface ICustomLayout {
+    pageSize?: IPageSize;
+    displayOption?: DisplayOption;
+    pagesLayout?: PagesLayout;
+}
 
-	enum PageSizeType {
-	  Widescreen,
-	  Standard,
-	  Cortana,
-	  Letter,
-	  Custom
-	}
-	
-	interface IPageSize {
-	  type: PageSizeType;
-	}
-	
-	interface ICustomPageSize extends IPageSize {
-	  width?: number;
-	  height?: number;
-	}
+enum PageSizeType {
+    Widescreen,
+    Standard,
+    Cortana,
+    Letter,
+    Custom
+}
 
-	enum DisplayOption {
-	  FitToPage,
-	  FitToWidth,
-	  ActualSize
-	}
-	```
+interface IPageSize {
+    type: PageSizeType;
+}
+
+interface ICustomPageSize extends IPageSize {
+    width?: number;
+    height?: number;
+}
+
+enum DisplayOption {
+    FitToPage,
+    FitToWidth,
+    ActualSize
+}
+```
 
 - pageSize : use page size to control the canvas area size (i.e. report white area).
 - displayOptions: possible values are: FitToWidth, FitToPage or ActualSize. It controls how to scale the canvas to fit into the iframe.
@@ -59,44 +57,44 @@ PageLayout is optional: If you don't define a layout for a page, the default lay
 
 pagesLayout is a map from page name to PageLayout object. definition:
 
-	```javascript
-		type PagesLayout = { [key: string]: IPageLayout; };
-	```
+```javascript
+	type PagesLayout = { [key: string]: IPageLayout; };
+```
 
 PageLayout contains a defaultLayout object which gives all the visuals a default layout. If default layout is not provided, the default layout for each visual will be as saved in report.
 In addition, PageLayout contains a visual layout map, which maps each visual name to a new layout object. This way, you each visual can override the default layout differently.
 
-	```javascript
-	interface IPageLayout {
-	  defaultLayout: IVisualLayout,
-	  visualsLayout: { [key: string]: IVisualLayout; };
-	}
-	```
+```javascript
+interface IPageLayout {
+  defaultLayout: IVisualLayout,
+  visualsLayout: { [key: string]: IVisualLayout; };
+}
+```
 
 ## Visual Layout
 
 To define a visual layout, pass a new position and size and a new visibility state.
 
 	```javascript
-	interface IVisualLayout {
-	  x?: number;
-	  y?: number;
-	  z?: number;
-	  width?: number;
-	  height?: number;
-	  displayState?: IVisualContainerDisplayState;
-	}
+interface IVisualLayout {
+  x?: number;
+  y?: number;
+  z?: number;
+  width?: number;
+  height?: number;
+  displayState?: IVisualContainerDisplayState;
+}
 
-	interface IVisualContainerDisplayState {
-	  mode: VisualContainerDisplayMode;
-	}
+interface IVisualContainerDisplayState {
+  mode: VisualContainerDisplayMode;
+}
 
-	enum VisualContainerDisplayMode {
-	  Visible,
-	  Hidden
-	}
-	
-	```
+enum VisualContainerDisplayMode {
+  Visible,
+  Hidden
+}
+
+```
 
 - x,y,z : defines the new position of the visual.
 - width, height: defines the new size of the visual.
@@ -113,60 +111,60 @@ In this example, we will embed a report with a custom layout in which all visual
 VisualContainer1: will get a new layout, new position and size.
 VisualContainer2: will be visible with the default layout saved in the report.
 
-	```javascript
-	// Get models. models contains enums that can be used.
-	var models = window['powerbi-client'].models;
-	
-	var embedConfiguration = {
-		type: 'report',
-		id: '5dac7a4a-4452-46b3-99f6-a25915e0fe55',
-		embedUrl: 'https://app.powerbi.com/reportEmbed',
-		tokenType: models.TokenType.Embed,
-		accessToken: 'H4...rf',
-		settings: {
-            layoutType: models.LayoutType.Custom
-			customLayout: {
-				pageSize: {
-					type: models.PageSizeType.Custom,
-					width: 1600,
-					height: 1200
-				},
-	  			displayOption: models.DisplayOption.ActualSize,
-	  			pagesLayout: {
-					"ReportSection1" : {
-						defaultLayout: {
+```javascript
+// Get models. models contains enums that can be used.
+var models = window['powerbi-client'].models;
+
+var embedConfiguration = {
+	type: 'report',
+	id: '5dac7a4a-4452-46b3-99f6-a25915e0fe55',
+	embedUrl: 'https://app.powerbi.com/reportEmbed',
+	tokenType: models.TokenType.Embed,
+	accessToken: 'H4...rf',
+	settings: {
+		layoutType: models.LayoutType.Custom
+		customLayout: {
+			pageSize: {
+				type: models.PageSizeType.Custom,
+				width: 1600,
+				height: 1200
+			},
+			displayOption: models.DisplayOption.ActualSize,
+			pagesLayout: {
+				"ReportSection1" : {
+					defaultLayout: {
+						displayState: {
+							mode: models.VisualContainerDisplayMode.Hidden
+						}
+					},
+					visualsLayout: {
+						"VisualContainer1": {
+							x: 1,
+							y: 1,
+							z: 1,
+							width: 400,
+							height: 300,
 							displayState: {
-								mode: models.VisualContainerDisplayMode.Hidden
+								mode: models.VisualContainerDisplayMode.Visible
 							}
 						},
-						visualsLayout: {
-							"VisualContainer1": {
-								x: 1,
-								y: 1,
-								z: 1,
-								width: 400,
-								height: 300,
-								displayState: {
-									mode: models.VisualContainerDisplayMode.Visible
-								}
-							},
-							"VisualContainer2": {
-								displayState: {
-									mode: models.VisualContainerDisplayMode.Visible
-								}
-							},
-						}
+						"VisualContainer2": {
+							displayState: {
+								mode: models.VisualContainerDisplayMode.Visible
+							}
+						},
 					}
 				}
 			}
 		}
-	};
-	 
-	// Get a reference to the embedded report HTML element
-	var embedContainer = document.getElementById('embedContainer');
-	 
-	// Embed the report and display it within the div container.
-	var report = powerbi.embed(embedContainer, embedConfiguration);
+	}
+};
+ 
+// Get a reference to the embedded report HTML element
+var embedContainer = document.getElementById('embedContainer');
+ 
+// Embed the report and display it within the div container.
+var report = powerbi.embed(embedContainer, embedConfiguration);
 
-		...
-	```
+	...
+```
