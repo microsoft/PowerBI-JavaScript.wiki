@@ -58,7 +58,7 @@ PageLayout is optional: If you don't define a layout for a page, the default lay
 pagesLayout is a map from page name to PageLayout object. definition:
 
 ```javascript
-	type PagesLayout = { [key: string]: IPageLayout; };
+    type PagesLayout = { [key: string]: IPageLayout; };
 ```
 
 PageLayout contains a defaultLayout object which gives all the visuals a default layout. If default layout is not provided, the default layout for each visual will be as saved in report.
