@@ -18,6 +18,10 @@ Reports:
 - [Menu Commands Extension (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Menu-Commands-Extension)
 - [Custom Layout (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Custom-Layout)
 
+Visuals:
+- [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
+- [Get Visuals in a page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals)
+
 Events:
 - [Handling Events](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Handling-Events)
 
