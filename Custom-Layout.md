@@ -62,7 +62,7 @@ pagesLayout is a map from page name to PageLayout object. definition:
 ```
 
 PageLayout contains a defaultLayout object which gives all the visuals a default layout. If default layout is not provided, the default layout for each visual will be as saved in report.
-In addition, PageLayout contains a visual layout map, which maps each visual name to a new layout object. This way, you each visual can override the default layout differently.
+In addition, PageLayout contains a visual layout map, which maps each visual name to a new layout object. This way, each visual can override the default layout differently.
 
 ```javascript
 interface IPageLayout {
