@@ -75,7 +75,7 @@ interface IPageLayout {
 
 To define a visual layout, pass a new position and size and a new visibility state.
 
-	```javascript
+```javascript
 interface IVisualLayout {
   x?: number;
   y?: number;
@@ -93,7 +93,6 @@ enum VisualContainerDisplayMode {
   Visible,
   Hidden
 }
-
 ```
 
 - x,y,z : defines the new position of the visual.
