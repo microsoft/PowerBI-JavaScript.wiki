@@ -16,6 +16,7 @@ Reports:
 - [Refresh a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#refresh-a-report)
 - [Open in Fullscreen](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#launch-an-embedded-report-in-fullscreen-mode)
 - [Menu Commands Extension](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Menu-Commands-Extension)
+- [Custom Layout](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Custom-Layout)
 
 Events:
 - [Handling Events](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Handling-Events)
