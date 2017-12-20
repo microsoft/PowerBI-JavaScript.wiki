@@ -19,8 +19,8 @@ Reports:
 - [Custom Layout (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Custom-Layout)
 
 Visuals:
-- [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
-- [Get Visuals in a page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals)
+- [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual) (new)
+- [Get Visuals in a page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals) (new)
 
 Events:
 - [Handling Events](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Handling-Events)
