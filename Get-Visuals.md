@@ -1,14 +1,14 @@
 To get a list of visuals in a specific page, use the getVisuals async method on Page object.
 
-'''javascript
+```javascript
 page.getVisuals().then(function(visuals) {
   ...
 });
-'''
+```
 
 Example: get a list of visuals on the first page:
 
-'''javascript
+```javascript
 report.getPages()
   .then(function (pages) {
     // Retrieve first page.
@@ -19,4 +19,4 @@ report.getPages()
         console.log(visuals);
       })
   })
-'''
+```
