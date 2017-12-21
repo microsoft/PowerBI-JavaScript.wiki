@@ -71,8 +71,8 @@ All settings can be provided as attributes prefixed with `powerbi-settings-` on 
 		...
 		settings: {
 			localeSettings: {
-				language: en,
-				formatLocale: es
+				language: "en",
+				formatLocale: "es"
 			}
 		}
 	};
