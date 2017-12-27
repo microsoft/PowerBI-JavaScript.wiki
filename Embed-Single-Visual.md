@@ -19,11 +19,17 @@ interface IVisualEmbedConfiguration {
 ## Parameters
 
 type: must be 'visual'.
+
 id: Id of the report which contains the visual you want to embed.
+
 pageName: name of the Page which contains the visual you want to embed.
+
 visualName: name of the visual.
+
 embedUrl: Embed url of the containing report.
+
 width and height: Optional parameters. If not provided, div element width and height will be used.
+
 
 Learn more about other parameters in [Embed-Configuration-Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details).
 
