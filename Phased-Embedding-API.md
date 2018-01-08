@@ -1,4 +1,4 @@
-The loading of an embedded artifact is done using ‘embed’ call, containing an embed configuration object and the <div> element that contains the iframe.
+The loading of an embedded artifact is done using ‘embed’ call, containing an embed configuration object and the ```<div>``` element that contains the iframe.
 
 ```javascript
 var config= {
@@ -42,7 +42,7 @@ element.on('preloaded', function() {
 ```
 
 ## Load metadata
-```powerbi.load()``` call helps retrieve info on the embedded object, and dynamically change any settings or the conatining <div> element in the background, before the object is in front of the end-user. For example, you can use this function to get pages and then decide which page to show the end-user or get visuals and then decide on the visuals you wish to show or hide to the users. This function requires a ```IEmbedConfiguration``` (See [Embedding Configuration](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details)).
+```powerbi.load()``` call helps retrieve info on the embedded object, and dynamically change any settings or the conatining ```<div>```element in the background, before the object is in front of the end-user. For example, you can use this function to get pages and then decide which page to show the end-user or get visuals and then decide on the visuals you wish to show or hide to the users. This function requires a ```IEmbedConfiguration``` (See [Embedding Configuration](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details)).
 
 ```javascript
 // Create embedding config
