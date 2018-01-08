@@ -5,6 +5,7 @@ Embed:
 - [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details)
 - [Create Report In Embed View](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Create-Report-in-Embed-View)
 - [Service Configuration](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Service-Details)
+- [Phased Loading API](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Phased-Embedding-API)
 
 Reports:
 - [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
