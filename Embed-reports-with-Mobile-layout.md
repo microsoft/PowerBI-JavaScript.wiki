@@ -22,9 +22,9 @@ var embedConfiguration = {
 	embedUrl: 'https://app.powerbi.com/reportEmbed',
 	tokenType: models.TokenType.Embed,
 	accessToken: 'h4...rf',
-	    settings: {
-                    layoutType: models.LayoutType.MobilePortrait
-       }
+	settings: {
+            layoutType: models.LayoutType.MobilePortrait
+        }
 };
 ```
 
