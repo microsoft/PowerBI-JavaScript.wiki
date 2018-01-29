@@ -1,6 +1,6 @@
 If you are interested on integrating reports in a mobile application, you can now integrate reports with mobile layout.
 
-# How to embed a report in mobile layout"
+# How to embed a report in mobile layout## 
 First you will need to [create a report with mobile layout using Power BI desktop](https://docs.microsoft.com/en-us/power-bi/desktop-create-phone-report).
 After you created the report you can embed it using JavaScript SDK.
 In order to decide in which layout to embed, use the layoutType property of settings in the embed configuration.
