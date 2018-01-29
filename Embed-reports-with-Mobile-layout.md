@@ -42,9 +42,9 @@ You can check if a page has a specific layout using the hasLayout method
 ### Using hasLayout example:
 ```javascript
 report.getPages().then(function (pages) {
-	pages[0].hasLayout(models.LayoutType.MobilePortrait).then(function(hasLayout) {
-	    Log.log(hasLayout);
-	})
+    pages[0].hasLayout(models.LayoutType.MobilePortrait).then(function(hasLayout) {
+        Log.log(hasLayout);
+    })
 });
 ```
 
