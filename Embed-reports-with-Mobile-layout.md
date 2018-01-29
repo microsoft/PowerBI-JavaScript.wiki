@@ -5,9 +5,10 @@ First you will need to [create a report with mobile layout using Power BI deskto
 After you created the report you can embed it using JavaScript SDK.
 In order to decide in which layout to embed, use the layoutType property of settings in embed configuration.
 
-There are two layout types dedicated to mobile devices:
+**There are two layout types dedicated to mobile devices:**
 1. MobilePortrait - Optimized for portrait view (This is the mobile layout you created on Power BI desktop)
 2. MobileLandscape - Optimized for landscape view. This layout looks like the regular report layout.
+
 **The layout will be determined by this property regardless of the device actual orientation**
 
 Load a report in mobile layout Example:
