@@ -35,7 +35,7 @@ const newSettings = {
     layoutType: models.LayoutType.MobileLandscape
 };
 
-report.updateSettings(newSettings)
+report.updateSettings(newSettings);
 ```
 
 You can check if a page has a specific layout using the hasLayout method
