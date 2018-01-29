@@ -51,6 +51,6 @@ report.getPages().then(function (pages) {
 HasLayout returns a boolean.
 
 **Notes**
-* You can use phase embedding in order to use hasLayout before loading the report.
+* You can use [phased loading](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Phased-Embedding-API) in order to use hasLayout before loading the report.
 * If you try to embed a report page with MobilePortrait layout and the page does not have a mobile layout, the page will be loaded with MobileLandscape layout.
 * if you want to change page while on mobile layouts it is recommended that you use report.setPage.
