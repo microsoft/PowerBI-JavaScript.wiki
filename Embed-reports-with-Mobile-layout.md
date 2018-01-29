@@ -9,7 +9,7 @@ In order to decide in which layout to embed, use the layoutType property of sett
 1. MobilePortrait - Optimized for portrait view (This is the mobile layout you created on Power BI desktop)
 2. MobileLandscape - Optimized for landscape view. This layout looks like the regular report layout.
 
-**The layout will be determined by this property regardless of the device actual orientation**
+***The layout will be determined by this property regardless of the device actual orientation**
 
 Load a report in mobile layout Example:
 `// Get models. models contains enums that can be used.
