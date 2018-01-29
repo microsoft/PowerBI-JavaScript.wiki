@@ -11,8 +11,9 @@ In order to decide in which layout to embed, use the layoutType property of sett
 
 ***The layout will be determined by this property regardless of the device actual orientation**
 
-Load a report in mobile layout Example:
-`// Get models. models contains enums that can be used.
+### Load a report in mobile layout Example:
+`
+// Get models. models contains enums that can be used.
 var models = window['powerbi-client'].models;
 
 var embedConfiguration = {
@@ -24,7 +25,8 @@ var embedConfiguration = {
 	    settings: {
                     layoutType: models.LayoutType.MobilePortrait
        }
-};`
+};
+`
 
 You can also change the layout type after loading a report using updateSettings
 Change layout Example:
