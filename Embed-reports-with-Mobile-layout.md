@@ -12,7 +12,7 @@ In order to decide in which layout to embed, use the layoutType property of sett
 ***The layout will be determined by this property regardless of the device actual orientation**
 
 ### Load a report in mobile layout Example:
-`
+```javascript
 // Get models. models contains enums that can be used.
 var models = window['powerbi-client'].models;
 
@@ -26,22 +26,26 @@ var embedConfiguration = {
                     layoutType: models.LayoutType.MobilePortrait
        }
 };
-`
+```
 
 You can also change the layout type after loading a report using updateSettings
 Change layout Example:
-`const newSettings = {
+```javascript
+const newSettings = {
   layoutType: models.LayoutType.MobileLandscape
 };
-report.updateSettings(newSettings)`
+report.updateSettings(newSettings)
+```
 
 You can check if a page has a specific layout using the hasLayout method:
 Example:
-`report.getPages().then(function (pages) {
+```javascript
+report.getPages().then(function (pages) {
 	pages[0].hasLayout(models.LayoutType.MobilePortrait).then(function(hasLayout) {
 	Log.log(hasLayout);
 	})
-});`
+});
+```
 
 HasLayout returns a boolean.
 You can also use phase embedding in order to use hasLayout before loading the report.
