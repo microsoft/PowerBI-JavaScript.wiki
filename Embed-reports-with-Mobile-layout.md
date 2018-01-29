@@ -49,8 +49,8 @@ report.getPages().then(function (pages) {
 ```
 
 HasLayout returns a boolean.
-You can also use phase embedding in order to use hasLayout before loading the report.
 
 **Notes**
-• If you try to embed a report page with MobilePortrait layout and the page does not have a mobile layout, the page will be loaded with MobileLandscape layout.
-• If you want to change page while on mobile layouts it is recommended that you use report.setPage.
+* You can use phase embedding in order to use hasLayout before loading the report.
+* If you try to embed a report page with MobilePortrait layout and the page does not have a mobile layout, the page will be loaded with MobileLandscape layout.
+* if you want to change page while on mobile layouts it is recommended that you use report.setPage.
