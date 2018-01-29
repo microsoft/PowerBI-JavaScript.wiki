@@ -1,104 +1,206 @@
-As you may have read from the [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details) page, you can apply additional filters when loading a report.  You can also change filters dynamically. This allows you to create your own custom filter pane to match the brand of your application, and to automatically apply filters on some other context of your application to help show the user the correct visual/information.
+As you may have read from the [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details) page, you can apply filters when loading a report.  You can also change filters dynamically. This allows you to create your own custom filter pane to match the brand of your application, and to automatically apply filters on some other context of your application to help show the user the correct visual/information.
+
+# Report Level Filters
 
 Retrieving filters:
 ```javascript
 report.getFilters()
- .then(filters => {
-     ...
- });
+ .then(filters => {
+     ...
+ });
 ```
 
 Applying filters:
 (See section below on <a href="#contructingfilters">Constructing Filters</a>)
+
 ```javascript
 const filter = { ... };
 
 report.setFilters([filter])
-  .catch(errors => {
-    // Handle error
-  });
+  .catch(errors => {
+    // Handle error
+  });
 ```
 
-## Keeping your application in sync with the report
-When building a custom filter pane control you must keep the pane updated with the state of the report.
-You can do this by adding an event handler for the `filtersApplied` event as shown below:
-
-```javascript
-report.on('filtersApplied', event => {
-   const filters = event.details.filters;
-   this.appliedFilters = filters;
-});
-```
-
-## Removing Filters
+Removing filters:
 ```
 report.removeFilters();
 ```
 
-# Page Level and Visual Level filters
-As you may have read in [Understanding the Object Hierarchy](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-object-hierarchy) report, page, and visual objects all implement the IFilterable interface which means each of these objects can also use `getFilters`, `setFilters`, and `removeFilters` just like reports.
+# Page Level and Visual Level Filters
+As you may have read in [Understanding the Object Hierarchy](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-object-hierarchy) report, page, and visual objects all implement the IFilterable interface which means each of these objects can also use `getFilters`, `setFilters`, and `removeFilters` just like reports.
 
 It's important to understand that all of these filters are independent and adding or removing to one level does not implicitly change another.
 
+In order to set page level and/or visual level filters, the requested page/visual instance is needed,
+
+* For retrieving a Page instance follow one of the methods on <a href="https://github.com/Microsoft/PowerBI-JavaScript/wiki/Page-Navigation">Page Navigation</a>.
+
+* For retrieving a Visual instance follow <a href="https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals">Get Visuals</a>.
+
+## Page Level Filters
+
+Retrieving filters:
+```javascript
+page.getFilters()
+ .then(filters => {
+     ...
+ });
+```
+
+Applying filters:
+(See section below on <a href="#contructingfilters">Constructing Filters</a>)
+
+```javascript
+const filter = { ... };
+
+page.setFilters([filter])
+  .catch(errors => {
+    // Handle error
+  });
+```
+
+Removing filters:
+```
+page.removeFilters();
+```
+
+## Visual Level Filters
+
+Visuals automatically have auto filter for each of the visual's dimensions, these filters will be returned on `getFilters` and will not be removed by `setFilters` or `removeFilters`
+
+Retrieving filters:
+```javascript
+visual.getFilters()
+ .then(filters => {
+     ...
+ });
+```
+
+Applying filters:
+(See section below on <a href="#contructingfilters">Constructing Filters</a>)
+
+```javascript
+const filter = { ... };
+
+visual.setFilters([filter])
+  .catch(errors => {
+    // Handle error
+  });
+```
+
+Removing filters:
+```
+visual.removeFilters();
+```
+
+> Note: Setting and getting the filter applied by a slicer programmatically, is currently not available.
+
 # <a name="contructingfilters">Constructing Filters</a>
-Filters are just javascript objects that have a special set of properties.  There are two types of filters, Basic and Advanced, which match the types of filters you can create through the filter pane.  There are corresponding interfaces `IBasicFilter` and `IAdvancedFilter` that describe their required properties. These interfaces come from the [powerbi-models](https://github.com/Microsoft/powerbi-models) repo where you can see more details.
+Filters are javascript objects that have a special set of properties.  Currently, there are five types of filters: Basic, Advanced, Relative Date, Top N and Include/Exclude, which match the types of filters you can create through the filter pane. There are corresponding interfaces `IBasicFilter`, `IAdvancedFilter`, `IRelativeDateFilter`, `ITopNFilter` and `IIncludeExcludeFilter`, which describe their required properties. These interfaces come from the [powerbi-models](https://github.com/Microsoft/powerbi-models) repo where you can find more details.
+
+Report, Page and Visual level filter supports Basic, Advanced and Relative Date filters. In addition to these filters, Visual Level filter also supports Top N and Include/Exclude filters.
 
 Sample of filters:
 ```typescript
 const basicFilter: pbi.models.IBasicFilter = {
-  $schema: "http://powerbi.com/product/schema#basic",
-  target: {
-    table: "Store",
-    column: "Count"
-  },
-  operator: "In",
-  values: [1,2,3,4]
+  $schema: "http://powerbi.com/product/schema#basic",
+  target: {
+    table: "Store",
+    column: "Count"
+  },
+  operator: "In",
+  values: [1,2,3,4],
+  filterType: pbi.models.FilterType.BasicFilter
 }
 ```
 
 ```typescript
 const advancedFilter: pbi.models.IAdvancedFilter = {
-  $schema: "http://powerbi.com/product/schema#advanced",
-  target: {
-    table: "Store",
-    column: "Name"
-  },
-  logicalOperator: "Or",
-  conditions: [
-    {
-      operator: "Contains",
-      value: "Wash"
-    },
-    {
-      operator: "Contains",
-      value: "Park"
-    }
-  ]
+  $schema: "http://powerbi.com/product/schema#advanced",
+  target: {
+    table: "Store",
+    column: "Name"
+  },
+  logicalOperator: "Or",
+  conditions: [
+    {
+      operator: "Contains",
+      value: "Wash"
+    },
+    {
+      operator: "Contains",
+      value: "Park"
+    }
+  ],
+  filterType: pbi.models.FilterType.AdvancedFilter
 }
 ```
 
+```typescript
+const relativeDateFilter: pbi.models.IRelativeDateFilter = {
+  $schema: "http://powerbi.com/product/schema#relativeDate",
+  target: {
+    table: "Sales",
+    column: "OrderDate"
+  },
+  operator: pbi.models.RelativeDateOperators.InLast,
+  timeUnitsCount: 30,
+  timeUnitType: pbi.models.RelativeDateFilterTimeUnit.Days,
+  includeToday: true,
+  filterType: pbi.models.FilterType.RelativeDate
+};
+```
+
+```typescript
+const topNFilter: pbi.models.ITopNFilter = {
+  $schema: "http://powerbi.com/product/schema#topN",
+  target: {
+    table: "Store",
+    column: "SalesAmount"
+  },
+  operator: "Top",
+  itemCount: 5,
+  filterType: pbi.models.FilterType.TopN
+};
+```
+
+```
+const includeExcludeFilter: models.IIncludeExcludeFilter = {
+  $schema: "http://powerbi.com/product/schema#includeExclude",
+  target: {
+    table: "Sales",
+    column: "Category"
+  },
+  values: ["Games and Toys"],
+  isExclude: true,
+  filterType: pbi.models.FilterType.IncludeExclude
+};
+```
+
 ## Differences between the types of filters
-- Basic filters have a single operator with 1 or more values
-- Advanced filters have a logical operator and accept 1 or 2 conditions that have their own operator and value.
+- Basic filters have a single operator with one or more values
+- Advanced filters have a single logical operator and accept one or two conditions that have their own operator and value.
+- Relative Date filters have a single logical operator, time units counter, time unit type and include today field. 
+- Top N filters have a single operator and item counter for the amount of items to display.
+- Include/Exclude filters have values (data points) to include or exclude
 
-There are two constructor functions, `pbi.models.BasicFilter` and `pbi.models.AdvancedFilter`, which help with the creation of these objects.
+There is a constructor function for each type: `pbi.models.BasicFilter`, `pbi.models.AdvancedFilter`, `pbi.models.RelativeDate`, `pbi.models.TopN` and `pbi.models.IncludeExclude`, which help with the creation of these objects.
 
-> Note: If you are creating an AdvancedFilter with only a single condition then the `logicalOperator` should be set to `"And"`.  The reason is that the logical operator is ignored when being parsed by Power BI because there is only one condition and when it is serialized it will default to `"And"`. This ensures the filters returned when calling `getFilters` match the ones you set using `setFilters`.  The `AdvancedFilter` helper method will help ensure you follow this practice.
+> Note: If you are creating an AdvancedFilter with only a single condition then the `logicalOperator` should be set to `"And"`.  The reason is that the logical operator is ignored when being parsed by Power BI because there is only one condition and when it is serialized it will default to `"And"`. This ensures the filters returned when calling `getFilters` match the ones you set using `setFilters`.  The `AdvancedFilter` helper method will help ensure you follow this practice.
 
 ```typescript
 const advancedFilter = new pbi.models.AdvancedFilter({
-  table: "Store",
-  column: "Name"
+  table: "Store",
+  column: "Name"
 }, "And", [
-  {
-    operator: "Contains",
-    value: "Wash"
-  },
-  {
-    operator: "Contains",
-    value: "Park"
-  }
+  {
+    operator: "Contains",
+    value: "Wash"
+  },
+  {
+    operator: "Contains",
+    value: "Park"
+  }
 ]);
 ```
-
-
