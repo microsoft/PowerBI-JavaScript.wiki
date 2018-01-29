@@ -29,20 +29,21 @@ var embedConfiguration = {
 ```
 
 You can also change the layout type after loading a report using updateSettings
-Change layout Example:
+### Change layout example:
 ```javascript
 const newSettings = {
-  layoutType: models.LayoutType.MobileLandscape
+    layoutType: models.LayoutType.MobileLandscape
 };
+
 report.updateSettings(newSettings)
 ```
 
-You can check if a page has a specific layout using the hasLayout method:
-Example:
+You can check if a page has a specific layout using the hasLayout method
+### Using hasLayout example:
 ```javascript
 report.getPages().then(function (pages) {
 	pages[0].hasLayout(models.LayoutType.MobilePortrait).then(function(hasLayout) {
-	Log.log(hasLayout);
+	    Log.log(hasLayout);
 	})
 });
 ```
