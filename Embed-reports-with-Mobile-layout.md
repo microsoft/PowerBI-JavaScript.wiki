@@ -1,0 +1,48 @@
+If you are interested on integrating reports in a mobile application, you can now integrate reports with mobile layout.
+
+How to embed a report in mobile layout:
+First you will need to [create a report with mobile layout using Power BI desktop](https://docs.microsoft.com/en-us/power-bi/desktop-create-phone-report).
+After you created the report you can embed it using JavaScript SDK.
+In order to decide in which layout to embed, use the layoutType property of settings in the embed configuration.
+
+There are two layout types dedicated to mobile devices:
+MobilePortrait - Optimized for portrait view (This is the mobile layout you created on Power BI desktop)
+MobileLandscape - Optimized for landscape view. This layout looks like the regular report layout.
+**The layout will be determined by this property regardless of the device actual orientation**
+
+Load a report in mobile layout Example:
+`// Get models. models contains enums that can be used.
+var models = window['powerbi-client'].models;
+
+var embedConfiguration = {
+	type: 'report',
+	id: '5dac7a4a-4452-46b3-99f6-a25915e0fe55',
+	embedUrl: 'https://app.powerbi.com/reportEmbed',
+	tokenType: models.TokenType.Embed,
+	accessToken: 'h4...rf',
+	    settings: {
+                    layoutType: models.LayoutType.MobilePortrait
+       }
+};`
+
+You can also change the layout type after loading a report using updateSettings
+Change layout Example:
+`const newSettings = {
+  layoutType: models.LayoutType.MobileLandscape
+};
+report.updateSettings(newSettings)`
+
+You can check if a page has a specific layout using the hasLayout method:
+Example:
+`report.getPages().then(function (pages) {
+	pages[0].hasLayout(models.LayoutType.MobilePortrait).then(function(hasLayout) {
+	Log.log(hasLayout);
+	})
+});`
+
+HasLayout returns a boolean.
+You can also use phase embedding in order to use hasLayout before loading the report.
+
+**Notes**
+• If you try to embed a report page with MobilePortrait layout and the page does not have a mobile layout, the page will be loaded with MobileLandscape layout.
+• If you want to change page while on mobile layouts it is recommended that you use report.setPage.
