@@ -1,19 +1,37 @@
-The embed configuration is an object that describes what and how to embed.  Its full signature is:
+The embed configuration is an object that describes what and how to embed.
 ```
-export interface IEmbedConfiguration {
-    type?: string;
-    id?: string;
-    uniqueId?: string;
-    embedUrl?: string;
-    tokenType: models.TokenType;
-    accessToken?: string;
-    settings?: models.ISettings;
-    pageName?: string;
-    filters?: models.IFilter[];
-    pageView?: models.PageView;
-    datasetId?: string;
-    permissions?: models.Permissions;
-    viewMode?: models.ViewMode;
+export interface IReportLoadConfiguration {
+  accessToken: string;
+  id: string;
+  settings?: ISettings;
+  pageName?: string;
+  filters?: ReportLevelFilters[];
+  permissions?: Permissions;
+  viewMode?: ViewMode;
+  tokenType?: TokenType;
+}
+
+export interface IReportCreateConfiguration {
+  accessToken: string;
+  datasetId: string;
+  settings?: ISettings;
+  tokenType?: TokenType;
+}
+
+export interface IDashboardLoadConfiguration {
+  accessToken: string;
+  id: string;
+  pageView?: PageView;
+  tokenType?: TokenType;
+}
+
+export interface ITileLoadConfiguration {
+  accessToken: string;
+  id: string;
+  dashboardId: string;
+  tokenType?: TokenType;
+  width?: number;
+  height?: number;
 }
 ```
 This object is used when calling `powerbi.embed(element, embedConfiguration)`. The type is needed to know what type of embed to instantiate and the embedUrl is needed to set the source of the iframe.
