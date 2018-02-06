@@ -18,7 +18,7 @@ Reports:
 - [Open in Fullscreen](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#launch-an-embedded-report-in-fullscreen-mode)
 - [Menu Commands Extension (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Menu-Commands-Extension)
 - [Custom Layout (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Custom-Layout)
-- [Embed Report With Mobile Layout (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-reports-with-Mobile-layout)
+- [Embed For Mobile (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-reports-with-Mobile-layout)
 
 Visuals:
 - [Embed Single Visual (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
