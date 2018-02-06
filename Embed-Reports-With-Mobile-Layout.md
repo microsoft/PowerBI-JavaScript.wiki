@@ -54,3 +54,24 @@ HasLayout returns a boolean.
 * You can use [phased loading](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Phased-Embedding-API) in order to use hasLayout before loading the report.
 * If you try to embed a report page with MobilePortrait layout and the page does not have a mobile layout, the page will be loaded with MobileLandscape layout.
 * if you want to change page while on mobile layouts it is recommended that you use report.setPage.
+
+# How to embed dashboard in mobile device
+The recommended way to embed dashboard in a mobile device is by using "one column" view. This embeds the dashboard tiles in one single column which best fits mobile display.
+
+### Embedding dashboard in one column example:
+```javascript
+// Get models. models contains enums that can be used.
+var models = window['powerbi-client'].models;
+
+var embedConfiguration = {
+	type: 'dashboard',
+	id: '5dac7a4a-4452-46b3-99f6-a25915e0fe54',
+	embedUrl: 'https://app.powerbi.com/dashboardEmbed',
+	tokenType: models.TokenType.Embed,
+	accessToken: 'h4...rf',
+        pageView: "oneColumn"
+};
+
+var $dashboardContainer = $('#dashboardContainer');
+var dashboard= powerbi.embed($dashboardContainer.get(0), embedConfiguration);
+```
