@@ -55,7 +55,7 @@ HasLayout returns a boolean.
 * If you try to embed a report page with MobilePortrait layout and the page does not have a mobile layout, the page will be loaded with MobileLandscape layout.
 * if you want to change page while on mobile layouts it is recommended that you use report.setPage.
 
-# How to embed dashboard in mobile device
+# How to embed dashboard in one column view
 The recommended way to embed dashboard in a mobile device is by using "one column" view. This embeds the dashboard tiles in one single column which best fits mobile display.
 
 ### Embedding dashboard in one column example:
@@ -73,5 +73,5 @@ var embedConfiguration = {
 };
 
 var $dashboardContainer = $('#dashboardContainer');
-var dashboard= powerbi.embed($dashboardContainer.get(0), embedConfiguration);
+var dashboard = powerbi.embed($dashboardContainer.get(0), embedConfiguration);
 ```
