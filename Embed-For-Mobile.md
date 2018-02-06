@@ -1,6 +1,6 @@
-If you are interested on integrating reports in a mobile application, you can now integrate reports with mobile layout.
+If you are interested on integrating Power BI Embedded in a mobile application, you can use the following capabilities to enhance your project.
 
-# How to embed a report in mobile layout 
+# Embed a report in mobile layout 
 First you will need to [create a report with mobile layout using Power BI desktop](https://docs.microsoft.com/en-us/power-bi/desktop-create-phone-report).
 After you created the report you can embed it using JavaScript SDK.
 In order to decide in which layout to embed, use the layoutType property of settings in embed configuration.
@@ -55,10 +55,10 @@ HasLayout returns a boolean.
 * If you try to embed a report page with MobilePortrait layout and the page does not have a mobile layout, the page will be loaded with MobileLandscape layout.
 * if you want to change page while on mobile layouts it is recommended that you use report.setPage.
 
-## Embed report with custom layout
+# Embed report with custom layout
 You can harness the power of [report embed custom layout](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Custom-Layout) to create customized layouts that are optimized for mobile display. 
 
-# How to embed dashboard in one column view
+# Embed dashboard in one column view
 The recommended way to embed dashboard in a mobile device is by using "one column" view. This embeds the dashboard tiles in one single column which best fits mobile display.
 
 ### Embedding dashboard in one column example:
