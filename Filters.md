@@ -27,6 +27,12 @@ Removing filters:
 report.removeFilters();
 ```
 
+Report level filter supports the following types: IBasicFilter | IAdvancedFilter | IRelativeDateFilter. see samples below for more information.
+
+```
+export type ReportLevelFilters = IBasicFilter | IAdvancedFilter | IRelativeDateFilter;
+```
+
 # Page Level and Visual Level Filters
 As you may have read in [Understanding the Object Hierarchy](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-object-hierarchy) report, page, and visual objects all implement the IFilterable interface which means each of these objects can also use `getFilters`, `setFilters`, and `removeFilters` just like reports.
 
@@ -65,6 +71,12 @@ Removing filters:
 page.removeFilters();
 ```
 
+Page level filter supports the following types: IBasicFilter | IAdvancedFilter | IRelativeDateFilter. see samples below for more information.
+
+```
+export type PageLevelFilters = IBasicFilter | IAdvancedFilter | IRelativeDateFilter;
+```
+
 ## Visual Level Filters
 
 Visuals automatically have auto filter for each of the visual's dimensions, these filters will be returned on `getFilters` and will not be removed by `setFilters` or `removeFilters`
@@ -92,6 +104,12 @@ visual.setFilters([filter])
 Removing filters:
 ```
 visual.removeFilters();
+```
+
+Visual level filter supports the following types: IBasicFilter | IAdvancedFilter | IRelativeDateFilter | ITopNFilter | IIncludeExcludeFilter. see samples below for more information.
+
+```
+export type VisualFilterTypes = IBasicFilter | IAdvancedFilter | IRelativeDateFilter | ITopNFilter | IIncludeExcludeFilter;
 ```
 
 > Note: Setting and getting the filter applied by a slicer programmatically, is currently not available.
