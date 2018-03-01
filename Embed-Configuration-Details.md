@@ -110,6 +110,7 @@ By default the report will load the last modified page (i.e. the active page dur
 
 2. **Pre-applied Filters**
 By default the report will load with the filters that are saved to the report; however, you can programmatically apply additional filters by setting the filters property.
+For more information about filters visit https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters.
 
 	```javascript
 	var embedConfig = {
