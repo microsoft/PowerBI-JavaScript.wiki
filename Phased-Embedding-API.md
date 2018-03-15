@@ -62,8 +62,10 @@ var embedContainer = $('#embedContainer')[0];
 var report = powerbi.load(embedContainer, config);
 
 ...
-
-var visuals= report.getVisuals();
+report.on("loaded", function() {
+    var page = report.getPages();
+    ...
+}
 ```
 
 Once the load is completed, a ```'loaded'``` event will be fired (Same as in [Handling Events](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Handling-Events#full-list-of-events-and-their-response-values)). Then, you need to call the ```render()``` function to show the embedded object (see below). After the metadata loads, one can alter properties in the config and set them with the ```render(config)``` call (see below). Note the reportId & embedUrl have to remain the same.
