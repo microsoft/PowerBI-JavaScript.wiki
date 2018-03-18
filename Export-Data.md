@@ -1,10 +1,10 @@
 By using export data API you can export data from visualizations in CSV format.
 
-# Export Data in Power BI
+## Export Data in Power BI
 
 To read about export data in powerbi.com please refer to [Export Data Documentation](https://docs.microsoft.com/en-us/power-bi/power-bi-visualization-export-data)
 
-# Export Data API
+## Export Data API
 
 use exportData method on a Visual Descriptor object in order to get visual data.
 
@@ -18,7 +18,7 @@ exportData method parameters:
 
 2) **rows** - number of rows to return if available.
 
-## Code Sample
+### Code Sample
 
 Example: Export first 100 rows of summarized data.
 
@@ -33,7 +33,7 @@ Example: Export first 100 rows of summarized data.
       });
 ```
 
-## Limitations and considerations
+### Limitations and considerations
 
 - The maximum number of rows that can be exported using API to .csv is 30,000.
 
