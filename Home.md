@@ -20,6 +20,7 @@ Reports:
 - [Custom Layout](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Custom-Layout)
 - [Embed For Mobile](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-For-Mobile)
 - [Bookmarks (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Bookmarks)
+- [Export Data (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Export-Data)
 
 Visuals:
 - [Embed Single Visual (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
