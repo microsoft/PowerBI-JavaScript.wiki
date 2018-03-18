@@ -90,8 +90,10 @@ state: a Base64 serialization of a bookmark state. You can save it and apply it 
 #### Capture and get a current view as a bookmark object, and apply it back on the current session.
 
 A captured state can be saved in application database, and can be applied back on a report in different sessions.
-If a report changes, captured bookmarks may not be valid, it is recommended to recapture the bookmarks.
 Managing permissions and usage of the new bookmark is done by the application.
+
+If a report changes, captured bookmarks may not be valid. It is recommended to recapture the bookmarks.
+
 
 ```javascript
     // Capture the current view
