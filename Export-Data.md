@@ -33,7 +33,7 @@ Example: Export first 100 rows of summarized data.
       });
 ```
 
-### Limitations and considerations
+## Limitations and considerations
 
 - The maximum number of rows that can be exported using API to .csv is 30,000.
 
