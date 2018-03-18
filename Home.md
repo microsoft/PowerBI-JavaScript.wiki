@@ -23,7 +23,7 @@ Reports:
 - [Export Data (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Export-Data)
 
 Visuals:
-- [Embed Single Visual (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
+- [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
 - [Get Visuals in a page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals)
 
 Events:
