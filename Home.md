@@ -35,9 +35,9 @@ Behind the scenes:
 Power BI Azure Embedded (Deprecated):
 - [Embedding using Power BI Azure](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics-Using-Azure-Power-BI-Embedded-(Deprecated))
 
-## Live Demo
-[JavaScript live demo is available.](https://microsoft.github.io/PowerBI-JavaScript/demo/)
-![image](https://cloud.githubusercontent.com/assets/23071967/21962308/5cf80aac-db2b-11e6-8fd1-af342ab5f198.png)
+## Power BI Embedded Playground
+[JavaScript sample tool is available.](https://microsoft.github.io/PowerBI-JavaScript/demo/v2-demo/)
+![image](https://user-images.githubusercontent.com/33126908/37565692-61599198-2ab6-11e8-8926-021c81d9fcca.JPG)
 
 ## Getting started
 - [Documentation - Using Embed Token](https://powerbi.microsoft.com/en-us/documentation/powerbi-developer-embedding-content/)
@@ -58,11 +58,6 @@ Framework Extensions:
 
 Samples:
 - [powerbi-angular-client](https://github.com/Azure-Samples/powerbi-angular-client)
-
-Live Demos:
-- [JavaScript](https://microsoft.github.io/PowerBI-JavaScript/demo/v2-demo/index.html)
-- [Angular](http://azure-samples.github.io/powerbi-angular-client)
-- [Ember](https://microsoft.github.io/PowerBI-Ember)
 
 Help us Improve Power BI:
 - [Power BI UserVoice](https://ideas.powerbi.com)
