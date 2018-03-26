@@ -51,7 +51,7 @@ report.getPages().then(function (pages) {
 HasLayout returns a boolean.
 
 ### Swipe events
-When embedding a report in mobile layout, you can listen on swipe events and trigger custom behavior.
+When embedding a report in mobile layout you can listen on swipe events and trigger custom behavior.
 There are two swipe events, 'swipeStart' & 'swipeEnd' both implement the ISwipeEvent interface:
 
 ```javascript
