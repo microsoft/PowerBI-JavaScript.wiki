@@ -50,6 +50,32 @@ report.getPages().then(function (pages) {
 
 HasLayout returns a boolean.
 
+### Swipe events
+When embedding a report in mobile layout, you can listen on swipe events and trigger custom behavior.
+There are two swipe events, 'swipeStart' & 'swipeEnd' both implement the ISwipeEvent interface:
+
+```javascript
+interface ISwipeEvent {
+  currentPosition: IPosition;
+  startPosition: IPosition;
+}
+
+interface IPosition {
+  x: number;
+  y: number;
+}
+```
+Example of using swipe events:
+
+```javascript
+report.on("swipeEnd", function(event) {
+    const swipeEndEvent = event.detail.swipeEvent;
+    if (swipeEndEvent.currentPosition.x < swipeEndEvent.startPosition.x) {
+        Log.logText("Swipe left detected");
+    }
+});
+```
+
 **Notes**
 * You can use [phased loading](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Phased-Embedding-API) in order to use hasLayout before loading the report.
 * If you try to embed a report page with MobilePortrait layout and the page does not have a mobile layout, the page will be loaded with MobileLandscape layout.
