@@ -114,7 +114,7 @@ bookmark parameter is of type IApplyBookmarkRequest, which is defined as follows
 	}
 	```
 
-        **Examples**
+Examples
 
 	```javascript
 	let embedConfig = {
