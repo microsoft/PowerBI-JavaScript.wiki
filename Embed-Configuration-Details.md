@@ -2,13 +2,14 @@ The embed configuration is an object that describes what and how to embed.
 ```
 export interface IReportLoadConfiguration {
   accessToken: string;
-  id: string;
-  settings?: ISettings;
-  pageName?: string;
+  bookmark?: IApplyBookmarkRequest;
   filters?: ReportLevelFilters[];
+  id: string;
+  pageName?: string;
   permissions?: Permissions;
-  viewMode?: ViewMode;
+  settings?: ISettings;
   tokenType?: TokenType;
+  viewMode?: ViewMode;
 }
 
 export interface IReportCreateConfiguration {
@@ -92,6 +93,44 @@ All settings can be provided as attributes prefixed with `powerbi-settings-` on 
 				language: "en",
 				formatLocale: "es"
 			}
+		}
+	};
+	```
+
+4. **Apply Bookmark on load**
+Using bookmark on load feature you can apply a bookmark by name or by bookmark state.
+Applying a bookmark by name assumes you have a bookmark with the given name saved in your report.
+bookmark parameter is of type IApplyBookmarkRequest, which is defined as follows:
+
+	```javascript
+	type IApplyBookmarkRequest = IApplyBookmarkStateRequest | IApplyBookmarkByNameRequest;
+
+	interface IApplyBookmarkStateRequest {
+	    state: string;
+	}
+
+	interface IApplyBookmarkByNameRequest {
+	    name: string;
+	}
+	```
+
+## Examples
+
+	```javascript
+	let embedConfig = {
+		...
+		bookmark: {
+			name: "Bookmark4f76333c3ea205286501"
+		}
+	};
+	```
+
+	```javascript
+        let bookmarkState = "H4sIAAAAgCZmVuS...G5A6E5f62+EfgTkoWAAA=";
+	let embedConfig = {
+		...
+		bookmark: {
+			state: bookmarkState
 		}
 	};
 	```
