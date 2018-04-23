@@ -32,6 +32,9 @@ name: unique identifier of a bookmark.
 displayName: a display name which will appear in a bookmarks navigation pane.
 state: a Base64 serialization of a bookmark state. You can save it and apply it back to the report using bookmarksManager.applyState method.
 
+### Apply bookmark on load
+To apply a bookmark on report load please read [Embed-Configuration-Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details)
+
 ### Code Samples
 
 #### Get a list of bookmarks.
