@@ -116,24 +116,24 @@ bookmark parameter is of type IApplyBookmarkRequest, which is defined as follows
 
 Examples
 
-	```javascript
-	let embedConfig = {
-		...
-		bookmark: {
-			name: "Bookmark4f76333c3ea205286501"
-		}
-	};
-	```
+```javascript
+let embedConfig = {
+    ...
+    bookmark: {
+	name: "Bookmark4f76333c3ea205286501"
+    }
+};
+```
 
-	```javascript
-        let bookmarkState = "H4sIAAAAgCZmVuS...G5A6E5f62+EfgTkoWAAA=";
-	let embedConfig = {
-		...
-		bookmark: {
-			state: bookmarkState
-		}
-	};
-	```
+```javascript
+let embedConfig = {
+    ...
+    bookmark: {
+	state: bookmarkState
+    }
+};
+```
+
 
 ### Options
 
