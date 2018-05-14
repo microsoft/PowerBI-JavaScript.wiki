@@ -134,6 +134,20 @@ let embedConfig = {
 };
 ```
 
+4. **Transparent Background**
+By default, report background is white with gray margins.
+If default background does not look good into your application, use transparent background settings as follows:
+
+```javascript
+let embedConfig = {
+    ...
+    settings: {
+	background: models.BackgroundType.Transparent
+    }
+};
+```
+
+This way, You can give any style you want to the container div element, the report background will be transparent and the container div element will appear.
 
 ### Options
 
