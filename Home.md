@@ -6,12 +6,13 @@ Embed:
 - [Create Report In Embed View](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Create-Report-in-Embed-View)
 - [Service Configuration](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Service-Details)
 - [Phased Loading API](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Phased-Embedding-API)
+- [Transparent Background (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Transparent-Background)
 
 Reports:
 - [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
 - [Update Embed Token](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Embed-Token)
 - [Page Navigation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Page-Navigation)
-- [Filters (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters)
+- [Filters](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters)
 - [Print a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#print-a-report)
 - [Reload a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#reload-a-report)
 - [Refresh a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#refresh-a-report)
