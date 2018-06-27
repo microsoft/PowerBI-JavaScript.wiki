@@ -11,7 +11,7 @@ Slicers support the following types of filters:
 3. Advanced filters
 4. Relative date filters.
 
-You can read more about creating filter object on [Filters page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters).
+You can read more about creating filter object in [Filters page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters).
 
 ```javascript
 type ISlicerFilter = IBasicFilter | IBasicFilterWithKeys | IAdvancedFilter | IRelativeDateFilter;
@@ -35,6 +35,7 @@ visual.getSlicerState()
 
 ## Set Slicer state
 To set a slicer state you need to create a SlicerState object, [find the slicer visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals) and call a method called setSlicerState with the slicer state you created.
+To reset a slicer, just call setSlicerState with an empty array of filters.
 
 ```javascript
 visual.setSlicerState(state)
@@ -51,7 +52,7 @@ A slicer can be shown from one of various types:
 
 This slicer shows a list, dropdown values (or other views), where you can select single or multiple items to filter the report accordingly.
 
-To change a selection for these types of slicers you need to create a BasicFilter. example:
+To change a selection for these types of slicers you need to create an object of type IBasicFilter. example:
 
 ```javascript
 const basicFilter = {
@@ -73,10 +74,10 @@ visual.setSlicerState({
 [Range slicers](https://docs.microsoft.com/en-us/power-bi/desktop-slicer-numeric-range)
 
 Range slicers support conditions like: Between, Before, After, ..
-To change a selection for range slicers you need to create an AdvancedFilter. example:
+To change a selection for range slicers you need to create an object of type IAdvancedFilter. example:
 
 ```javascript
-const advancedFilter: pbi.models.IAdvancedFilter = {
+const advancedFilter = {
   $schema: "http://powerbi.com/product/schema#advanced",
   target: {
     table: "Store",
@@ -104,9 +105,38 @@ visual.setSlicerState({
 **[Relative date slicers](https://docs.microsoft.com/en-us/power-bi/desktop-slicer-filter-date-range)**
 
 Relative date slicers support conditions like: Last Week, Last 5 Years, ...
-To change a selection for Relative date slicers you need to create an AdvancedFilter. example:
+To change a selection for Relative date slicers you need to create an object of type IRelativeDateFilter. example:
+
+```javascript
+const relativeDateFilter = {
+  $schema: "http://powerbi.com/product/schema#relativeDate",
+  target: {
+    table: "Sales",
+    column: "OrderDate"
+  },
+  operator: pbi.models.RelativeDateOperators.InLast,
+  timeUnitsCount: 30,
+  timeUnitType: pbi.models.RelativeDateFilterTimeUnit.Days,
+  includeToday: true,
+  filterType: pbi.models.FilterType.RelativeDate
+};
+
+visual.setSlicerState({
+    filters: [relativeDateFilter]
+});
+```
+
+Again, You can read more about creating filter object in [Filters page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters).
 
 # Custom slicers
 
+To get custom slicer selection, call getSlicerState. This works the same as in native slicers.
+To set custom slicer selection, you need to create an object of type ISlicerFilter, which can be of different types: IBasicFilter, IAdvancedFilter and more. see above.
+
+Different custom slicers (custom visual slicers) support different type of filters. To understand what the filter type you need to create in order to change the slicer, you may call visual.getSlicerState() on the specific slicer you need to change.
+
 # Limitations
+
+- Legacy custom slicers are not supported.
+- Native slicers support only one filter.
 
