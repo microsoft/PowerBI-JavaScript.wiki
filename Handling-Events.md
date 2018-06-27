@@ -59,7 +59,8 @@ Dashboards
 
 ```
 tileClicked
-       Raised when end user clicks a tile. event properties are:
+       Raised when end user clicks a tile. tileClicked event is not raised for pinned live pages.
+       Event properties are:
            tileId: id of clicked tile.
            reportEmbedUrl: Embed Url of the original report the tile created from (if any)
            pageName: name of the page the tile created from (if any)
