@@ -1,4 +1,4 @@
-As you may have read from the [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details) page, you can change slicer selection when loading a report. Using slicers APIs, You can also get and set slicer state.
+Using slicer APIs, You can also get and set slicers state. In addition, you can use load config to change slicer state when loading a report
 
 You may want to read [Slicer Docs](https://docs.microsoft.com/en-us/power-bi/power-bi-visualization-slicers) about how to use slicers in Power BI.
 
@@ -135,11 +135,6 @@ To set custom slicer selection, you need to create an object of type ISlicerFilt
 
 Different custom slicers (custom visual slicers) support different type of filters. To understand what the filter type you need to create in order to change the slicer, you may call visual.getSlicerState() on the specific slicer you need to change.
 
-# Sync Slicers
-
-There is no API to change the slicers sync configuration.
-But, sync configuration saved in the report will be respected in slicer APIs. That means, if you set a slicer through the API, all slicers in the same sync group will be affected.
-
 # Setting Slicers on report load
 
 Slicers parameter added to load config. This way, you can change each slicer by id on report load.
@@ -167,6 +162,13 @@ interface IReportLoadConfiguration {
 
 Be careful when setting slicers on load if slicers and in the same sync group.
 If you pass multiple slicers to change on load, and they are in the same sync group, the result will be unexpected.
+
+# Sync Slicers
+
+There is no API to change the slicers sync configuration.
+But, sync configuration saved in the report will be respected in slicer APIs. That means, if you set a slicer through the API, all slicers in the same sync group will be affected.
+
+Read more about slicers sync in [Slicers docs](https://docs.microsoft.com/en-us/power-bi/power-bi-visualization-slicers#sync-and-use-slicers-on-other-pages)
 
 # Limitations
 
