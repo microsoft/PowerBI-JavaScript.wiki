@@ -71,7 +71,7 @@ visual.setSlicerState({
 });
 ```
 
-[Range slicers](https://docs.microsoft.com/en-us/power-bi/desktop-slicer-numeric-range)
+**[Range slicers](https://docs.microsoft.com/en-us/power-bi/desktop-slicer-numeric-range)**
 
 Range slicers support conditions like: Between, Before, After, ..
 To change a selection for range slicers you need to create an object of type IAdvancedFilter. example:
@@ -135,8 +135,42 @@ To set custom slicer selection, you need to create an object of type ISlicerFilt
 
 Different custom slicers (custom visual slicers) support different type of filters. To understand what the filter type you need to create in order to change the slicer, you may call visual.getSlicerState() on the specific slicer you need to change.
 
+# Sync Slicers
+
+There is no API to change the slicers sync configuration.
+But, sync configuration saved in the report will be respected in slicer APIs. That means, if you set a slicer through the API, all slicers in the same sync group will be affected.
+
+# Setting Slicers on report load
+
+Slicers parameter added to load config. This way, you can change each slicer by id on report load.
+To do this, you should pass an array of ISlicer, where each ISlicer contains a slicer selector and a slicer state.
+The slicer selector selects a slicer to change.
+
+```javascript
+interface ISlicer {
+  // Selects a slicer to change.
+  selector: SlicerSelector;
+
+  // A new state of the slicer
+  state: ISlicerState;
+}
+
+// Use slicers parameter in load config to set slicers on load.
+interface IReportLoadConfiguration {
+  ...
+  slicers?: ISlicer[];
+  ...
+}
+```
+
+**Note**
+
+Be careful when setting slicers on load if slicers and in the same sync group.
+If you pass multiple slicers to change on load, and they are in the same sync group, the result will be unexpected.
+
 # Limitations
 
 - Legacy custom slicers are not supported.
 - Native slicers support only one filter.
+- Calling setSlicerState on a visual which is not a slicer will return rejected promise with an error: “Operation works on slicers only”.
 
