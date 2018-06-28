@@ -21,7 +21,40 @@ interface ISlicerState {
 }
 ```
 
+**Example of slicer state**
+
+```javascript
+let slicerState = {
+    filters: [{
+      $schema: "http://powerbi.com/product/schema#advanced",
+      target: {
+        table: "Store",
+        column: "Number"
+      },
+      logicalOperator: "And",
+      conditions: [
+        {
+          operator: "GreaterThanOrEqual",
+          value: 30
+        },
+        {
+          operator: "LessThan",
+          value: 40
+        }
+      ],
+      filterType: pbi.models.FilterType.AdvancedFilter
+  }]
+}
+```
+
 # Slicer APIs
+
+Slicer APIs has methods which allow you to get and set slicer state.
+
+```javascript
+getSlicerState(): Promise<models.ISlicerState>;
+setSlicerState(state: models.ISlicerState): Promise<void>;
+```
 
 ## Get Slicer state
 To get a slicer state you need to [find the slicer visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals) and call a method called getSlicerState on this visual.
@@ -32,6 +65,11 @@ visual.getSlicerState()
      ...
  });
 ```
+
+Result is of type ISlicerState. You can find an example of ISlicerState above.
+
+**Default state case**
+If the slicer is in default state (i.e. no filter applied), getSlicerState will give ISlicerState with empty array of filters.
 
 ## Set Slicer state
 To set a slicer state you need to create a SlicerState object, [find the slicer visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals) and call a method called setSlicerState with the slicer state you created.
@@ -130,12 +168,16 @@ Again, You can read more about creating filter object in [Filters page](https://
 
 # Custom slicers
 
+_Note_: Custom slicers expected to reach production on July 13, 2018.
+
 To get custom slicer selection, call getSlicerState. This works the same as in native slicers.
 To set custom slicer selection, you need to create an object of type ISlicerFilter, which can be of different types: IBasicFilter, IAdvancedFilter and more. see above.
 
 Different custom slicers (custom visual slicers) support different type of filters. To understand what the filter type you need to create in order to change the slicer, you may call visual.getSlicerState() on the specific slicer you need to change.
 
 # Setting Slicers on report load
+
+_Note_: Custom slicers expected to reach production on July 6, 2018.
 
 Slicers parameter added to load config. This way, you can change each slicer by id on report load.
 To do this, you should pass an array of ISlicer, where each ISlicer contains a slicer selector and a slicer state.
