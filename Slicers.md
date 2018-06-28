@@ -69,6 +69,7 @@ visual.getSlicerState()
 Result is of type ISlicerState. You can find an example of ISlicerState above.
 
 **Default state case**
+
 If the slicer is in default state (i.e. no filter applied), getSlicerState will give ISlicerState with empty array of filters.
 
 ## Set Slicer state
