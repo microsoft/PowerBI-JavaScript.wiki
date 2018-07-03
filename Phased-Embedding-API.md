@@ -28,7 +28,7 @@ To improve the end-user experience and provide more flexibility for developers, 
 // Create embedding config
 var config= {
     type: 'report',
-    baseUrl: 'https://embedded.powerbi.com/reportEmbed',
+    embedUrl: 'https://app.powerbi.com/reportEmbed',
 };
 
 var element = powerbi.preload(config);
