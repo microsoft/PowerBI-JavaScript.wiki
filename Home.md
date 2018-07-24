@@ -23,6 +23,7 @@ Reports:
 - [Embed For Mobile](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-For-Mobile)
 - [Bookmarks (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Bookmarks)
 - [Export Data (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Export-Data)
+- [Visual header visibility (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Visual-header-visibility)
 
 Visuals:
 - [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
