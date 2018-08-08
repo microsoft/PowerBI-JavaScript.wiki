@@ -166,16 +166,12 @@ Again, You can read more about creating filter object in the [filters documentat
 
 # Custom visual slicers
 
-_Note_: _Custom visual slicers expected to reach production on July 13, 2018._
-
 To get custom slicer selection, call getSlicerState. This works the same as in native slicers.
 To set custom slicer selection, you need to create an object of type ISlicerFilter, which can be of the following types: IBasicFilter, IAdvancedFilter and more. see above.
 
 Different custom visual slicers support different types of filters. To determine the filter type required to modify the slicer, you should call visual.getSlicerState().
 
 # Setting Slicers on report load
-
-_Note_:_ Custom slicers expected to reach production on July 6, 2018._
 
 report load configuration supports modifying **slicers** state. This way, you can modify each slicer by id on report load.
 To do this, you should pass an array of ISlicer, where each ISlicer contains a slicer selector and a slicer state.
@@ -196,6 +192,39 @@ interface IReportLoadConfiguration {
   slicers?: ISlicer[];
   ...
 }
+```
+
+### Flat difinition of SlicerSelector
+
+```javascript
+interface ISlicerSelector {
+  $schema: string;
+  visualName: string;
+}
+```
+
+### Example of load configuration with slicers
+
+```javascript
+let slicers = [
+  {
+    selector: {
+      $schema: "http://powerbi.com/product/schema#visualSelector",
+      visualName: "d1feb8891635af3b335a"
+    },
+    state: {
+      filters: [
+        {"$schema":"http://powerbi.com/product/schema#advanced","target":{"table":"Store","column":"StoreNumber"},"filterType":0,"logicalOperator":"And","conditions":[{"operator":"GreaterThanOrEqual","value":37.0000001},{"operator":"LessThanOrEqual","value":575.9999999}]}
+      ]
+    }
+  }
+];
+
+embedConfig = {
+  ...
+  slicers: slicers,
+  ...
+};
 ```
 
 **Note**
