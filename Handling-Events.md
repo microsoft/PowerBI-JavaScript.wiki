@@ -14,6 +14,7 @@ error
            message: string; // A general message that describes the operation that failed (example: "Could not set page")
            detailedMessage?: string; // Detailed message that describes the error
            errorCode?: string;  //  Short message that describes the error
+           level?: TraceType // The level of the error (example: 'Fatal')
            technicalDetails?: ITechnicalDetails;
         }
 
