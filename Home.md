@@ -41,7 +41,7 @@ Power BI Azure Embedded (Deprecated):
 - [Embedding using Power BI Azure](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics-Using-Azure-Power-BI-Embedded-(Deprecated))
 
 ## Power BI Embedded Playground
-[Embedded Playground is now available.](https://microsoft.github.io/PowerBI-JavaScript/demo/v2-demo/)
+[Embedded Playground is now available](https://microsoft.github.io/PowerBI-JavaScript/demo/v2-demo/)
 
 ![image](https://user-images.githubusercontent.com/33126908/44309302-41a8ba00-a3cd-11e8-9840-5e9ae44410a3.png)
 
