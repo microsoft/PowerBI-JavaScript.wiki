@@ -32,7 +32,7 @@ report.on('error', (errorObject) => {
     console.log(err);
 });
 ```
-It is also possible to implement a 'debug mode' as part of the application, to simplify debugging of embedded elements. 
+To simplify debugging of embedded elements, it is possible to implement a 'debug mode' as part of the application.<br> 
 Here is an example for such implementation:
 ```javascript
 // Embed the report and display it within the div container.
