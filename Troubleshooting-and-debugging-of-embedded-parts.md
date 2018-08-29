@@ -23,7 +23,7 @@ var embedContainer = $('#embedContainer')[0];
 // Get a reference to the embedded report.
 var report = powerbi.get(embedContainer);
 	
-[AS] // Add a listener to 'error' events
+// Add a listener to 'error' events
 report.on('error', (errorObject) => {
     const err = errorObject.detail;
 
