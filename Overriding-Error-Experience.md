@@ -17,8 +17,8 @@ var config= {
 	  id: embedReportId,
 	  permissions: permissions,
 	  settings: {
-		  hideErrors: true
-   }
+	      hideErrors: true
+          }
 };
 ```
 When you hide the error messages **you become responsible** for error treatment. 
