@@ -11,7 +11,7 @@ interface IError {
     technicalDetails?: ITechnicalDetails;
 }
 ```
-• Other errors (errors that are not loading/rendering related) can be handled by directly calling the 'catch' method after the JavaScript API function is called, they also return the IError object.
+> Note: Other errors (errors that are not loading/rendering related) can be handled by directly calling the 'catch' method after the JavaScript API function is called, they also return the IError object.
 An example for this scenario can be found in [update settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings) or [export data](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Export-Data) documentation. This type of errors will not be further discussed on this article.
 
 In order to get an 'error' event, one should listen on the event using the 'on' method after embedding a report.
