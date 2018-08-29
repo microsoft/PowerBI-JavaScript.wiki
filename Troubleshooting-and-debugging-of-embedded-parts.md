@@ -48,7 +48,7 @@ if (isDebugMode === 'true') {
 	    const err = errorObject.detail;
                
 	    // Print error to console
-               console.log(`Error occurred: ${err.message}. Detailed error message: ${err.detailedMessage}`);
+            console.log(`Error occurred: ${err.message}. Detailed error message: ${err.detailedMessage}`);
 	    console.log(err);
 		
 	    // Telemetry handling (it is recommended to implement telemetry for your app)
