@@ -15,8 +15,7 @@ interface IError {
 An example for this scenario can be found in [update settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings) or [export data](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Export-Data) documentation. This type of errors will not be further discussed on this article.
 
 In order to get an 'error' event, one should listen on the event using the 'on' method after embedding a report.
-One can debug his app directly from the browsers console by, for example, one can simply debug his application directly from the browser console, by entering the following snippet after embedding a report:<br>
-...
+One can debug his app directly from the browsers console by, for example, one can simply debug his application directly from the browser console, by entering the following snippet after embedding a report:
 ```javascript
 // Get a reference to the embedded report HTML element
 var embedContainer = $('#embedContainer')[0];
@@ -34,8 +33,7 @@ report.on('error', (errorObject) => {
 });
 ```
 It is also possible to implement a 'debug mode' as part of the application, to simplify debugging of embedded elements. 
-Here is an example for such implementation:<br>
-...
+Here is an example for such implementation:
 ```javascript
 // Embed the report and display it within the div container.
 var report = powerbi.embed(embedContainer, config);
