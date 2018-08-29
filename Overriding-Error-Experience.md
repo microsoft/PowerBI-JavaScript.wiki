@@ -87,8 +87,8 @@ var config= {
 
 // Get a reference to the embedded report HTML element
 var embedContainer = $('#embedContainer')[0];
-// Embed the report and display it within the div container
-Var report = powerbi.embed(embedContainer, config);
+// Embed the report and display it within the div container
+var report = powerbi.embed(embedContainer, config);
 
 // Report.off removes a given event handler if it exists.
 report.off("error");
@@ -109,7 +109,7 @@ report.on("error", function(event) {
 		// refresh token
 		// this function is not implemented as part of this solution
 		// you can implement your own function here
-		Var newAccessToken = refreshToken();
+		var newAccessToken = refreshToken();
 		
 		// Get a reference to the embedded report HTML element
 		var embedContainer = $('#embedContainer')[0];
