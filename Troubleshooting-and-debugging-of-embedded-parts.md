@@ -4,11 +4,11 @@ An 'error' event is fired when an error occurs on the loading or rendering proce
 An 'error' event returns the IError object:
 ```javascript
 interface IError {
-	message: string;
-	detailedMessage?: string;
-	errorCode?: string;
-	level?: TraceType;
-	technicalDetails?: ITechnicalDetails;
+    message: string;
+    detailedMessage?: string;
+    errorCode?: string;
+    level?: TraceType;
+    technicalDetails?: ITechnicalDetails;
 }
 ```
 • Other errors (errors that are not loading/rendering related) can be handled by directly calling the 'catch' method after the JavaScript API function is called, they also return the IError object.
@@ -44,16 +44,16 @@ var isDebugMode = GetParameterByName('debug', window.location);
 // If there is a debug url param then enter debug mode,
 // listen to 'error' event and handle errors
 if (isDebugMode === 'true') {
-	report.on('error', (errorObject) => {
-	    const err = errorObject.detail;
+    report.on('error', (errorObject) => {
+        const err = errorObject.detail;
                
-	    // Print error to console
-            console.log(`Error occurred: ${err.message}. Detailed error message: ${err.detailedMessage}`);
-	    console.log(err);
+        // Print error to console
+        console.log(`Error occurred: ${err.message}. Detailed error message: ${err.detailedMessage}`);
+        console.log(err);
 		
-	    // Telemetry handling (it is recommended to implement telemetry for your app)
-	    // telemetryService.logEvent(new ErrorEvent(err));
-	});
+        // Telemetry handling (it is recommended to implement telemetry for your app)
+        // telemetryService.logEvent(new ErrorEvent(err));
+    });
 }
 ```
 ## Troubleshooting
