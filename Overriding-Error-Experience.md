@@ -74,15 +74,15 @@ var permissions = models.Permissions.View;
 // This also includes settings and options such as filters
 // You can find more information at https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details
 var config= {
-	type: 'report',
-	tokenType: models.TokenType.Embed,
-	accessToken: accessToken,
-	embedUrl: embedUrl,
-	id: embedReportId,
-	permissions: permissions,
-	settings: {
-		hideErrors: true
-	}
+    type: 'report',
+    tokenType: models.TokenType.Embed,
+    accessToken: accessToken,
+    embedUrl: embedUrl,
+    id: embedReportId,
+    permissions: permissions,
+    settings: {
+        hideErrors: true
+    }
 };
 
 // Get a reference to the embedded report HTML element
@@ -95,35 +95,35 @@ report.off("error");
 
 // Report.on will add an event handler that handles errors.
 report.on("error", function(event) {
-	const error = event.detail;
+    const error = event.detail;
 
-	// If error is not Fatal log the error and continue
-	if(error.level !== models.TraceType.Fatal) {
-		Log.log(error);
-		return;
-	}
+    // If error is not Fatal log the error and continue
+    if(error.level !== models.TraceType.Fatal) {
+        Log.log(error);
+	return;
+    }
 
-	// if the error is TokenExpired refresh the token
-	// else, show error dialog
-	if(error.message === models.CommonErrorCode.TokenExpired) {
-		// refresh token
-		// this function is not implemented as part of this solution
-		// you can implement your own function here
-		var newAccessToken = refreshToken();
+    // if the error is TokenExpired refresh the token
+    // else, show error dialog
+    if(error.message === models.CommonErrorCode.TokenExpired) {
+        // refresh token
+	// this function is not implemented as part of this solution
+	// you can implement your own function here
+	var newAccessToken = refreshToken();
 		
-		// Get a reference to the embedded report HTML element
-		var embedContainer = $('#embedContainer')[0];
+	// Get a reference to the embedded report HTML element
+	var embedContainer = $('#embedContainer')[0];
 		
-		// Get a reference to the embedded report.
-	        var report = powerbi.get(embedContainer);
+	// Get a reference to the embedded report.
+	var report = powerbi.get(embedContainer);
 		
-		// Set new access token
-		report.setAccessToken(newAccessToken);
-	} else {
-		// show error dialog with detailed message from error over the iframe
-		// this function is not implemented as part of this solution
-		// you can implement your own function here
-		showError(error.detailedMessage);
-	}
+	// Set new access token
+	report.setAccessToken(newAccessToken);
+    } else {
+	// show error dialog with detailed message from error over the iframe
+	// this function is not implemented as part of this solution
+	// you can implement your own function here
+	showError(error.detailedMessage);
+    }
 });
-```
+``` 
