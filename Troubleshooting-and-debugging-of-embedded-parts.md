@@ -1,6 +1,6 @@
 ## Getting the IError object from 'error' event
 The process of debugging & troubleshooting the embedded parts of your application, while developing or on a production application, starts with 'error' events.
-An 'error' event is fired when an error occurs on the loading or rendering process.
+An 'error' event is fired when an error occurs on the loading or rendering process.<br>
 An 'error' event returns the IError object:
 ```javascript
 interface IError {
