@@ -10,15 +10,15 @@ Instead of this default error:
 In order to override default error messages you need to set 'hideErrors' property in loadConfiguration to true:
 ```javascript
 var config= {
-	  type: 'report',
-	  tokenType: models.TokenType.Embed,
-	  accessToken: accessToken,
-	  embedUrl: embedUrl,
-	  id: embedReportId,
-	  permissions: permissions,
-	  settings: {
-	      hideErrors: true
-          }
+    type: 'report',
+    tokenType: models.TokenType.Embed,
+    accessToken: accessToken,
+    embedUrl: embedUrl,
+    id: embedReportId,
+    permissions: permissions,
+    settings: {
+        hideErrors: true
+    }
 };
 ```
 When you hide the error messages **you become responsible** for error treatment. 
@@ -34,21 +34,21 @@ report.on("error", function(event) {
 To make it easier to handle errors we have added the 'level' property to the IError object:
 ```javascript
 interface IError {
-	message: string;
-	detailedMessage?: string;
-	errorCode?: string;
-	level?: TraceType;
-	technicalDetails?: ITechnicalDetails;
+    message: string;
+    detailedMessage?: string;
+    errorCode?: string;
+    level?: TraceType;
+    technicalDetails?: ITechnicalDetails;
 }
 
 enum TraceType {
-	Information = 0,
-	Verbose = 1,
-	Warning = 2,
-	Error = 3,
-	ExpectedError = 4,
-	UnexpectedError = 5,
-	Fatal = 6,
+    Information = 0,
+    Verbose = 1,
+    Warning = 2,
+    Error = 3,
+    ExpectedError = 4,
+    UnexpectedError = 5,
+    Fatal = 6,
 }
 ```
 The most important level is 'Fatal'. A 'Fatal' error refers to an error that makes the report unresponsive. It is very recommended to treat these errors, if you won't treat these errors the end user will face an unresponsive or broken report with no error message.<br>
