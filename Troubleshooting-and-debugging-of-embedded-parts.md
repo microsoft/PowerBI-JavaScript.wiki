@@ -58,5 +58,5 @@ if (isDebugMode === 'true') {
 ```
 ## Troubleshooting
 Once acquired, the IError object can be used to understand what is causing the error.
-To do that, one should look at the appropriate common [errors table](), i.e, the table that fits the embed type that was used,
+To do that, one should look at the appropriate common [errors table](https://docs.microsoft.com/en-us/power-bi/developer/embedded-troubleshoot#troubleshooting-your-embedded-application-with-the-ierror-object), i.e, the table that fits the embed type that was used,
 and compare the IError properties with the ones in the table.
