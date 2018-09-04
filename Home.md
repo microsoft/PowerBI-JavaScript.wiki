@@ -7,6 +7,7 @@ Embed:
 - [Service Configuration](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Service-Details)
 - [Phased Loading API](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Phased-Embedding-API)
 - [Transparent Background (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Transparent-Background)
+- [Troubleshooting and debugging of embedded parts (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Troubleshooting-and-debugging-of-embedded-parts)
 
 Reports:
 - [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
@@ -24,6 +25,7 @@ Reports:
 - [Bookmarks (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Bookmarks)
 - [Export Data (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Export-Data)
 - [Visual header visibility (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Visual-header-visibility)
+- [Overriding Error Experience (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Overriding-Error-Experience)
 
 Visuals:
 - [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
