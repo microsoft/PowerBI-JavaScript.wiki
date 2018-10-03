@@ -48,7 +48,7 @@ In order to interact with the new report you need to embed it in the same way th
 ```javascript
 var embedConfiguration = {
     accessToken: 'eyJ0eXAiO...Qron7qYpY9MJ',
-    embedUrl: 'https://embedded.powerbi.com/appTokenReportEmbed',
+    embedUrl: 'https://embedded.powerbi.com/ReportEmbed',
     reportId: '5dac7a4a-4452-46b3-99f6-a25915e0fe54',
 };
 
