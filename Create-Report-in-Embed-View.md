@@ -13,7 +13,7 @@ Find full article in [Microsoft Docs](https://docs.microsoft.com/en-us/azure/pow
 ```javascript
 var embedCreateConfiguration = {
     accessToken: 'eyJ0eXAiO...Qron7qYpY9MI',
-    embedUrl: 'https://embedded.powerbi.com/appTokenReportEmbed',
+    embedUrl: 'https://embedded.powerbi.com/ReportEmbed',
     datasetId: '5dac7a4a-4452-46b3-99f6-a25915e0fe55',
 };
 
