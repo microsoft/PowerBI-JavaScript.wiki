@@ -1,9 +1,5 @@
-By using clone visual API you can create a copy of existing visuals into active page.
-
-## Clone Visual
-
-use clone visual API to clone a specific visual.
-It's helpful when you want to create copies of one visual with different filters.
+Use clone visual API to clone a specific visual into active page.
+It's helpful when you want to create copies of one visual with different filters or different layout.
 
 ## API Definition
 
