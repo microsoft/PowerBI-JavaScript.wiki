@@ -107,6 +107,26 @@ visual.setSlicerState({
 });
 ```
 
+If the slicer target is a hierarchy, you need to provide a target of type IFilterHierarchyTarget. example:
+
+```javascript
+const basicFilter = {
+  $schema: "http://powerbi.com/product/schema#basic",
+  target: {
+    table: "Store",
+    hierarchy: "Country",
+    hierarchyLevel: "Code"
+  },
+  operator: "In",
+  values: [456, 943],
+  filterType: pbi.models.FilterType.BasicFilter
+};
+
+visual.setSlicerState({
+    filters: [basicFilter]
+});
+```
+
 **[Range slicers](https://docs.microsoft.com/en-us/power-bi/desktop-slicer-numeric-range)**
 
 Range slicers support conditions such as: Between, Before, After, ..
