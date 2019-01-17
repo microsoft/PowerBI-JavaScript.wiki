@@ -3,7 +3,7 @@
 ## Background
 
 Power BI gives the ability to apply a color theme to your entire report, such as corporate colors, seasonal coloring, or other color themes. When you apply a Report Theme, all visuals in your report use the colors from your selected theme. You will find additional information about the feature in this document:  https://docs.microsoft.com/en-us/power-bi/desktop-report-themes
-The theme itself is defined by a JSON file in a format described in this section: https://docs.microsoft.com/en-us/power-bi/desktop-report-themes#report-theme-json-file-format
+The theme settings should be defined in a JSON file in a format described in this section: https://docs.microsoft.com/en-us/power-bi/desktop-report-themes#report-theme-json-file-format
 
 ## Functionality
 A report can be saved and published with a theme applied on it and this will be the default theme for this report when it will be loaded in Power BI Service and Power BI Embedded.
