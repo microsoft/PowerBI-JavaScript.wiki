@@ -1,9 +1,7 @@
-# Apply Report Themes
-
 ## Background
 
-Power BI gives the ability to apply a color theme to your entire report, such as corporate colors, seasonal coloring, or other color themes. When you apply a Report Theme, all visuals in your report use the colors from your selected theme. You will find additional information about the feature in this document:  https://docs.microsoft.com/en-us/power-bi/desktop-report-themes
-The theme settings should be defined in a JSON file in a format described in this section: https://docs.microsoft.com/en-us/power-bi/desktop-report-themes#report-theme-json-file-format
+Power BI gives the ability to apply a styling theme to your entire report, such as corporate colors, seasonal coloring, or other custom styles. When you apply a Report Theme, all visuals in your report use the style from your selected theme. You will find additional information about the feature in this document: [Use Report Themes in Power BI Desktop](https://docs.microsoft.com/en-us/power-bi/desktop-report-themes).
+The theme settings should be defined in a JSON file in a format described in this section: [Report theme JSON file format](https://docs.microsoft.com/en-us/power-bi/desktop-report-themes#report-theme-json-file-format)
 
 ## Functionality
 A report can be saved and published with a theme applied on it and this will be the default theme for this report when it will be loaded in Power BI Service or Power BI Embedded.
@@ -14,11 +12,11 @@ It allows for example to load the same report with different themes to different
 The applied theme can also be changed after the report is loaded, to support scenarios where the end-user selects a theme from a list and see the style changes applied to the report immediately without reloading.
 
 Finally a new embedded report can be created with a theme applied on it. New visuals added to the report will respect the theme colours. 
-See also the 'Create Report in Embed View' page: https://github.com/Microsoft/PowerBI-JavaScript/wiki/Create-Report-in-Embed-View
+See also the ['Create Report Embed View'](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Create-Report-in-Embed-View) page:
 
 ## Interfaces and APIs
 An object of type IReportTheme can be passed to the embedded configuration or to the applyTheme API to support the scenarios mentioned above.
-This object should have a single parameter name themeJson with any type. This field should contains the object read from the JSON file containing the themes settings (See https://docs.microsoft.com/en-us/power-bi/desktop-report-themes#report-theme-json-file-format)
+This object should have a single parameter name themeJson with any type. This field should contains the object read from the JSON file containing the themes settings (See [Report theme JSON file format](https://docs.microsoft.com/en-us/power-bi/desktop-report-themes#report-theme-json-file-format)).
 Calling the resetTheme API returns to the default theme of the report.
 ```javascript
 
@@ -102,4 +100,4 @@ report.resetTheme();
 ```
 
 ## Limitations & considerations
-A few exceptions apply on theme style applying, and they are described in this article. https://docs.microsoft.com/en-us/power-bi/desktop-report-themes#situations-when-report-theme-colors-wont-stick-to-your-reports
+A few exceptions apply on theme style applying, and they are described in this article: [Situations when Report Theme colors won't stick to your reports](https://docs.microsoft.com/en-us/power-bi/desktop-report-themes#situations-when-report-theme-colors-wont-stick-to-your-reports)
