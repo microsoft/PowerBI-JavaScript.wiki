@@ -21,19 +21,19 @@ Calling the resetTheme API returns to the default theme of the report.
 ```javascript
 
 /**
- * Configuration settings for Power BI embed components
- *
- * @export
- * @interface IEmbedConfiguration
- */
+  * Configuration settings for Power BI embed components
+  *
+  * @export
+  * @interface IEmbedConfiguration
+  */
 export interface IEmbedConfiguration extends IEmbedConfigurationBase {
   ...
   theme?: models.IReportTheme;
 }
 
-/*
- * Report Theme
- */
+/**
+  * Report Theme
+  */
 
 export interface IReportTheme {}
 export interface ICustomTheme extends IReportTheme {
@@ -48,10 +48,10 @@ export interface ICustomTheme extends IReportTheme {
 applyTheme(theme: models.IReportTheme): Promise<void>;
 
 /**
-* Reset and apply the default theme of the report
-*
-* report.resetDefaultTheme();
-*/
+  * Reset and apply the default theme of the report
+  *
+  * report.resetDefaultTheme();
+  */
 resetDefaultTheme(): Promise<void>;
 ```
 ## Examples
