@@ -1,17 +1,17 @@
 ## Background
 
-Power BI gives the ability to apply a styling theme to your entire report, such as corporate colors, seasonal coloring, or other custom styles. When you apply a Report Theme, all visuals in your report use the style from your selected theme. You will find additional information about the feature in this document: [Use Report Themes in Power BI Desktop](https://docs.microsoft.com/en-us/power-bi/desktop-report-themes).
+Power BI gives the ability to apply a style theme to your entire report, such as corporate colors, seasonal coloring, or other custom styles. When you apply a Report Theme, all visuals in your report use the style from your selected theme. You will find additional information about the feature in this document: [Use Report Themes in Power BI Desktop](https://docs.microsoft.com/en-us/power-bi/desktop-report-themes).
 The theme settings should be defined in a JSON file in a format described in this section: [Report theme JSON file format](https://docs.microsoft.com/en-us/power-bi/desktop-report-themes#report-theme-json-file-format)
 
 ## Functionality
-A report can be saved and published with a theme applied on it and this will be the default theme for this report when it will be loaded in Power BI Service or Power BI Embedded.
+A report can be saved and published with a theme applied on it and this will be the default theme for this report when it will be loaded in Power BI Service or Power BI embedded analytics.
 
-Developers using Power BI Embedded have also the ability to embed a report with a custom theme applied instead of the default theme of the report.
+Developers using Power BI embedded analytics have also the ability to embed a report with a custom theme applied instead of the default theme of the report.
 It allows for example to load the same report with different themes to different users according to their settings.
 
 The applied theme can also be changed after the report is loaded, to support scenarios where the end-user selects a theme from a list and see the style changes applied to the report immediately without reloading.
 
-Finally a new embedded report can be created with a theme applied on it. New visuals added to the report will respect the theme colours. 
+Finally a new embedded report can be created with a theme applied on it. New visuals added to the report will respect the theme style. 
 See also the ['Create Report Embed View'](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Create-Report-in-Embed-View) page:
 
 ## Interfaces and APIs
@@ -100,4 +100,5 @@ report.resetTheme();
 ```
 
 ## Limitations & considerations
-A few exceptions apply on theme style applying, and they are described in this article: [Situations when Report Theme colors won't stick to your reports](https://docs.microsoft.com/en-us/power-bi/desktop-report-themes#situations-when-report-theme-colors-wont-stick-to-your-reports)
+* Using the applyTheme API described above, will override the actual theme entirely with the new JSON file, it will not extend the configuration of the actual theme.
+* A few exceptions apply on theme style applying, and they are described in this article: [Situations when Report Theme colors won't stick to your reports](https://docs.microsoft.com/en-us/power-bi/desktop-report-themes#situations-when-report-theme-colors-wont-stick-to-your-reports)
