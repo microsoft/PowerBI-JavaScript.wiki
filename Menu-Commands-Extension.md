@@ -174,7 +174,7 @@ You can now control the location of the menu command extension, by using the `me
 The menu command extension can be placed at the top or at the bottom of the menu.
 > Note: When adding more than one command to the top of the menu, the last command added will be at the top.
 
-![image](https://user-images.githubusercontent.com/41535579/51675045-36406700-1fdb-11e9-90d5-c2cc4526d930.png)
+![image](https://user-images.githubusercontent.com/41535579/51675462-6b00ee00-1fdc-11e9-83f9-784d99446458.png)
 
 For example, using the code below you can set the options menu command extension at the top of the menu, and the context menu command at the bottom of the menu (default).
 
