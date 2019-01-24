@@ -44,7 +44,7 @@ interface IVisualSettings {
 ```
 
 ## Selectors
-Selectors are the way to indicate on which objects the settings are applicable. The selector is optional, and when it don't appear, it means the settings are applicable for all the visuals in the report. The only type of selector supported now is a selector by visualName. It means that if you want to use it, you will need to know the visualName using GetVisuals.  
+Selectors are the way to indicate on which objects the settings are applicable. The selector is optional, and when it doesn't appear, it means the settings are applicable for all the visuals in the report. The only type of selector supported now is a selector by visualName. It means that if you want to use it, you will need to know the visualName using GetVisuals.  
 
 ## Examples
 
@@ -146,7 +146,7 @@ var report = powerbi.embed(embedContainer, embedConfig);
 ### 1. API vs static configuration
  
 Settings defined in the API are stronger than settings defined in Power BI Desktop.
-According to this rule, if the report has the "Hide visual header" option set to true in Power BI Desktop and is embedded with settings defining the visibility of the headers to true,   the, headers will be visible in View Mode despite the configuration.
+According to this rule, if the report has the "Hide visual header" option set to true in Power BI Desktop and is embedded with settings defining the visibility of the headers to true, the headers will be visible in View Mode despite the configuration.
 
 ### 2. Duplicates in settings list
 
