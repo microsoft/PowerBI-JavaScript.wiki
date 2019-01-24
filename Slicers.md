@@ -214,18 +214,38 @@ interface IReportLoadConfiguration {
 }
 ```
 
-### Flat difinition of SlicerSelector
+### SlicerSelector
+
+SlicerSelector is used in order to select slicers to apply the changes on.
+There are two types of SlicerSelector:
+- IVisualSelector: selects a slicer by a visual unique name.
+- 
 
 ```javascript
-interface ISlicerSelector {
+interface ISelector {
   $schema: string;
-  visualName: string;
 }
+
+interface IVisualSelector extends ISelector {
+    // For visual selector, please use this $schema: http://powerbi.com/product/schema#visualSelector
+    visualName: string;
+}
+
+interface ISlicerTargetSelector extends ISelector {
+    // For slicer target selector, please use this $schema: http://powerbi.com/product/schema#slicerTargetSelector
+    target: SlicerTarget;
+}
+
 ```
 
-### Example of load configuration with slicers
+### Examples of load configuration with slicers
+
+#### Set a specific slicer by name
 
 ```javascript
+// We want to slice all store number slicers
+let target = {"table":"Store","column":"StoreNumber"};
+
 let slicers = [
   {
     selector: {
@@ -234,7 +254,43 @@ let slicers = [
     },
     state: {
       filters: [
-        {"$schema":"http://powerbi.com/product/schema#advanced","target":{"table":"Store","column":"StoreNumber"},"filterType":0,"logicalOperator":"And","conditions":[{"operator":"GreaterThanOrEqual","value":37.0000001},{"operator":"LessThanOrEqual","value":575.9999999}]}
+        {
+          "$schema":"http://powerbi.com/product/schema#advanced",
+          "target":target ,
+          "filterType":0,
+          "logicalOperator":"And",
+          "conditions":[{"operator":"GreaterThanOrEqual","value":37.0000001},{"operator":"LessThanOrEqual","value":575.9999999}]
+        }
+      ]
+    }
+  }
+];
+
+embedConfig = {
+  ...
+  slicers: slicers,
+  ...
+};
+```
+
+#### Set slicers by target
+
+```javascript
+let slicers = [
+  {
+    selector: {
+      $schema: http://powerbi.com/product/schema#slicerTargetSelector,
+      target: target 
+    },
+    state: {
+      filters: [
+        {
+          "$schema":"http://powerbi.com/product/schema#advanced",
+          "target":target ,
+          "filterType":0,
+          "logicalOperator":"And",
+          "conditions":[{"operator":"GreaterThanOrEqual","value":37.0000001},{"operator":"LessThanOrEqual","value":575.9999999}]
+        }
       ]
     }
   }
