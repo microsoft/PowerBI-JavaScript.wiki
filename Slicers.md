@@ -219,7 +219,7 @@ interface IReportLoadConfiguration {
 SlicerSelector is used in order to select slicers to apply the changes on.
 There are two types of SlicerSelector:
 - IVisualSelector: selects a slicer by a visual unique name.
-- 
+- ISlicerTargetSelector: selecs a slicer by a target.
 
 ```javascript
 interface ISelector {
