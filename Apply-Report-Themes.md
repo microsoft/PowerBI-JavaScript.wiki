@@ -50,9 +50,9 @@ applyTheme(theme: models.IReportTheme): Promise<void>;
 /**
   * Reset and apply the default theme of the report
   *
-  * report.resetDefaultTheme();
+  * report.resetTheme();
   */
-resetDefaultTheme(): Promise<void>;
+resetTheme(): Promise<void>;
 ```
 ## Examples
 
