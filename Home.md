@@ -6,8 +6,8 @@ Embed:
 - [Create Report In Embed View](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Create-Report-in-Embed-View)
 - [Service Configuration](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Service-Details)
 - [Phased Loading API](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Phased-Embedding-API)
-- [Transparent Background (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Transparent-Background)
-- [Troubleshooting and debugging of embedded parts (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Troubleshooting-and-debugging-of-embedded-parts)
+- [Transparent Background](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Transparent-Background)
+- [Troubleshooting and debugging of embedded parts](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Troubleshooting-and-debugging-of-embedded-parts)
 
 Reports:
 - [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
@@ -22,14 +22,15 @@ Reports:
 - [Menu Commands Extension](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Menu-Commands-Extension)
 - [Custom Layout](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Custom-Layout)
 - [Embed For Mobile](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-For-Mobile)
-- [Bookmarks (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Bookmarks)
-- [Export Data (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Export-Data)
-- [Visual header visibility (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Visual-header-visibility)
-- [Overriding Error Experience (New)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Overriding-Error-Experience)
+- [Bookmarks](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Bookmarks)
+- [Export Data](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Export-Data)
+- [Visual header visibility](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Visual-header-visibility)
+- [Overriding Error Experience (NEW)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Overriding-Error-Experience)
 
 Visuals:
 - [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
 - [Get Visuals in a page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals)
+- [Clone Visual (NEW)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Clone-Visual)
 
 Events:
 - [Handling Events](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Handling-Events)
@@ -59,7 +60,7 @@ Dependent Repositories:
 - [powerbi-models](https://github.com/Microsoft/powerbi-models)
 - [powerbi-router](https://github.com/Microsoft/powerbi-router)
 
-Framework Extensions:
+Framework Extensions (deprecated)
 - [angular-powerbi](https://github.com/Microsoft/powerbi-angular)
 - [ember-powerbi](https://github.com/Microsoft/powerbi-ember) (Includes Sample Application)
 - [jquery-powerbi](https://github.com/Microsoft/powerbi-jquery)
