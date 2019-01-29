@@ -26,6 +26,7 @@ Reports:
 - [Export Data](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Export-Data)
 - [Visual header visibility](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Visual-header-visibility)
 - [Overriding Error Experience (NEW)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Overriding-Error-Experience)
+- [Apply Report Themes](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes)
 
 Visuals:
 - [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
