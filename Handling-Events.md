@@ -54,6 +54,13 @@ commandTriggered
        Raised when end user clicks on extension command.
        [Menu Commands Extension](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Menu-Commands-Extension)
 
+buttonClicked
+       Raised when a user clicks on a Report button
+       Contains:
+         id: string
+         title?: string
+         type?: string (type of button)
+         bookmark?: string (
 ```
 
 Dashboards
