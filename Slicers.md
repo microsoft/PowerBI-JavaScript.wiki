@@ -10,13 +10,15 @@ Slicer state contains the filters applied by the slicer. Support types of filter
 3. Advanced filters.
 4. Relative date filters.
 
-You can read more about creating a filter object in the [filters documentation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters).
+You can read more about filter interfaces and filter target interfaces in the [Filters Documentation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters).
 
 ```javascript
 type ISlicerFilter = IBasicFilter | IBasicFilterWithKeys | IAdvancedFilter | IRelativeDateFilter;
+type SlicerTarget = IFilterTarget | IFilterKeyTarget;
 
 interface ISlicerState {
   filters: ISlicerFilter[];
+  targets?: SlicerTarget[];
 }
 ```
 
