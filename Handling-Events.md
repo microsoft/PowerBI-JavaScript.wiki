@@ -48,7 +48,7 @@ dataSelected
 	dataPoints: (Array of data points)
 		each point has:
 		1) **identity** array
-		2) **values** array (In Progress)
+		2) **values** array
 
 commandTriggered
        Raised when end user clicks on extension command.
@@ -60,7 +60,7 @@ buttonClicked
          id: string
          title?: string
          type?: string (type of button)
-         bookmark?: string (
+         bookmark?: string
 ```
 
 Dashboards
