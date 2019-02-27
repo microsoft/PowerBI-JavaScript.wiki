@@ -33,6 +33,19 @@ Report level filter supports the following types: IBasicFilter | IAdvancedFilter
 export type ReportLevelFilters = IBasicFilter | IAdvancedFilter | IRelativeDateFilter;
 ```
 
+# Filter Types
+
+```
+export enum FilterType {
+  Advanced = 0,
+  Basic = 1,
+  Unknown = 2,
+  IncludeExclude = 3,
+  RelativeDate = 4,
+  TopN = 5,
+  Tuple = 6
+}
+```
 # Page Level and Visual Level Filters
 As you may have read in [Understanding the Object Hierarchy](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Understanding-the-object-hierarchy) report, page, and visual objects all implement the IFilterable interface which means each of these objects can also use `getFilters`, `setFilters`, and `removeFilters` just like reports.
 
@@ -129,7 +142,7 @@ const basicFilter: pbi.models.IBasicFilter = {
   },
   operator: "In",
   values: [1,2,3,4],
-  filterType: pbi.models.FilterType.BasicFilter
+  filterType: 0 // pbi.models.FilterType.BasicFilter
 }
 ```
 
@@ -151,7 +164,7 @@ const advancedFilter: pbi.models.IAdvancedFilter = {
       value: "Park"
     }
   ],
-  filterType: pbi.models.FilterType.AdvancedFilter
+  filterType: 1 //pbi.models.FilterType.AdvancedFilter
 }
 ```
 
@@ -166,7 +179,7 @@ const relativeDateFilter: pbi.models.IRelativeDateFilter = {
   timeUnitsCount: 30,
   timeUnitType: pbi.models.RelativeDateFilterTimeUnit.Days,
   includeToday: true,
-  filterType: pbi.models.FilterType.RelativeDate
+  filterType: 4 // pbi.models.FilterType.RelativeDate
 };
 ```
 
@@ -179,7 +192,7 @@ const topNFilter: pbi.models.ITopNFilter = {
   },
   operator: "Top",
   itemCount: 5,
-  filterType: pbi.models.FilterType.TopN
+  filterType: 5 // pbi.models.FilterType.TopN
 };
 ```
 
@@ -192,7 +205,7 @@ const includeExcludeFilter: models.IIncludeExcludeFilter = {
   },
   values: ["Games and Toys"],
   isExclude: true,
-  filterType: pbi.models.FilterType.IncludeExclude
+  filterType: 3 // pbi.models.FilterType.IncludeExclude
 };
 ```
 
@@ -209,9 +222,9 @@ There is a constructor function for each type: `pbi.models.BasicFilter`, `pbi.
 
 ```typescript
 const advancedFilter = new pbi.models.AdvancedFilter({
-  table: "Store",
-  column: "Name"
-}, "And", [
+     table: "Store",
+     column: "Name"
+  }, "And", [
   {
     operator: "Contains",
     value: "Wash"
