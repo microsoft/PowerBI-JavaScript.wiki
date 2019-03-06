@@ -51,3 +51,5 @@ Example: Export first 100 rows of summarized data.
 
 - Power BI admins have the ability to disable the export of data.
 
+- Concurrent export data requests from the same session are not supported. Multiple requests should be run synchronously.
+
