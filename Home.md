@@ -19,7 +19,7 @@ Reports:
 - [Reload a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#reload-a-report)
 - [Refresh a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#refresh-a-report)
 - [Open in Fullscreen](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#launch-an-embedded-report-in-fullscreen-mode)
-- [Menu Commands Extension](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Menu-Commands-Extension)
+- [Commands](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Commands)
 - [Custom Layout](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Custom-Layout)
 - [Embed For Mobile](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-For-Mobile)
 - [Bookmarks](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Bookmarks)
