@@ -281,7 +281,7 @@ embedConfig = {
 let slicers = [
   {
     selector: {
-      $schema: http://powerbi.com/product/schema#slicerTargetSelector,
+      $schema: "http://powerbi.com/product/schema#slicerTargetSelector",
       target: target 
     },
     state: {
