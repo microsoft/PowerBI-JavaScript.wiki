@@ -2,14 +2,17 @@ The embed configuration is an object that describes what and how to embed.
 ```
 export interface IReportLoadConfiguration {
   accessToken: string;
-  bookmark?: IApplyBookmarkRequest;
-  filters?: ReportLevelFilters[];
   id: string;
-  pageName?: string;
-  permissions?: Permissions;
+  groupId?: string;
   settings?: ISettings;
-  tokenType?: TokenType;
+  pageName?: string;
+  filters?: ReportLevelFilters[];
+  slicers?: ISlicer[];
+  permissions?: Permissions;
   viewMode?: ViewMode;
+  tokenType?: TokenType;
+  bookmark?: IApplyBookmarkRequest;
+  theme?: IReportTheme;
 }
 
 export interface IReportCreateConfiguration {
