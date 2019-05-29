@@ -183,6 +183,8 @@ const relativeDateFilter: pbi.models.IRelativeDateFilter = {
 };
 ```
 
+[ITopNFilter below is currently not supported]
+
 ```typescript
 const topNFilter: pbi.models.ITopNFilter = {
   $schema: "http://powerbi.com/product/schema#topN",
@@ -195,6 +197,9 @@ const topNFilter: pbi.models.ITopNFilter = {
   filterType: 5 // pbi.models.FilterType.TopN
 };
 ```
+
+
+[IIncludeExcludeFilter below is currently not supported]
 
 ```
 const includeExcludeFilter: models.IIncludeExcludeFilter = {
