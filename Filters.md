@@ -142,7 +142,7 @@ const basicFilter: pbi.models.IBasicFilter = {
   },
   operator: "In",
   values: [1,2,3,4],
-  filterType: 0 // pbi.models.FilterType.BasicFilter
+  filterType: 1 // pbi.models.FilterType.BasicFilter
 }
 ```
 
@@ -164,7 +164,7 @@ const advancedFilter: pbi.models.IAdvancedFilter = {
       value: "Park"
     }
   ],
-  filterType: 1 //pbi.models.FilterType.AdvancedFilter
+  filterType: 0 //pbi.models.FilterType.AdvancedFilter
 }
 ```
 
