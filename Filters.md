@@ -240,3 +240,74 @@ const advancedFilter = new pbi.models.AdvancedFilter({
   }
 ]);
 ```
+
+## Advanced filter pane capabilities
+
+The following section is relevant only when the [Power BI new filter pane](https://docs.microsoft.com/en-us/power-bi/power-bi-report-filter-preview) experience is enabled for the report.
+
+This pane support features which are applied per filter:
+   * **Hide filter:** a hidden filter is applied to the report but not displayed in the filter pane in 'View Mode'. 
+   * **Lock filter :** a locked filter is applied and displayed in the filter pane but the filter value cannot be changed in 'View Mode'.
+   * **Rename filter:** a filter can be displayed in the filter pane with a custom name.
+
+The state of each filter is represented by the `displaySettings` property of the `powerBIModels.IFilter` interface.
+It can be get and set using the `getFilters` and `setFilters` APIs respectively.
+The displaySettings object has the following optional properties:
+   * isLockedInViewMode: if true, the filter is locked
+   * isHiddenInViewMode: if true, the filter is hidden
+   * displayName: the name displayed in the filter pane for the filter. When the value is undefined or null, the default name of the filter will be displayed (typically the name of the filtered field)
+
+
+### IFilterDisplaySettings
+```javascript
+export interface IFilter {
+  $schema: string;
+  target: IFilterGeneralTarget;
+  filterType: FilterType;
+  displaySettings?: IFilterDisplaySettings;
+}
+
+export interface IFilterDisplaySettings {
+  isLockedInViewMode?: boolean;
+  isHiddenInViewMode?: boolean;
+  displayName?: string;
+}
+```
+
+### Full code example
+```javascript
+// setting 2 report filters, the first locked with a display name, the second hidden
+const lockedBasicFilter: pbi.models.IBasicFilter = {
+  $schema: "http://powerbi.com/product/schema#basic",
+  target: {
+    table: "Store",
+    column: "Count"
+  },
+  operator: "In",
+  values: [1,2,3,4],
+  filterType: 1 // pbi.models.FilterType.BasicFilter,
+  displaySettings: {
+    isLockedInViewMode: true,
+    displayName: "Number of stores"
+  }
+};
+
+const hiddenBasicFilter: pbi.models.IBasicFilter = {
+  $schema: "http://powerbi.com/product/schema#basic",
+  target: {
+    table: "Date",
+    column: "Year"
+  },
+  operator: "In",
+  values: [2019],
+  filterType: 1 // pbi.models.FilterType.BasicFilter,
+  displaySettings: {
+    isHiddenInViewMode: true
+  }
+};
+
+report.setFilters([lockedBasicFilter, hiddenBasicFilter])
+.catch(errors => {
+  // Handle error
+});
+```
