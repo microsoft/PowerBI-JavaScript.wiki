@@ -17,3 +17,7 @@ getAccessToken returns the current embed token.
 ```javascript
 var token = report.getAccessToken();
 ```
+
+# Refresh Token Example
+Check [Refresh token using JavaScript SDK example](Refresh-token-using-JavaScript-SDK-example) to see an example of embedding a report and setting a listener on token expiration by using our JavaScript SDK.
+
