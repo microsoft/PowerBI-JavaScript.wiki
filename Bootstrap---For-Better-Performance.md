@@ -1,4 +1,4 @@
-powerbi.bootstrap is a method introduced in version 2.9.0 to help developers embed Power BI Entities faster and get better performance.
+powerbi.bootstrap is a method introduced in version 2.9.0 to help developers embed Power BI entities faster and get better performance.
 
 To embed a report for example, you need parameters like: reportId, embedURL, accessToken, load configurations and more..
 But what if you do not have some of these parameters yet? What if you do not have accessToken for example?
