@@ -183,17 +183,19 @@ const relativeDateFilter: pbi.models.IRelativeDateFilter = {
 };
 ```
 
-[ITopNFilter below is currently not supported]
-
 ```typescript
 const topNFilter: pbi.models.ITopNFilter = {
   $schema: "http://powerbi.com/product/schema#topN",
   target: {
     table: "Store",
-    column: "SalesAmount"
+    column: "name"
   },
   operator: "Top",
   itemCount: 5,
+  orderBy: {
+      table: "Product",
+      measure: "Count of Product"
+   },
   filterType: 5 // pbi.models.FilterType.TopN
 };
 ```
