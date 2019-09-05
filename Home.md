@@ -32,7 +32,7 @@ Visuals:
 - [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
 - [Get Visuals in a page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals)
 - [Clone Visual (NEW)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Clone-Visual)
-- [Sort visual (NEW)](http://github.com/Microsoft/PowerBI-JavaScript/wiki/Sort-Visual-By)
+- [Sort Visual (NEW)](http://github.com/Microsoft/PowerBI-JavaScript/wiki/Sort-Visual-By)
 
 Events:
 - [Handling Events](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Handling-Events)
