@@ -1,9 +1,10 @@
 powerbi.bootstrap is a method introduced in version 2.9.0 to help developers embed Power BI entities faster and get better performance.
 
-To embed a report for example, you need parameters like: reportId, embedURL, accessToken, load configurations and more..
-But what if you do not have some of these parameters yet? What if you do not have accessToken for example?
+To embed a report using `powerbi.embed` parameters like: reportId, embedURL, accessToken, and more are needed.
 
-powerbi.bootstrap allows you to start the embedding before you have all these parameters. powerbi.bootstrap needs only an EmbedURL, or just the host part of embed URL - which is usually app.powerbi.com
+`powerbi.bootstrap` allows you to start embedding before all required parameters are available. The bootstrap API prepares and initializes the iframe.
+
+After the required parameters are received, `powerbi.embed(element, config)` should be called on the same HTML element.
 
 # Bootstrap API
 
@@ -17,8 +18,9 @@ powerbi.bootstrap allows you to start the embedding before you have all these pa
 bootstrap(element: HTMLElement, config: IBootstrapEmbedConfiguration): embed.Embed;
 ```
 
-Bootstrap takes two parameters: an HTML Element where you want to embed Power BI entity, and a bootstrap configuration.
-Here is the discription of IBootstrapEmbedConfiguration:
+The `powerbi.bootstrap(element, config)` method receives an element and a config, same as `powerbi.embed(...)`.
+
+## Bootstrap embed configuration
 
 ```javascript
 interface IBootstrapEmbedConfiguration {
@@ -26,18 +28,17 @@ interface IBootstrapEmbedConfiguration {
   hostname?: string;
   embedUrl?: string;
   settings?: ISettings;
-  groupId?: string;
 }
 ```
 
-Required config parameters are:
-1) type: the type of the entity you want to embed: 'report', 'dashboard', 'tile', 'qna', 'visual'.
-2) embedUrl or hostname: You need to provide one of them.
+Config parameters:
+- type (required): the type of the entity you want to embed: 'report', 'dashboard', 'tile', 'qna', 'visual'.
+- hostname: if you do not have embedURL yet, you may prodivde hostname. hostname is the domain name of embed URL.
 - embedUrl: same embed URL you will provide later to powerbi.embed.
-- hostname: If you do not have embedURL yet, you may prodivde hostname. hostname is the domain name of embed URL.
+- settings: to embed the report in mobile layout or to provide a locale (language), include these parameters in the settings.
 
-Example:
-if embed url is 'https://app.powerbi.com/reportEmbed' then hostname is 'https://app.powerbi.com/'
+> Note: It is recommended to provide embedUrl or hostname.
+For example, if the embed url is 'https://app.powerbi.com/reportEmbed' then hostname is 'https://app.powerbi.com/'.
 
 # Usage samples
 
@@ -77,9 +78,14 @@ powerbi.bootstrap(
     );
 ```
 
+> Note: Do not forget to call `powerbi.embed` after receiving the embed parameters.
+
 # Limitations
 
-1.	Cannot move between component types. That means, if you bootstrap a report, you can embed only a report in the same HTML element. you cannot embed a dashboard in the same HTML element for example.
+- Bootstrapped component type cannot be changed. That means, if you bootstrap a report, you can only embed reports in the same HTML element.
 
-2.	Cannot move between layouts: Desktop, Mobile.
-3.	Cannot move between locales (languages).
+- Bootstrapped layout (desktop/mobile) cannot be changed.
+
+- Bootstrapped locale (language) cannot be changed.
+
+> Note: To change any of the above `powerbi.reset(element)` should be called.
