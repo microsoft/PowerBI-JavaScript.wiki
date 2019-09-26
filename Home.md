@@ -8,6 +8,7 @@ Embed:
 - [Phased Loading API](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Phased-Embedding-API)
 - [Transparent Background](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Transparent-Background)
 - [Troubleshooting and debugging of embedded parts](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Troubleshooting-and-debugging-of-embedded-parts)
+- [Dynamic binding (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Dynamic-Binding)
 
 Reports:
 - [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
