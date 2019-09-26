@@ -1,7 +1,4 @@
-﻿﻿﻿﻿﻿﻿﻿﻿
-### Dynamic Binding
-
-Each Power BI report is built based on an existing dataset that defines the data schema used in the report visuals.
+﻿﻿﻿﻿﻿﻿﻿﻿Each Power BI report is built based on an existing dataset that defines the data schema used in the report visuals.
 
 If you have multiple datasets with the same data schema, a report built on this data schema, can connect dynamically to each dataset to display different insights depending on your needs.
 
