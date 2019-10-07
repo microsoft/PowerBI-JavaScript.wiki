@@ -3,7 +3,7 @@ When clicking on a hyperlink cell in a table or matrix native visual, the URL wi
 
 With link click event, you can control hyperlink cell click behavior, by setting report embed load configurations to raise an event containing the selected URL, visual, page and report.
 
-#Set link clicked behavior
+# Set link clicked behavior
 ## Supported values
 
 Embed configuration supports 3 types of hyperlink click behavior:
@@ -22,7 +22,7 @@ enum HyperlinkClickBehavior
 `NavigateAndRaiseEvent` – The URL will be loaded into a new browsing context, and will raise `dataHyperlinkClicked` event.
 
 `RaiseEvent` - Prevents the default behavior of URL click, and raise `dataHyperlinkClicked` event.
-##Embed configurations:
+## Embed configurations:
 
 To control hyperlink click behavior set hyperlinkClickBehavior field of report load configurations' settings: 
 
