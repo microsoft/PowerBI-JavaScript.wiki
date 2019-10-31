@@ -40,11 +40,8 @@ In order to handle the event add a report level event handler:
 ```javascript
 // Embed the report and display it within the div container.
 var report = powerbi.embed(embedContainer, embedConfig);
-report.on('loaded', function(event)
-{
-     report.on('dataHyperlinkClicked', function(event) {
-          ...
-     });
+report.on('dataHyperlinkClicked', function(event) {
+    ...
 });
 ```
 The event contains the link url, and the click source:
