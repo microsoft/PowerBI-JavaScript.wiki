@@ -43,7 +43,7 @@ filtersApplied (Not supported yet)
 dataSelected
 	report: Report
 	page: Page
-	visual: Visual (Will be defined)
+	visual: IVisual
 	filters: IFilter[]
 	dataPoints: (Array of data points)
 		each point has:
