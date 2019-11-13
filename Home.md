@@ -47,6 +47,7 @@ Power BI Azure Embedded (Deprecated):
 - [Embedding using Power BI Azure](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics-Using-Azure-Power-BI-Embedded-(Deprecated))
 
 Power BI Report Authoring library:
+
 [powerbi-report-authoring](https://github.com/microsoft/powerbi-report-authoring)
 
 ## Power BI Embedded Playground
