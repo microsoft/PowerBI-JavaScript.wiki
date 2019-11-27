@@ -37,9 +37,6 @@ rendered
 pageChanged
 	newPage: Page
 
-filtersApplied (Not supported yet)
-	filters
-
 dataSelected
 	report: Report
 	page: Page
