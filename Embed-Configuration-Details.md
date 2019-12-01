@@ -1,3 +1,5 @@
+
+
 The embed configuration is an object that describes what and how to embed.
 ```
 export interface IReportLoadConfiguration {
@@ -13,6 +15,7 @@ export interface IReportLoadConfiguration {
   tokenType?: TokenType;
   bookmark?: IApplyBookmarkRequest;
   theme?: IReportTheme;
+  contrastMode?:  ContrastMode;
 }
 
 export interface IReportCreateConfiguration {
@@ -116,41 +119,41 @@ bookmark parameter is of type IApplyBookmarkRequest, which is defined as follows
 	    name: string;
 	}
 	```
+	
+	Examples
 
-Examples
+	```javascript
+	let embedConfig = {
+	    ...
+	    bookmark: {
+		name: "Bookmark4f76333c3ea205286501"
+	    }
+	};
+	```
+	
+	```javascript
+	let embedConfig = {
+	    ...
+	    bookmark: {
+		state: bookmarkState
+	    }
+	};
+	```
 
-```javascript
-let embedConfig = {
-    ...
-    bookmark: {
-	name: "Bookmark4f76333c3ea205286501"
-    }
-};
-```
-
-```javascript
-let embedConfig = {
-    ...
-    bookmark: {
-	state: bookmarkState
-    }
-};
-```
-
-4. **Transparent Background**
+5. **Transparent Background**
 By default, report background is white with gray margins.
 If default background does not look good into your application, use transparent background settings as follows:
 
-```javascript
-let embedConfig = {
-    ...
-    settings: {
-	background: models.BackgroundType.Transparent
-    }
-};
-```
-
-This way, You can give any style you want to the container div element, the report background will be transparent and the container div element will appear.
+	```javascript
+	let embedConfig = {
+	    ...
+	    settings: {
+		background: models.BackgroundType.Transparent
+	    }
+	};
+	```
+	
+	This way, You can give any style you want to the container div element, the report background will be transparent and the container div element will appear.
 
 ### Options
 
@@ -174,8 +177,39 @@ For more information about filters visit https://github.com/Microsoft/PowerBI-Ja
 	  filters: [...]
 	};
 	```
+3. **Themes and High Contrast Mode**
+	By default the report will load with the default theme and no contrast mode.
+	You can choose to apply a theme or a contrast mode like so:
 
-3. **Opening in Edit mode**
+	```javascript
+	var embedConfig = {
+	  ...
+	  theme: {themeJson: ...}
+	};
+	```
+	You an learn more about themes by visiting  [Apply Report Themes section](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes#1-apply-theme-on-load).
+	
+	The contrast modes available are:
+	```javascript
+	export declare enum ContrastMode { 
+		None = 0, 
+		HighContrast1 = 1, 
+		HighContrast2 = 2, 
+		HighContrastBlack = 3, 
+		HighContrastWhite = 4 
+	}
+	```
+	The default is None but you can change it like so:
+	
+	```javascript
+	var embedConfig = {
+	  ...
+	  conrastMode: models.contrastMode.HighContrast1
+	};
+	```
+	Note that if you supply both a theme and a contrast mode only the contrast will be applied as they cannot be applied at the same time.
+
+4. **Opening in Edit mode**
 By default the report will loaded in View mode. To open a report in Edit mode, pass viewMode parameter as Edit and give relevant permissions.
 
 	```javascript
@@ -184,39 +218,40 @@ By default the report will loaded in View mode. To open a report in Edit mode, p
 	  permissions: models.Permissions.All
 	  viewMode: models.ViewMode.Edit
 	```
+	
+	#### viewMode possible values
 
-#### viewMode possible values
+	View - Opens report in View mode.
 
-View - Opens report in View mode.
+	Edit - Opens report in Edit mode.
 
-Edit - Opens report in Edit mode.
+	#### permissions possible values
 
-#### permissions possible values
+	Read - Allows view report only.
 
-Read - Allows view report only.
+	ReadWrite - Allows view, Edit and Save report.
 
-ReadWrite - Allows view, Edit and Save report.
+	Copy - Allows Save a copy of a report using Save As.
 
-Copy - Allows Save a copy of a report using Save As.
+	Create - Allows creating a new report.
 
-Create - Allows creating a new report.
+	All - Allows everything.
 
-All - Allows everything.
+	Note: permission passed in Load configuration works only if Embed Token acquired with relevant privileges.
 
-Note: permission passed in Load configuration works only if Embed Token acquired with relevant privileges.
 
-### Switching between View and Edit mode
+	### Switching between View and Edit mode
 
-You can use the following JavaScript to switch into view mode, if you are in edit mode
+	You can use the following JavaScript to switch into view mode, if you are in edit mode
 
-	```javascript
-	// Switch to view mode.
-	report.switchMode("view");
-	```
+		```javascript
+		// Switch to view mode.
+		report.switchMode("view");
+		```
 
-You can use the following JavaScript to switch into edit mode, if you are in view mode
+	You can use the following JavaScript to switch into edit mode, if you are in view mode
 
-	```javascript
-	// Switch to edit mode.
-	report.switchMode("edit");
-	```
+		```javascript
+		// Switch to edit mode.
+		report.switchMode("edit");
+		```
