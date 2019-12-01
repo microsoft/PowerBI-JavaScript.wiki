@@ -1,5 +1,6 @@
 
 
+
 The embed configuration is an object that describes what and how to embed.
 ```
 export interface IReportLoadConfiguration {
@@ -243,15 +244,13 @@ By default the report will loaded in View mode. To open a report in Edit mode, p
 	### Switching between View and Edit mode
 
 	You can use the following JavaScript to switch into view mode, if you are in edit mode
-
-		```javascript
-		// Switch to view mode.
-		report.switchMode("view");
-		```
-
+	```javascript
+	// Switch to view mode.
+	report.switchMode("view");
+	```
+	
 	You can use the following JavaScript to switch into edit mode, if you are in view mode
-
-		```javascript
-		// Switch to edit mode.
-		report.switchMode("edit");
-		```
+	```javascript
+	// Switch to edit mode.
+	report.switchMode("edit")
+	```
