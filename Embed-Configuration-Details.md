@@ -179,8 +179,9 @@ For more information about filters visit https://github.com/Microsoft/PowerBI-Ja
 	};
 	```
 3. **Themes and High Contrast Mode**
-	By default the report will load with the default theme and no contrast mode.
-	You can choose to apply a theme or a contrast mode like so:
+
+	By default the report will load with the default theme, without contrast.
+	You can choose to apply a theme or a contrast mode.
 
 	```javascript
 	var embedConfig = {
@@ -188,7 +189,7 @@ For more information about filters visit https://github.com/Microsoft/PowerBI-Ja
 	  theme: {themeJson: ...}
 	};
 	```
-	You an learn more about themes by visiting  [Apply Report Themes section](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes#1-apply-theme-on-load).
+	You can learn more about themes by visiting  [Apply Report Themes section](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes#1-apply-theme-on-load).
 	
 	The contrast modes available are:
 	```javascript
@@ -200,7 +201,7 @@ For more information about filters visit https://github.com/Microsoft/PowerBI-Ja
 		HighContrastWhite = 4 
 	}
 	```
-	The default is None but you can change it like so:
+	The default is *None* but you can change it.
 	
 	```javascript
 	var embedConfig = {
@@ -208,7 +209,7 @@ For more information about filters visit https://github.com/Microsoft/PowerBI-Ja
 	  conrastMode: models.contrastMode.HighContrast1
 	};
 	```
-	Note that if you supply both a theme and a contrast mode only the contrast will be applied as they cannot be applied at the same time.
+	Note that if you supply both a theme and a contrast mode, only the contrast will be applied as they cannot be applied at the same time.
 
 4. **Opening in Edit mode**
 By default the report will loaded in View mode. To open a report in Edit mode, pass viewMode parameter as Edit and give relevant permissions.
