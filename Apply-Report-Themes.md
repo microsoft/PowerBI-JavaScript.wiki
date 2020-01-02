@@ -116,6 +116,3 @@ var report = powerbi.createReport(embedContainer, embedConfig);
 ## Limitations & considerations
 * Using the applyTheme API described above, will override the actual theme entirely with the new JSON file, it will not extend the configuration of the actual theme.
 * A few exceptions apply on theme style applying, and they are described in this article: [Situations when Report Theme colors won't stick to your reports](https://docs.microsoft.com/en-us/power-bi/desktop-report-themes#situations-when-report-theme-colors-wont-stick-to-your-reports)
-
-
-[[assets/filterpaneDarkTheme.json]]
