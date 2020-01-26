@@ -206,7 +206,7 @@ For more information about filters visit https://github.com/Microsoft/PowerBI-Ja
 	```javascript
 	var embedConfig = {
 	  ...
-	  conrastMode: models.contrastMode.HighContrast1
+	  contrastMode: models.contrastMode.HighContrast1
 	};
 	```
 	Note that if you supply both a theme and a contrast mode, only the contrast will be applied as they cannot be applied at the same time.
