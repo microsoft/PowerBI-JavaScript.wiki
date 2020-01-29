@@ -99,7 +99,7 @@ report.on("error", function(event) {
 
     // If error is not Fatal log the error and continue
     if(error.level !== models.TraceType.Fatal) {
-        Log.log(error);
+        console.error(error);
 	return;
     }
 
