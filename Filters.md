@@ -143,6 +143,7 @@ const basicFilter: pbi.models.IBasicFilter = {
   operator: "In",
   values: [1,2,3,4],
   filterType: 1 // pbi.models.FilterType.BasicFilter,
+  requireSingleSelection: true // Limits selection of values to one.
 }
 ```
 
