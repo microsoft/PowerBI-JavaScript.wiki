@@ -8,7 +8,7 @@ Embed:
 - [Phased Loading API](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Phased-Embedding-API)
 - [Transparent Background](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Transparent-Background)
 - [Troubleshooting and debugging of embedded parts](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Troubleshooting-and-debugging-of-embedded-parts)
-- [Dynamic binding (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Dynamic-Binding)
+- [Dynamic binding](https://github.com/microsoft/PowerBI-JavaScript/wiki/Dynamic-Binding)
 - [Bootstrap For Better Performance (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Bootstrap-For-Better-Performance)
 
 Reports:
@@ -16,12 +16,12 @@ Reports:
 - [Update Embed Token](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Embed-Token)
 - [Page Navigation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Page-Navigation)
 - [Filters](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters)
-- [Slicers (NEW)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Slicers)
+- [Slicers](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Slicers)
 - [Print a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#print-a-report)
 - [Reload a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#reload-a-report)
 - [Refresh a Report](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#refresh-a-report)
 - [Open in Fullscreen](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding---Basic-interactions#launch-an-embedded-report-in-fullscreen-mode)
-- [Commands (NEW Section)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Commands)
+- [Commands](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Commands)
 - [Custom Layout](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Custom-Layout)
 - [Embed For Mobile](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-For-Mobile)
 - [Bookmarks](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Bookmarks)
