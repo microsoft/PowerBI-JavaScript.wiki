@@ -50,6 +50,7 @@ var embedConfiguration = {
     accessToken: 'eyJ0eXAiO...Qron7qYpY9MJ',
     embedUrl: 'https://embedded.powerbi.com/ReportEmbed',
     reportId: '5dac7a4a-4452-46b3-99f6-a25915e0fe54',
+    viewMode: 'edit'
 };
 
 // Grab the reference to the div HTML element that will host the report
@@ -62,3 +63,21 @@ var report = powerbi.embed(reportContainer, embedConfiguration);
 ## Automate save and load of a new report using the "saved" event
 
 Find full article in [Microsoft Docs](https://docs.microsoft.com/en-us/azure/power-bi-embedded/power-bi-embedded-create-report-from-dataset)
+
+## Save report
+
+call report.save to save user changes.
+Works if you 
+
+```javascript
+report.save();
+```
+
+## Save report
+
+Call report.isSaved to check if the report is saved.
+Using this method can help customers to avoid losing unsaved changes.
+
+```javascript
+report.isSaved();
+```
