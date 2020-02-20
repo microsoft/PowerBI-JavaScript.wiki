@@ -70,7 +70,7 @@ call report.save to save user changes.
 Works if you 
 
 ```javascript
-report.save();
+await report.save();
 ```
 
 ## Save report
@@ -79,5 +79,5 @@ Call report.isSaved to check if the report is saved.
 Using this method can help customers to avoid losing unsaved changes.
 
 ```javascript
-report.isSaved();
+bool isSaved = await report.isSaved();
 ```
