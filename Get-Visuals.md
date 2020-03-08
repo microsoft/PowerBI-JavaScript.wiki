@@ -20,8 +20,3 @@ report.getPages()
       })
   })
 ```
-
-
-# Limitations
-
-- Get visuals doesn't work if the report is not rendered. To call getVisuals API, you need to listen on "rendered" event before.
