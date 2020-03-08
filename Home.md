@@ -5,7 +5,7 @@ Embed:
 - [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details)
 - [Create Report In Embed View](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Create-Report-in-Embed-View)
 - [Service Configuration](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Service-Details)
-- [Phased Embedding](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Phased-Embedding-API)
+- [Phased Embedding](https://github.com/microsoft/PowerBI-JavaScript/wiki/Phased-Embedding)
 - [Transparent Background](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Transparent-Background)
 - [Troubleshooting and debugging of embedded parts](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Troubleshooting-and-debugging-of-embedded-parts)
 - [Dynamic binding](https://github.com/microsoft/PowerBI-JavaScript/wiki/Dynamic-Binding)
