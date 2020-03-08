@@ -49,7 +49,7 @@ var report = powerbi.load(embedContainer, config);
 
 ...
 report.on("loaded", function() {
-    var page = report.getPages();
+    var pages = report.getPages();
     ...
 }
 ```
@@ -69,7 +69,7 @@ report.on('loaded', function() {
 });
 
 report.on('rendered', () => {
-    ...
+   // rendered handler
 });
 ```
 
@@ -82,8 +82,8 @@ const config = {
 
 var report = powerbi.load(config);
 
-report.on('loaded', () => {
-    await report.setFilters(fitlers)
+report.on('loaded',async () => {
+    await report.setFilters(fitlers);
     report.render();
 });
 ```
