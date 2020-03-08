@@ -3,7 +3,7 @@
 Usally the loading of an embedded artifact is done using `powerbi.embed`. 
 
 ```javascript
-var config= {
+var config = {
     type: 'report',
     tokenType: TokenType.Embed ,// or TokenType.Aad
     accessToken: ...,
@@ -32,7 +32,7 @@ This function requires an `HTML element` and an `IEmbedConfiguration` object (Se
 
 ```javascript
 // Building the config object
-var config= {
+var config = {
     type: 'report',
     tokenType: TokenType.Embed,
     accessToken: ...,
@@ -73,7 +73,7 @@ report.on('rendered', () => {
 });
 ```
 
-## Phased loading example
+## Phased embedding example
 
 ```javascript
 const config = {
