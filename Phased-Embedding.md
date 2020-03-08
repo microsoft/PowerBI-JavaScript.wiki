@@ -90,11 +90,10 @@ report.on('loaded',async () => {
 
 ## Supported APIs:
 
-* Pages - Get report pages.
 * [Visuals](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals) - Get page visuals.
 * [Themes](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes) - Apply report theme.
 * [Filters](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters) - Set, get and reset for all level filters (report, page and visual). 
 * [Slicers](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Slicers) - Set and get slicers state.
-* [Page navigation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Page-Navigation) - Report set page and page set active.
+* [Page navigation](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Page-Navigation) - Report set page and page set active and report get pages.
 * [Update settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
 * [Bookmarks](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Bookmarks) - Get and apply bookmark (capture bookmarks is not supported).
