@@ -1,3 +1,5 @@
+## Background
+
 Usally the loading of an embedded artifact is done using `powerbi.embed`. 
 
 ```javascript
