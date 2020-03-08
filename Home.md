@@ -9,6 +9,7 @@ Embed:
 - [Transparent Background](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Transparent-Background)
 - [Troubleshooting and debugging of embedded parts](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Troubleshooting-and-debugging-of-embedded-parts)
 - [Dynamic binding](https://github.com/microsoft/PowerBI-JavaScript/wiki/Dynamic-Binding)
+- [Preload](https://github.com/microsoft/PowerBI-JavaScript/wiki/Preload)
 - [Bootstrap For Better Performance (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Bootstrap-For-Better-Performance)
 
 Reports:
