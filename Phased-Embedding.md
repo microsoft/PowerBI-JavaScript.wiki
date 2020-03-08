@@ -91,7 +91,7 @@ report.on('loaded', () => {
 ## Supported APIs:
 
 * Pages - Get report pages.
-* Visuals - Get page visuals.
+* [Visuals](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals) - Get page visuals.
 * [Themes](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes) - Apply report theme.
 * [Filters](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Filters) - Set, get and reset for all level filters (report, page and visual). 
 * [Slicers](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Slicers) - Set and get slicers state.
