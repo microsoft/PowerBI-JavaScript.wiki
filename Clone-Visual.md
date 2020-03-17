@@ -14,6 +14,10 @@ interface ICloneVisualRequest {
   // The layout which will be applied to the new visual.
   // Default: a best effort to put a new visual in an empty space on the canvas.
   layout?: IVisualLayout;
+
+  // Focus on the new visual after creation.
+  // Default: true.
+  autoFocus?: boolean;
 }
 
 interface ICloneVisualResponse {
@@ -48,11 +52,12 @@ If you want a specific position and size, please see second example.
 ```
 
 #### Example 2
-Clone a visual with new layout.
+Clone a visual with new layout without focusing on it.
 
 ```javascript
     let cloneRequest = {
-        layout: { x: 150, y: 250 }
+        layout: { x: 150, y: 250 },
+        autoFocus: false
     };
 
     visual.clone(cloneRequest)
