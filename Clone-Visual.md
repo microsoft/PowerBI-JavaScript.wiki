@@ -16,6 +16,7 @@ interface ICloneVisualRequest {
   layout?: IVisualLayout;
 
   // Focus on the new visual after creation.
+  // If autoFocus is set to false, no scrolling will occur.
   // Default: true.
   autoFocus?: boolean;
 }
