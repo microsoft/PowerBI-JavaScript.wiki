@@ -95,7 +95,7 @@ To apply a bookmark on report load please read [Embed-Configuration-Details](htt
 A captured state can be saved in application database, and can be applied back on a report in different sessions.
 Managing permissions and usage of the new bookmark is done by the application.
 
-If a report changes, captured bookmarks may not be valid. It is recommended to recapture the bookmarks.
+When using the bookmark APIs, changes to the report may cause an error or an unexpected result. For example, changes to the report may include removing report filters. To avoid errors in this example, the corresponding filters cards should be present. Instead of removing the filters you should set their values to “all”. If you don’t know which filters were deleted or changed, you can recapture the bookmark after the changes to the report were applied.
 
 
 ```javascript
