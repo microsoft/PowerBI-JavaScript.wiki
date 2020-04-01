@@ -21,13 +21,13 @@ component.setComponentTitle(“Analytics report”);
 
 
 ### Tab index attribute
-In order to set the tab index attribute to the embed component, setComponentTabIndex can be used.
+In order to set the tab index attribute to the embed component, `setComponentTabIndex` can be used.
 
 ```javascript
 setComponentTabIndex(tabIndex?: number): void
 ```
 
-It is possible to remove the tab index attribute, by using removeComponentTabIndex
+It is possible to remove the tab index attribute, by using `removeComponentTabIndex`
 
 ```javascript
 removeComponentTabIndex(tabIndex?: number): void
