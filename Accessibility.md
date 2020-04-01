@@ -5,7 +5,7 @@ After you call `powerbi.embed` or `powerbi.bootstrap` method, you will get a com
 
 
 ### Title attribute
-In order to set the title attribute to the embed component, `setComponentTitle` can be used.
+In order to set the title attribute of the embed component, `setComponentTitle` can be used.
 
 ```javascript
 setComponentTitle(title: string): void
@@ -21,7 +21,7 @@ component.setComponentTitle(“Analytics report”);
 
 
 ### Tab index attribute
-In order to set the tab index attribute to the embed component, `setComponentTabIndex` can be used.
+In order to set the tab index attribute of the embed component, `setComponentTabIndex` can be used.
 
 ```javascript
 setComponentTabIndex(tabIndex?: number): void
@@ -43,6 +43,7 @@ component.setComponentTabIndex(0);
 
 ## High contrast mode
 In order to enable users who may have visual or physical impairments to benefit from your reports, you can  set your embedded reports to use a high contrast theme.
+
 High contrast mode can be set for your embedded report by simply adding a single parameter to the embed configuration of your application. 
 ```javascript
 var embedConfig = { 
