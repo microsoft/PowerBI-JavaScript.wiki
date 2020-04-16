@@ -21,4 +21,4 @@ element.on('preloaded', function() {
 });
 ```
 
-**Note:** As a best practice for performance, instead of using preload, we recommended using [bootstrap](https://github.com/microsoft/PowerBI-JavaScript.wiki/blob/af6c0dc4588698ff7c26fe82b19b7f0161547bcd/Bootstrap-For-Better-Performance).
+**Note:** As a best practice for performance, instead of using preload, we recommended using [bootstrap](https://github.com/microsoft/PowerBI-JavaScript/wiki/Bootstrap-For-Better-Performance).
