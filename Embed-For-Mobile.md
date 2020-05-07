@@ -38,7 +38,7 @@ const newSettings = {
 report.updateSettings(newSettings);
 ```
 
-**Note**
+**Note**  
 After the report initial load, changing to report mobile layout is supported only if mobile layout (portrait/landscape) has been set into the initial embedding configuration object. Otherwise, you must call `powerbi.reset(HTMLElement)` to remove the iframe, and then call `powerbi.embed(...)` using the same container and having this time the mobile layout setting defined on the embedded configuration object.
 
 You can check if a page has a specific layout using the hasLayout method
