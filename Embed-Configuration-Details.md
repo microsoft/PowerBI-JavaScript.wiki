@@ -55,7 +55,7 @@ All settings can be provided as attributes prefixed with `powerbi-settings-` on 
 
 1. **Panes**
 All of the panes in Power BI reports can now be controlled with a single object:
-```javascript
+    ```javascript
 	var embedConfig = {
 		...
 		settings: {
@@ -88,7 +88,8 @@ All of the panes in Power BI reports can now be controlled with a single object:
 			}
 		}
 	};
-```
+    ```
+    Note: This object is replacing the bookmarksPaneEnabled, filterPaneEnabled and navContentPaneEnabled properties, please avoid using them together.
 
 2. **Filter Pane**
 
