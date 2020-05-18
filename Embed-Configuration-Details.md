@@ -91,7 +91,7 @@ All of the panes in Power BI reports can now be controlled with a single object:
     Supported values:
 
     |                |     Visible     |     Expanded      | 
-    |----------------|---------|----------|
+    |----------------|:---: |:---: |
     | bookmarks      |   ✔️       |      ❌     |  
     | fields         |    ❌      |   ✔️        |  
     | filters        |   ✔️       |      ✔️     | 
