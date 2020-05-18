@@ -53,7 +53,44 @@ There are additional properties `settings`, `pageName`, and `filters`.
 
 All settings can be provided as attributes prefixed with `powerbi-settings-` on the containing HTML element.
 
-1. **Filter Pane**
+1. **Panes**
+All of the panes in Power BI reports can now be controlled with a single object:
+```javascript
+	var embedConfig = {
+		...
+		settings: {
+			panes:{
+				bookmarks: {
+					visible: true
+				},
+				fields: {
+					expanded: false
+				},
+				filters: {
+					expanded: false,
+					visible: true
+
+				},
+				pageNavigation: {
+					visible: false
+				},
+				selection: {
+					visible: true
+
+				},
+				syncSlicers: {
+					visible: true
+
+				},
+				visualizations: {
+					expanded: false
+				}
+			}
+		}
+	};
+```
+
+2. **Filter Pane**
 
 	FilterPane is enabled/visible by default but can be disabled/hidden by adding the attribute on the element or specifying the setting in the embed configuration:
 
@@ -70,7 +107,7 @@ All settings can be provided as attributes prefixed with `powerbi-settings-` on 
 	};
 	```
 
-2. **Page Navigation**
+3. **Page Navigation**
 
 	Page navigation is enabled/visible by default but can be disabled/hidden by adding the attribute on the element or specifying the setting in the embed configuration:
 
@@ -86,7 +123,7 @@ All settings can be provided as attributes prefixed with `powerbi-settings-` on 
 		}
 	};
 	```
-3. **Locale Settings**
+4. **Locale Settings**
 
 	Locale settings are used to define the language and the formatting of the embedded report/dashboard. 
 **language** defines the language that powerBI uses for localization.
@@ -104,7 +141,7 @@ All settings can be provided as attributes prefixed with `powerbi-settings-` on 
 	};
 	```
 
-4. **Apply Bookmark on load**
+5. **Apply Bookmark on load**
 Using bookmark on load feature you can apply a bookmark by name or by bookmark state.
 Applying a bookmark by name assumes you have a bookmark with the given name saved in your report.
 bookmark parameter is of type IApplyBookmarkRequest, which is defined as follows:
@@ -141,7 +178,7 @@ bookmark parameter is of type IApplyBookmarkRequest, which is defined as follows
 	};
 	```
 
-5. **Transparent Background**
+6. **Transparent Background**
 By default, report background is white with gray margins.
 If default background does not look good into your application, use transparent background settings as follows:
 
