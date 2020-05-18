@@ -91,6 +91,18 @@ All of the panes in Power BI reports can now be controlled with a single object:
     ```
     Note: This object is replacing the bookmarksPaneEnabled, filterPaneEnabled and navContentPaneEnabled properties, please avoid using them together.
 
+    Supported values:
+
+    |                |     Visible     |     Expanded      | 
+    |----------------|---------|----------|
+    | bookmarks      |   ✔️       |      ❌     |  
+    | fields         |    ❌      |   ✔️        |  
+    | filters        |   ✔️       |      ✔️     | 
+    | pageNavigation |      ✔️    |    ❌       | 
+    | selection      |    ✔️      |     ❌      |
+    | syncSlicers    |     ✔️     |      ❌     |
+    | visualizations |       ❌   |     ✔️      |
+
 2. **Filter Pane**
 
 	FilterPane is enabled/visible by default but can be disabled/hidden by adding the attribute on the element or specifying the setting in the embed configuration:
