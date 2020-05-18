@@ -69,18 +69,15 @@ All of the panes in Power BI reports can now be controlled with a single object:
 				filters: {
 					expanded: false,
 					visible: true
-
 				},
 				pageNavigation: {
 					visible: false
 				},
 				selection: {
 					visible: true
-
 				},
 				syncSlicers: {
 					visible: true
-
 				},
 				visualizations: {
 					expanded: false
