@@ -2,8 +2,14 @@ As you may have read from the [Embed Configuration Details](https://github.com/M
 
 ```javascript
 const newSettings = {
-  navContentPaneEnabled: true,
-  filterPaneEnabled: false
+  panes: {
+    filters :{
+      visible: false
+    },
+    pageNavigation:{
+      visible: true
+    }
+  }
 };
 
 report.updateSettings(newSettings)
