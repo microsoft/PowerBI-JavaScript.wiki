@@ -54,7 +54,7 @@ There are additional properties `settings`, `pageName`, and `filters`.
 All settings can be provided as attributes prefixed with `powerbi-settings-` on the containing HTML element.
 
 1. **Panes**
-All of the panes in Power BI reports can now be controlled with a single object:
+All of the panes in Power BI reports can be controlled with a single object:
     ```javascript
 	var embedConfig = {
 		...
