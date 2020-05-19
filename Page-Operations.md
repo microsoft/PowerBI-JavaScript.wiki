@@ -1,6 +1,3 @@
-﻿﻿
-# Page Operations APIs
-
 With page operations API you can add and delete pages from a report during an embed session.
 ## Add Page
 Add a new page to the report.
