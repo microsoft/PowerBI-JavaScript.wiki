@@ -16,7 +16,7 @@ addPage(displayName?: string): Promise<Page>;
 ```
 The function returns a Page instance of the created page.
 
-#### Code samples
+#### Code sample
 ```JavaScript
 report.addPage("Sales").then((newPage) => {
     ...
@@ -45,7 +45,7 @@ delete(): Promise<void>;
 ```
 
 The returned value is resolved after the page is deleted.
-#### Code samples
+#### Code sample
 Using a report instance:
 ```JavaScript
 report.deletePage("ReportSection42a34dd163bc0cd05980").then(() => {
