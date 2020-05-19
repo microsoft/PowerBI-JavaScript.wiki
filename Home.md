@@ -31,6 +31,7 @@ Reports:
 - [Visual header visibility](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Visual-header-visibility)
 - [Overriding Error Experience (NEW)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Overriding-Error-Experience)
 - [Apply Report Themes (NEW)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes)
+- [Page Operations (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Page-Operations)
 
 Visuals:
 - [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
