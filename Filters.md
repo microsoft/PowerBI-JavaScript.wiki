@@ -27,10 +27,12 @@ Removing filters:
 report.removeFilters();
 ```
 
-Report level filter supports the following types: IBasicFilter | IAdvancedFilter | IRelativeDateFilter. see samples below for more information.
+Report level filter supports the following types: 
+IBasicFilter | IAdvancedFilter | IRelativeDateFilter | IRelativeTimeFilter.
+ See samples below for more information.
 
 ```
-export type ReportLevelFilters = IBasicFilter | IAdvancedFilter | IRelativeDateFilter;
+export type ReportLevelFilters = IBasicFilter | IAdvancedFilter | IRelativeDateFilter | IRelativeTimeFilter;
 ```
 
 # Filter Types
@@ -43,7 +45,8 @@ export enum FilterType {
   IncludeExclude = 3,
   RelativeDate = 4,
   TopN = 5,
-  Tuple = 6
+  Tuple = 6,
+  RelativeTime = 7
 }
 ```
 # Page Level and Visual Level Filters
@@ -84,10 +87,10 @@ Removing filters:
 page.removeFilters();
 ```
 
-Page level filter supports the following types: IBasicFilter | IAdvancedFilter | IRelativeDateFilter. see samples below for more information.
+Page level filter supports the following types: IBasicFilter | IAdvancedFilter | IRelativeDateFilter | IRelavtieTimeFilter. see samples below for more information.
 
 ```
-export type PageLevelFilters = IBasicFilter | IAdvancedFilter | IRelativeDateFilter;
+export type PageLevelFilters = IBasicFilter | IAdvancedFilter | IRelativeDateFilter | IRelavtieTimeFilter;
 ```
 
 ## Visual Level Filters
@@ -119,18 +122,18 @@ Removing filters:
 visual.removeFilters();
 ```
 
-Visual level filter supports the following types: IBasicFilter | IAdvancedFilter | IRelativeDateFilter | ITopNFilter | IIncludeExcludeFilter. see samples below for more information.
+Visual level filter supports the following types: IBasicFilter | IAdvancedFilter | IRelativeDateFilter  | IRelavtieTimeFilter| ITopNFilter | IIncludeExcludeFilter. see samples below for more information.
 
 ```
-export type VisualFilterTypes = IBasicFilter | IAdvancedFilter | IRelativeDateFilter | ITopNFilter | IIncludeExcludeFilter;
+export type VisualFilterTypes = IBasicFilter | IAdvancedFilter | IRelativeDateFilter | IRelavtieTimeFilter | IRelavtieTimeFilter| ITopNFilter | IIncludeExcludeFilter;
 ```
 
 > Note: Setting and getting the filter applied by a slicer programmatically, is currently not available.
 
 # <a name="contructingfilters">Constructing Filters</a>
-Filters are javascript objects that have a special set of properties.  Currently, there are five types of filters: Basic, Advanced, Relative Date, Top N and Include/Exclude, which match the types of filters you can create through the filter pane. There are corresponding interfaces `IBasicFilter`, `IAdvancedFilter`, `IRelativeDateFilter`, `ITopNFilter` and `IIncludeExcludeFilter`, which describe their required properties. These interfaces come from the [powerbi-models](https://github.com/Microsoft/powerbi-models) repo where you can find more details.
+Filters are javascript objects that have a special set of properties.  Currently, there are five types of filters: Basic, Advanced, Relative Date, Top N and Include/Exclude, which match the types of filters you can create through the filter pane. There are corresponding interfaces `IBasicFilter`, `IAdvancedFilter`, `IRelativeDateFilter`,`IRelativeTimeFilter`, `ITopNFilter` and `IIncludeExcludeFilter`, which describe their required properties. These interfaces come from the [powerbi-models](https://github.com/Microsoft/powerbi-models) repo where you can find more details.
 
-Report, Page and Visual level filter supports Basic, Advanced and Relative Date filters. In addition to these filters, Visual Level filter also supports Top N and Include/Exclude filters.
+Report, Page and Visual level filter supports Basic, Advanced, Relative Date and Relative Time filters. In addition to these filters, Visual Level filter also supports Top N and Include/Exclude filters.
 
 Sample of filters:
 ```typescript
@@ -183,6 +186,21 @@ const relativeDateFilter: pbi.models.IRelativeDateFilter = {
   filterType: 4 // pbi.models.FilterType.RelativeDate
 };
 ```
+
+```typescript
+const relativeTimeFilter: pbi.models.IRelativeTimeFilter = {
+  $schema: "http://powerbi.com/product/schema#relativeTime",
+  target: {
+    table: "Sales",
+    column: "OrderDate"
+  },
+  operator: pbi.models.RelativeDateOperators.InLast,
+  timeUnitsCount: 12,
+  timeUnitType: pbi.models.RelativeDateFilterTimeUnit.Hours,
+  filterType: 7 // pbi.models.FilterType.RelativeTime
+};
+```
+
 
 ```typescript
 const topNFilter: pbi.models.ITopNFilter = {
