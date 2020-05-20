@@ -10,9 +10,9 @@ Embed:
 - [Troubleshooting and debugging of embedded parts](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Troubleshooting-and-debugging-of-embedded-parts)
 - [Dynamic binding](https://github.com/microsoft/PowerBI-JavaScript/wiki/Dynamic-Binding)
 - [Preload](https://github.com/microsoft/PowerBI-JavaScript/wiki/Preload)
-- [Bootstrap For Better Performance (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Bootstrap-For-Better-Performance)
-- [Accessibility](https://github.com/microsoft/PowerBI-JavaScript/wiki/Accessibility)
-- [Get correlation ID (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Get-correlation-ID)
+- [Bootstrap For Better Performance](https://github.com/microsoft/PowerBI-JavaScript/wiki/Bootstrap-For-Better-Performance)
+- [Accessibility (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Accessibility)
+- [Correlation ID (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Get-correlation-ID)
 
 Reports:
 - [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
@@ -30,14 +30,14 @@ Reports:
 - [Bookmarks](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Bookmarks)
 - [Export Data](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Export-Data)
 - [Visual header visibility](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Visual-header-visibility)
-- [Overriding Error Experience (NEW)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Overriding-Error-Experience)
-- [Apply Report Themes (NEW)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes)
+- [Overriding Error Experience](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Overriding-Error-Experience)
+- [Apply Report Themes](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes)
 - [Page Operations (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Page-Operations)
 
 Visuals:
 - [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
 - [Get Visuals in a page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals)
-- [Clone Visual (NEW)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Clone-Visual)
+- [Clone Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Clone-Visual)
 - [Sort Visual by (NEW)](http://github.com/Microsoft/PowerBI-JavaScript/wiki/Sort-Visual-By)
 
 Events:
