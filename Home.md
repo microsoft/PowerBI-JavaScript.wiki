@@ -12,6 +12,7 @@ Embed:
 - [Preload](https://github.com/microsoft/PowerBI-JavaScript/wiki/Preload)
 - [Bootstrap For Better Performance (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Bootstrap-For-Better-Performance)
 - [Accessibility](https://github.com/microsoft/PowerBI-JavaScript/wiki/Accessibility)
+- [Get correlation ID (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Get-correlation-ID)
 
 Reports:
 - [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
