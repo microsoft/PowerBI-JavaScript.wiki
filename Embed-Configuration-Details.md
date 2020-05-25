@@ -256,7 +256,7 @@ For more information about filters visit https://github.com/Microsoft/PowerBI-Ja
 	  contrastMode: models.contrastMode.HighContrast1
 	};
 	```
-	Note that if you supply both a theme and a contrast mode, only the contrast will be applied as they cannot be applied at the same time.
+	> Note: if you supply both a theme and a contrast mode, only the contrast will be applied as they cannot be applied at the same time.
 
 4. **Opening in Edit mode**
 By default the report will loaded in View mode. To open a report in Edit mode, pass viewMode parameter as Edit and give relevant permissions.
@@ -286,7 +286,7 @@ By default the report will loaded in View mode. To open a report in Edit mode, p
 
 	All - Allows everything.
 
-	Note: permission passed in Load configuration works only if Embed Token acquired with relevant privileges.
+	> Note: permission passed in Load configuration works only if Embed Token acquired with relevant privileges.
 
 
 	### Switching between View and Edit mode
