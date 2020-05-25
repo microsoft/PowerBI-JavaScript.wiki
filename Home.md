@@ -2,7 +2,7 @@ Welcome to the PowerBI-JavaScript wiki!
 
 Embed:
 - [Embedding Basics](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics)
-- [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details)
+- [Embed Configuration Details (NEW Panes)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details)
 - [Create Report In Embed View](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Create-Report-in-Embed-View)
 - [Service Configuration](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Service-Details)
 - [Phased Embedding](https://github.com/microsoft/PowerBI-JavaScript/wiki/Phased-Embedding)
