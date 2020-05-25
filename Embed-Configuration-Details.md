@@ -86,7 +86,7 @@ All of the panes in Power BI reports can be controlled with a single object:
 		}
 	};
     ```
-    >> Note: This object is replacing the bookmarksPaneEnabled, filterPaneEnabled and navContentPaneEnabled properties, please avoid using them together.
+    > Note: This object is replacing the bookmarksPaneEnabled, filterPaneEnabled and navContentPaneEnabled properties, please avoid using them together.
 
     Supported values:
 
