@@ -43,9 +43,7 @@ component.setComponentTabIndex(0);
 
 ## Keyboard shortcuts in Power BI Embedded
 
-Keyboard shortcuts are helpful for moving around in Power BI reports using a keyboard.
-
-After focusing on the embedded report you can press `Shift + ?` to show keyboard shortcuts.
+To show keyboard shortcuts, focus on the embedded report and press `Shift + ?`.
 
 [See more keyboard shortcuts in Power BI](https://go.microsoft.com/fwlink/?linkid=2110077)
 
