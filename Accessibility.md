@@ -41,6 +41,14 @@ component.setComponentTabIndex(0);
 
 [Learn more about the tab index attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/tabindex)
 
+## Keyboard shortcuts in Power BI Embedded
+
+Keyboard shortcuts are helpful for moving around in Power BI reports using a keyboard.
+
+After focusing on the embedded report you can press `Shift + ?` to show keyboard shortcuts.
+
+[See more keyboard shortcuts in Power BI](https://go.microsoft.com/fwlink/?linkid=2110077)
+
 ## High contrast mode
 In order to enable users who may have visual or physical impairments to benefit from your reports, you can  set your embedded reports to use a high contrast theme.
 
