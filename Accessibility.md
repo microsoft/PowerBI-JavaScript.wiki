@@ -72,3 +72,7 @@ export declare enum ContrastMode {
 The default is *None*.
 
 **Important:** if both a theme and a contrast mode are provided, only the contrast mode will be applied. This is because both cannot be applied at the same time.
+
+## Next steps
+
+[Design Power BI reports for accessibility](https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-creating-reports)
