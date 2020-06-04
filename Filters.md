@@ -236,10 +236,10 @@ const includeExcludeFilter: models.IIncludeExcludeFilter = {
 ```
 
 ## Differences between the types of filters
-- Basic filters have a single operator with one or more values  
+- Basic filters have a single operator with one or more values.
 - Advanced filters have a single logical operator and accept one or two conditions that have their own operator and value.  
 - Relative Date filters have a single logical operator, time units counter, time unit type and include today field.  
-- Relative Time filters have a single logical operator, time units counter and time unit type.  
+- Relative Time filters have a single logical operator, time units counter and time unit type.  
 - Top N filters have a single operator and item counter for the amount of items to display.  
 - Include/Exclude filters have values (data points) to include or exclude.  
 
