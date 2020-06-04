@@ -42,7 +42,7 @@ export enum FilterType {
   Advanced = 0,
   Basic = 1,
   Unknown = 2,
-  IncludeExclude = 3,
+  IncludeExclude = 3 // currently not supported,
   RelativeDate = 4,
   TopN = 5,
   Tuple = 6,
@@ -122,10 +122,10 @@ Removing filters:
 visual.removeFilters();
 ```
 
-Visual level filter supports the following types: IBasicFilter | IAdvancedFilter | IRelativeDateFilter  | IRelavtieTimeFilter| ITopNFilter | IIncludeExcludeFilter. see samples below for more information.
+Visual level filter supports the following types: IBasicFilter | IAdvancedFilter | IRelativeDateFilter  | IRelavtieTimeFilter | ITopNFilter | IIncludeExcludeFilter. see samples below for more information.
 
 ```
-export type VisualFilterTypes = IBasicFilter | IAdvancedFilter | IRelativeDateFilter | IRelavtieTimeFilter | IRelavtieTimeFilter| ITopNFilter | IIncludeExcludeFilter;
+export type VisualFilterTypes = IBasicFilter | IAdvancedFilter | IRelativeDateFilter | IRelavtieTimeFilter | ITopNFilter | IIncludeExcludeFilter;
 ```
 
 > Note: Setting and getting the filter applied by a slicer programmatically, is currently not available.
@@ -179,9 +179,9 @@ const relativeDateFilter: pbi.models.IRelativeDateFilter = {
     table: "Sales",
     column: "OrderDate"
   },
-  operator: pbi.models.RelativeDateOperators.InLast,
+  operator: 0 // pbi.models.RelativeDateOperators.InLast,
   timeUnitsCount: 30,
-  timeUnitType: pbi.models.RelativeDateFilterTimeUnit.Days,
+  timeUnitType: 0 // pbi.models.RelativeDateFilterTimeUnit.Days,
   includeToday: true,
   filterType: 4 // pbi.models.FilterType.RelativeDate
 };
@@ -194,9 +194,9 @@ const relativeTimeFilter: pbi.models.IRelativeTimeFilter = {
     table: "Sales",
     column: "OrderDate"
   },
-  operator: pbi.models.RelativeDateOperators.InLast,
+  operator: 0 // pbi.models.RelativeDateOperators.InLast,
   timeUnitsCount: 12,
-  timeUnitType: pbi.models.RelativeDateFilterTimeUnit.Hours,
+  timeUnitType: 8 // pbi.models.RelativeDateFilterTimeUnit.Hours,
   filterType: 7 // pbi.models.FilterType.RelativeTime
 };
 ```
@@ -236,11 +236,12 @@ const includeExcludeFilter: models.IIncludeExcludeFilter = {
 ```
 
 ## Differences between the types of filters
-- Basic filters have a single operator with one or more values
-- Advanced filters have a single logical operator and accept one or two conditions that have their own operator and value.
-- Relative Date filters have a single logical operator, time units counter, time unit type and include today field. 
-- Top N filters have a single operator and item counter for the amount of items to display.
-- Include/Exclude filters have values (data points) to include or exclude
+- Basic filters have a single operator with one or more values  
+- Advanced filters have a single logical operator and accept one or two conditions that have their own operator and value.  
+- Relative Date filters have a single logical operator, time units counter, time unit type and include today field.  
+- Relative Time filters have a single logical operator, time units counter and time unit type.  
+- Top N filters have a single operator and item counter for the amount of items to display.  
+- Include/Exclude filters have values (data points) to include or exclude.  
 
 There is a constructor function for each type: `pbi.models.BasicFilter`, `pbi.models.AdvancedFilter`, `pbi.models.RelativeDate`, `pbi.models.TopN` and `pbi.models.IncludeExclude`, which help with the creation of these objects.
 
