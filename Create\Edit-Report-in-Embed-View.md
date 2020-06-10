@@ -73,7 +73,7 @@ Works if you
 await report.save();
 ```
 
-## Save report
+## Check if the report is saved
 
 Call report.isSaved to check if the report is saved.
 Using this method can help customers to avoid losing unsaved changes.
