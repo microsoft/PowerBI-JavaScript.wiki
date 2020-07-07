@@ -318,7 +318,7 @@ Further details about slicers sync can be found in the [slicers documentation](h
 
 # Limitations
 
-- The [hierarchy slicer](https://appsource.microsoft.com/en-us/product/power-bi-visuals/WA104380820?tab=Overview) is not yet supported.
+- The native hierarchy slicer is not yet supported.
 - Native slicers support only single filter.
 - Calling setSlicerState on a visual which is not a slicer will return a rejected promise with an error: “Operation works on slicers only”.
 
