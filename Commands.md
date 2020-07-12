@@ -114,7 +114,7 @@ Use the updateSettings method to update the added items when the report is loade
 4)    Listen on the commandTriggered event by using report.on and implement an event handler.
 
 ```javascript
-    report.on(“commandTriggered”, function(command) {
+    report.on("commandTriggered", function(event) {
         // Handler code
     });
 ```
