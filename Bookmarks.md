@@ -74,11 +74,30 @@ To apply a bookmark on report load please read [Embed-Configuration-Details](htt
         bookmarksPaneEnabled: true
     });
 
+    // Show bookmarks navigation pane with the new panes object
+    report.bookmarksManager.updateSettings({
+        panes: {
+            bookmarks: {
+                visible: true
+            }
+        }
+    });
+
     // Hide bookmarks navigation pane
     report.bookmarksManager.updateSettings({
         bookmarksPaneEnabled: false
     });
+
+    // Hideb ookmarks navigation pane with the new panes object
+    report.bookmarksManager.updateSettings({
+        panes: {
+            bookmarks: {
+                visible: false
+            }
+        }
+    });
 ```
+> Note: bookmarksPaneEnabled will be replaced by the new panes object, please avoid using them together.
 
 #### Enter/Exit bookmarks presentation mode.
 
