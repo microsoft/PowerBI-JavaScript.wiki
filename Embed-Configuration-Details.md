@@ -52,7 +52,9 @@ There are additional properties `settings`, `pageName`, and `filters`.
 ### Settings
 
 1. **Panes**
-All of the panes in Power BI reports can be controlled with a single object:
+
+    All of the panes in Power BI reports can be controlled with a single object:
+
     ```javascript
 	var embedConfig = {
 		...
@@ -96,7 +98,25 @@ All of the panes in Power BI reports can be controlled with a single object:
     | syncSlicers    |     ✔️     |      ❌     |
     | visualizations |       ✔️   |     ✔️      |
 
-2. **Filter Pane**
+2. **Bars**
+
+    The visibility of the action bar can be controller with the bars object.
+    > Note: this is only supported in edit mode.
+
+    ```javascript
+	var embedConfig = {
+		...
+		settings: {
+			bars:{
+				actionBar: {
+					visible: true
+				}
+			}
+		}
+	};
+    ```
+
+3. **Filter Pane**
 
 	FilterPane is enabled/visible by default but can be disabled/hidden by adding the attribute on the element or specifying the setting in the embed configuration:
 
@@ -112,10 +132,10 @@ All of the panes in Power BI reports can be controlled with a single object:
 		}
 	};
 	```
-> Note: filterPaneEnabled will be replaced with the new panes object, please avoid using them together.
+    > Note: filterPaneEnabled will be replaced with the new panes object, please avoid using them together.
 
 
-3. **Page Navigation**
+4. **Page Navigation**
 
 	Page navigation is enabled/visible by default but can be disabled/hidden by adding the attribute on the element or specifying the setting in the embed configuration:
 
@@ -131,9 +151,9 @@ All of the panes in Power BI reports can be controlled with a single object:
 		}
 	};
 	```    
-> Note: navContentPaneEnabled will be replaced with the new panes object, please avoid using them together.
+    > Note: navContentPaneEnabled will be replaced with the new panes object, please avoid using them together.
 
-4. **Locale Settings**
+5. **Locale Settings**
 
 	Locale settings are used to define the language and the formatting of the embedded report/dashboard. 
 **language** defines the language that powerBI uses for localization.
@@ -151,7 +171,7 @@ All of the panes in Power BI reports can be controlled with a single object:
 	};
 	```
 
-5. **Apply Bookmark on load**
+6. **Apply Bookmark on load**
 Using bookmark on load feature you can apply a bookmark by name or by bookmark state.
 Applying a bookmark by name assumes you have a bookmark with the given name saved in your report.
 bookmark parameter is of type IApplyBookmarkRequest, which is defined as follows:
@@ -188,7 +208,7 @@ bookmark parameter is of type IApplyBookmarkRequest, which is defined as follows
 	};
 	```
 
-6. **Transparent Background**
+7. **Transparent Background**
 By default, report background is white with gray margins.
 If default background does not look good into your application, use transparent background settings as follows:
 
