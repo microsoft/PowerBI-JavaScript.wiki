@@ -58,6 +58,11 @@ buttonClicked
          title?: string
          type?: string (type of button)
          bookmark?: string
+
+visualRendered
+       Raised when a visual is rendered
+       Contains:
+         name: string
 ```
 
 Dashboards
