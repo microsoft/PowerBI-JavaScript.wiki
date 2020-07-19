@@ -132,7 +132,7 @@ There are additional properties `settings`, `pageName`, and `filters`.
 		}
 	};
 	```
-    > Note: filterPaneEnabled will be replaced with the new panes object, please avoid using them together.
+    > Note: filterPaneEnabled will be replaced by the new panes object, please avoid using them together.
 
 
 4. **Page Navigation**
@@ -151,7 +151,7 @@ There are additional properties `settings`, `pageName`, and `filters`.
 		}
 	};
 	```    
-    > Note: navContentPaneEnabled will be replaced with the new panes object, please avoid using them together.
+    > Note: navContentPaneEnabled will be replaced by the new panes object, please avoid using them together.
 
 5. **Locale Settings**
 
