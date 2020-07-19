@@ -51,8 +51,6 @@ There are additional properties `settings`, `pageName`, and `filters`.
 
 ### Settings
 
-All settings can be provided as attributes prefixed with `powerbi-settings-` on the containing HTML element.
-
 1. **Panes**
 All of the panes in Power BI reports can be controlled with a single object:
     ```javascript
@@ -86,19 +84,17 @@ All of the panes in Power BI reports can be controlled with a single object:
 		}
 	};
     ```
-    > Note: This object is replacing the bookmarksPaneEnabled, filterPaneEnabled and navContentPaneEnabled properties, please avoid using them together.
-
     Supported values:
 
     |                |     Visible     |     Expanded      | 
     |----------------|:---: |:---: |
     | bookmarks      |   ✔️       |      ❌     |  
-    | fields         |    ❌      |   ✔️        |  
+    | fields         |    ✔️       |   ✔️        |  
     | filters        |   ✔️       |      ✔️     | 
     | pageNavigation |      ✔️    |    ❌       | 
     | selection      |    ✔️      |     ❌      |
     | syncSlicers    |     ✔️     |      ❌     |
-    | visualizations |       ❌   |     ✔️      |
+    | visualizations |       ✔️   |     ✔️      |
 
 2. **Filter Pane**
 
@@ -116,6 +112,8 @@ All of the panes in Power BI reports can be controlled with a single object:
 		}
 	};
 	```
+> Note: filterPaneEnabled will be replaced with the new panes object, please avoid using them together.
+
 
 3. **Page Navigation**
 
@@ -132,7 +130,9 @@ All of the panes in Power BI reports can be controlled with a single object:
 			navContentPaneEnabled: false
 		}
 	};
-	```
+	```    
+> Note: navContentPaneEnabled will be replaced with the new panes object, please avoid using them together.
+
 4. **Locale Settings**
 
 	Locale settings are used to define the language and the formatting of the embedded report/dashboard. 
