@@ -60,7 +60,7 @@ buttonClicked
          bookmark?: string
 
 visualRendered
-       Raised when a visual is rendered
+       Raised when a visual is rendered (requires setting visualRenderedEvents to true in the settings object)
        Contains:
          name: string
 ```
