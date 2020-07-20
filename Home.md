@@ -33,6 +33,7 @@ Reports:
 - [Overriding Error Experience](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Overriding-Error-Experience)
 - [Apply Report Themes](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes)
 - [Page Operations (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Page-Operations)
+- [Persistent Filters (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Persistent-Filters)
 
 Visuals:
 - [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
