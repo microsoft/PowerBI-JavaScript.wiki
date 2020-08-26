@@ -1,3 +1,4 @@
+
 powerbi.bootstrap is a method introduced in version 2.9.0 to help developers embed Power BI entities faster and get better performance.
 
 To embed a report using `powerbi.embed` parameters like: reportId, embedURL, accessToken, and more are needed.
@@ -35,7 +36,7 @@ Config parameters:
 - type (required): the type of the entity you want to embed: 'report', 'dashboard', 'tile', 'qna', 'visual'.
 - hostname: if you do not have embedURL yet, you may prodivde hostname. hostname is the domain name of embed URL.
 - embedUrl: same embed URL you will provide later to powerbi.embed.
-- settings: to embed the report in mobile layout or to provide a locale (language), include these parameters in the settings.
+- settings: to embed the report in mobile layout or to provide a locale (language), include these parameters in the initial settings.
 
 > Note: It is recommended to provide embedUrl or hostname.
 For example, if the embed url is 'https://app.powerbi.com/reportEmbed' then hostname is 'https://app.powerbi.com/'.
@@ -72,8 +73,23 @@ To bootstrap for embedding a report with hostname only:
 powerbi.bootstrap(
         reportContainerDivElement,
         {
-            type: 'dashboard',
+            type: 'report',
             hostname: "https://app.powerbi.com"
+        }
+    );
+```
+
+To bootstrap for embedding a report with mobile layout:
+
+```javascript
+powerbi.bootstrap(
+        reportContainerDivElement,
+        {
+            type: 'report',
+            hostname: "https://app.powerbi.com",
+            settings: {
+	            layoutType: models.LayoutType.MobilePortrait
+            }
         }
     );
 ```
