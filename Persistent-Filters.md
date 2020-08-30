@@ -20,7 +20,8 @@ The persistent filters feature allows end users to retain their report state (in
         };
     ```
 
-The report will be loaded with the latest user's report state (if exists). The user's report state is automatically saved after 60 secondes, without any change.
+The report will be loaded with the latest user's report state (if exists). The user's report state is automatically saved after 60 seconds, without any change.
+> **Note:** Only updates to existed filters will be saved. New filters, added by the `setFilters` API, won't be saved.
 
 ### Persistent filters APIs
 
