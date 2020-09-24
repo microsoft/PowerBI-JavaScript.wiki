@@ -1,4 +1,5 @@
 By using bookmarks in Power BI, you can capture the current configured view of a report page, including filtering and the state of visuals.
+> **Note:** For personal bookmarks see [here](https://github.com/microsoft/PowerBI-JavaScript/wiki/Personal-Bookmarks).
 
 ## Bookmarks in Power BI
 
