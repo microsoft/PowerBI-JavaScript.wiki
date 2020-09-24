@@ -1,5 +1,3 @@
-# Personal Bookmarks
-
 The personal bookmarks feature allows end users to save and apply bookmarks with saved report state (including filters, slicers, and other data view changes). Those bookmarks will be available only for the user who created them and won't need write permissions for the report.
 
 ## Enabling personal bookmarks
