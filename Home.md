@@ -34,6 +34,7 @@ Reports:
 - [Apply Report Themes](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes)
 - [Page Operations (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Page-Operations)
 - [Persistent Filters (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Persistent-Filters)
+- [Personal Bookmarks (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Personal-Bookmarks)
 
 Visuals:
 - [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
