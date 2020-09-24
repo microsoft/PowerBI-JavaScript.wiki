@@ -97,6 +97,7 @@ There are additional properties `settings`, `pageName`, and `filters`.
     | selection      |    ✔️      |     ❌      |
     | syncSlicers    |     ✔️     |      ❌     |
     | visualizations |       ✔️   |     ✔️      |
+    > Note: To show personal bookmarks under bookmarks pane, see [here](https://github.com/microsoft/PowerBI-JavaScript/wiki/Personal-Bookmarks).
 
 2. **Bars**
 
