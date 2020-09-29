@@ -32,6 +32,7 @@ Reports:
 - [Visual header visibility](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Visual-header-visibility)
 - [Overriding Error Experience](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Overriding-Error-Experience)
 - [Apply Report Themes](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes)
+- [Link Clicked Event (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Link-Clicked-Event)
 - [Page Operations (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Page-Operations)
 - [Persistent Filters (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Persistent-Filters)
 - [Personal Bookmarks (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Personal-Bookmarks)
