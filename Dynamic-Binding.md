@@ -40,6 +40,6 @@ var report = powerbi.embed(embedContainer, config);
 ### Limitations and considerations
 
 - The dynamically selected dataset must have the same data schema used in the report.
-- When embedding for your organization, you'll need to generate an [embed token](https://docs.microsoft.com/en-us/rest/api/power-bi/embedtoken/generatetoken) using the new API.
-- When embedding for customers, the user has to have permissions for both the report and dataset.
+- When embedding for customers, you'll need to generate an [embed token](https://docs.microsoft.com/en-us/rest/api/power-bi/embedtoken/generatetoken) using the new API.
+- When embedding for your organization, the user has to have permissions for both the report and dataset.
 - Only the new workspaces are supported. The report and datasets must be inside a [new workspace](https://docs.microsoft.com/en-us/power-bi/service-new-workspaces).
