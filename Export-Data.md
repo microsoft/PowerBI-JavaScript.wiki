@@ -2,7 +2,7 @@ By using export data API you can export data from visualizations in CSV format.
 
 ## Export Data in Power BI
 
-To read about export data in powerbi.com please refer to [Export Data Documentation](https://docs.microsoft.com/en-us/power-bi/power-bi-visualization-export-data)
+To read about export data in powerbi.com please refer to [Export Data Documentation](https://docs.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-export-data)
 
 ## Export Data API
 
