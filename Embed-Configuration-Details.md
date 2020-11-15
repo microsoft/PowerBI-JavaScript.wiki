@@ -124,8 +124,10 @@ There are additional properties `settings`, `pageName`, and `filters`.
             embedUrl: embedUrl + "&actionBarEnabled=true"
 	};
     ```
-    > Note: For action bar in view mode it’s recommended to enable `UserStateReadWriteAll` permissions to your Azure AD application. 
-      This permission is required to allow end users to favorite the report and in order to enable [personal bookmarks](https://github.com/microsoft/PowerBI-JavaScript/wiki/Personal-Bookmarks) and [persistent filters](https://github.com/microsoft/PowerBI-JavaScript/wiki/Persistent-Filters).
+    > Note: In view mode the action bar is only supported for "Embed for your organization".
+    > 
+    > For action bar in view mode it’s recommended to enable `UserStateReadWriteAll` permissions to your Azure AD application. 
+    > This permission is required to allow end users to favorite the report and in order to enable [personal bookmarks](https://github.com/microsoft/PowerBI-JavaScript/wiki/Personal-Bookmarks) and [persistent filters](https://github.com/microsoft/PowerBI-JavaScript/wiki/Persistent-Filters).
 
 3. **Filter Pane**
 
