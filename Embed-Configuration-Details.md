@@ -101,8 +101,7 @@ There are additional properties `settings`, `pageName`, and `filters`.
 
 2. **Bars**
 
-    The visibility of the action bar can be controller with the bars object.
-    > Note: this is only supported in edit mode.
+    The visibility of the action bar can be controlled with the bars object.
 
     ```javascript
 	var embedConfig = {
@@ -116,6 +115,17 @@ There are additional properties `settings`, `pageName`, and `filters`.
 		}
 	};
     ```
+
+    Alternatively, in view mode, it is also possible to use the actionBarEnabled url parameter:
+
+    ```javascript
+	var embedConfig = {
+		...
+            embedUrl: embedUrl + "&actionBarEnabled=true"
+	};
+    ```
+    > Note: For action bar in view mode it’s recommended to enable `UserStateReadWriteAll` permissions to your Azure AD application. 
+      This permission is required to allow end users to favorite the report and in order to enable [personal bookmarks](https://github.com/microsoft/PowerBI-JavaScript/wiki/Personal-Bookmarks) and [persistent filters](https://github.com/microsoft/PowerBI-JavaScript/wiki/Persistent-Filters).
 
 3. **Filter Pane**
 
