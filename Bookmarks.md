@@ -8,6 +8,7 @@ To read about bookmarks in Power BI please refer to [Bookmarks Documentation](ht
 ## Bookmarks API
 
 In embedded report, developers can:
+
 - Get a list of bookmarks.
 - Apply a bookmark on report load or during session.
 - Reload a report without a bookmark applied.
@@ -16,6 +17,7 @@ In embedded report, developers can:
 - Enter/Exit bookmarks presentation mode.
 
 In addition, developers can:
+
 - Capture and get a current view as a bookmark object.
 - Apply a captured bookmark state on report load or during a session.
 
@@ -34,11 +36,12 @@ displayName: a display name which will appear in a bookmarks navigation pane.
 state: a Base64 serialization of a bookmark state. You can save it and apply it back to the report using bookmarksManager.applyState method.
 
 ### Apply bookmark on load
+
 To apply a bookmark on report load please read [Embed-Configuration-Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details)
 
 ### Code Samples
 
-#### Get a list of bookmarks.
+#### Get a list of bookmarks
 
 ```javascript
     // Get a list of bookmarks
@@ -52,13 +55,13 @@ To apply a bookmark on report load please read [Embed-Configuration-Details](htt
     report.bookmarksManager.apply("Bookmark1234");
 ```
 
-#### Reload a report without a bookmark applied.
+#### Reload a report without a bookmark applied
 
 ```javascript
     report.reload();
 ```
 
-#### Capture the event of bookmark applied.
+#### Capture the event of bookmark applied
 
 ```javascript
     // Listen on bookmark applied event and log the applied bookmark name to browser console.
@@ -67,7 +70,7 @@ To apply a bookmark on report load please read [Embed-Configuration-Details](htt
     });
 ```
 
-#### Show/Hide the bookmarks navigation pane.
+#### Show/Hide the bookmarks navigation pane
 
 ```javascript
     // Show bookmarks navigation pane
@@ -98,9 +101,10 @@ To apply a bookmark on report load please read [Embed-Configuration-Details](htt
         }
     });
 ```
+
 > Note: bookmarksPaneEnabled will be replaced by the new panes object, please avoid using them together.
 
-#### Enter/Exit bookmarks presentation mode.
+#### Enter/Exit bookmarks presentation mode
 
 ```javascript
     // Enter presentation mode
@@ -110,20 +114,37 @@ To apply a bookmark on report load please read [Embed-Configuration-Details](htt
     report.bookmarksManager.play(models.BookmarksPlayMode.Off);
 ```
 
-#### Capture and get a current view as a bookmark object, and apply it back on the current session.
+#### Capture and get a current view as a bookmark object, and apply it back on the current session
 
 A captured state can be saved in application database, and can be applied back on a report in different sessions.
 Managing permissions and usage of the new bookmark is done by the application.
 
+##### Capture bookmark options
+
+```typescript
+    interface ICaptureBookmarkOptions {
+        personalizeVisuals?: boolean;
+    }
+```
+
+If you want to capture [personalize visuals](https://docs.microsoft.com/en-us/power-bi/consumer/end-user-personalize-visuals) changes as part of the bookmark state, you will need to call `capture` with `personalizeVisuals = true`.
+
+##### Capture bookmark 
+
 ```javascript
     // Capture the current view
     let capturedBookmark = report.bookmarksManager.capture();
+    // OR
+    let capturedBookmarkWithPersonalizeVisuals = report.bookmarksManager.capture({
+        personalizeVisuals: true
+    });
+```
 
+##### Apply captured bookmark state
+
+```javascript
     // Applied previously captured state
     report.bookmarksManager.applyState(capturedBookmark.state);
 ```
 
 **Important:** When using the bookmark APIs, changes to the report may cause an error or an unexpected result. For example, changes to the report may include removing report filters. To avoid errors in this example, the corresponding filters cards should be present. Instead of removing the filters you should set their values to “all”. If you don’t know which filters were deleted or changed, you can recapture the bookmark after the changes to the report were applied.
-
-
-
