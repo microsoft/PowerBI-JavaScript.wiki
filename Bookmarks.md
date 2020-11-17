@@ -119,7 +119,16 @@ To apply a bookmark on report load please read [Embed-Configuration-Details](htt
 A captured state can be saved in application database, and can be applied back on a report in different sessions.
 Managing permissions and usage of the new bookmark is done by the application.
 
-##### Capture bookmark options
+##### Capture bookmark 
+
+```javascript
+    // Capture the current view
+    let capturedBookmark = report.bookmarksManager.capture();
+```
+
+**Capture personalize visuals**
+
+If you want to capture [personalize visuals](https://docs.microsoft.com/en-us/power-bi/consumer/end-user-personalize-visuals) changes as part of the bookmark state, you will need to call `capture` and pass `true` for the `personalizeVisuals` option.
 
 ```typescript
     interface ICaptureBookmarkOptions {
@@ -127,14 +136,8 @@ Managing permissions and usage of the new bookmark is done by the application.
     }
 ```
 
-If you want to capture [personalize visuals](https://docs.microsoft.com/en-us/power-bi/consumer/end-user-personalize-visuals) changes as part of the bookmark state, you will need to call `capture` with `personalizeVisuals = true`.
-
-##### Capture bookmark 
-
 ```javascript
-    // Capture the current view
-    let capturedBookmark = report.bookmarksManager.capture();
-    // OR
+    // Capture the current view with personalize visuals
     let capturedBookmarkWithPersonalizeVisuals = report.bookmarksManager.capture({
         personalizeVisuals: true
     });
