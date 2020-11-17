@@ -126,7 +126,7 @@ Managing permissions and usage of the new bookmark is done by the application.
     let capturedBookmark = report.bookmarksManager.capture();
 ```
 
-##### Capture bookmark with personalize visuals**
+##### Capture bookmark with personalize visuals
 
 If you want to capture [personalize visuals](https://docs.microsoft.com/en-us/power-bi/consumer/end-user-personalize-visuals) changes as part of the bookmark state, you will need to call `capture` and pass `true` for the `personalizeVisuals` option.
 
