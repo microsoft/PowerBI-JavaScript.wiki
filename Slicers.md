@@ -1,3 +1,7 @@
+| :information_source:  This wiki has been deprecated
+|:-----------------------------------------|
+All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [Control report slicers](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/control-report-slicers). |
+
 Using slicer APIs, You can get and set slicers state. In addition, you can use load config to change the slicer state when loading a report.
 
 You may want to read the [slicer documentation](https://docs.microsoft.com/en-us/power-bi/power-bi-visualization-slicers) about using slicers in Power BI.

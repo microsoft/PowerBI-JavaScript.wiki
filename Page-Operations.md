@@ -1,3 +1,7 @@
+| :information_source:  This wiki has been deprecated
+|:-----------------------------------------|
+All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [Add or delete a report page](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/page-operations). |
+
 With page operations API you can add and delete pages from a report during an embed session.
 ## Add Page
 Add a new page to the report.

@@ -1,3 +1,7 @@
+| :information_source:  This wiki has been deprecated
+|:-----------------------------------------|
+All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [Accessibility for your embedded solution](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/accessibility). |
+
 When working with Power BI, consider making your reports accessible for different types of users who may interact with your reports.
 
 ## Title and tab index

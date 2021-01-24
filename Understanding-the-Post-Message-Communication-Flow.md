@@ -1,3 +1,7 @@
+| :information_source:  This wiki has been deprecated
+|:-----------------------------------------|
+All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set. |
+
 Although `powerbi-client` is bundled as a single script for ease of use, there are 4 other dependent libraries that enable familiar Promise-based programming style for communication across windows:
 
 1. [window-post-message-proxy](https://github.com/Microsoft/window-post-message-proxy)

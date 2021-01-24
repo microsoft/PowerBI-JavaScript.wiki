@@ -1,4 +1,8 @@
-﻿﻿﻿﻿﻿﻿﻿﻿Each Power BI report is built based on an existing dataset that defines the data schema used in the report visuals.
+﻿﻿| :information_source:  This wiki has been deprecated
+|:-----------------------------------------|
+All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [Bind datasets dynamically to a report](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/bind-report-datasets). |
+
+﻿﻿﻿﻿﻿﻿Each Power BI report is built based on an existing dataset that defines the data schema used in the report visuals.
 
 If you have multiple datasets with the same data schema, a report built on this data schema, can connect dynamically to each dataset to display different insights depending on your needs.
 

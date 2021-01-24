@@ -1,3 +1,7 @@
+| :information_source:  This wiki has been deprecated
+|:-----------------------------------------|
+All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [How to troubleshoot and debug your embedding code](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/troubleshoot-and-debug). |
+
 ## Getting the IError object from 'error' event
 The process of debugging & troubleshooting the embedded parts of your application, while developing or on a production application, starts with 'error' events.
 An 'error' event is fired when an error occurs on the loading or rendering process.<br>

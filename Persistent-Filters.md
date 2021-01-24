@@ -1,3 +1,7 @@
+| :information_source:  This wiki has been deprecated
+|:-----------------------------------------|
+All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [Enable persistent filters](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/enable-persistent-filters). |
+
 The persistent filters feature allows end users to retain their report state (including filters, slicers, and other data view changes). When the report is opened by the user, it's loaded with the programmed report state. The report state is shared across Power BI service, mobile, and embed scenarios.
 
 > **Note:** To reset the persistent filters in an embed scenario, you'll need to implement a button and use the reset persistent filters API.

@@ -1,3 +1,7 @@
+| :information_source:  This wiki has been deprecated
+|:-----------------------------------------|
+All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [How to handle events](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/handle-events). |
+
 An embedded component will emit events after a command invoked on it has been executed and the operation has completed.  These commands could be sent programmatically through the SDK or from the user directly interacting with the report.
 
 For example, a user can manually change pages by using the built-in page navigation and clicking on the buttons, or you can programmatically change the page by sending the correct postMessage.  In both cases a `pageChanged` event will occur.  The events are simulated and emitted from the containing DOM element so you can use the framework of your choice to bind to these.

@@ -1,3 +1,7 @@
+| :information_source:  This wiki has been deprecated
+|:-----------------------------------------|
+All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [Personalize a report layout](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/custom-layout). |
+
 Use custom layout to embed a report with different layout than in original report.
 Defining a new layout varies between defining only a page size, or controlling visual sizes, position and visibility.
 

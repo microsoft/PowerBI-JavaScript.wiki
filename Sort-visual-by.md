@@ -1,3 +1,7 @@
+| :information_source:  This wiki has been deprecated
+|:-----------------------------------------|
+All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [Sort a visual by a target data field](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/sort-visuals-by). |
+
 Use sortBy API to sort the target visual by one of its data fields
 
 By using sort visual by API you can sort a single visual by one of its data fields, and control the direction of the sort.

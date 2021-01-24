@@ -1,3 +1,7 @@
+| :information_source:  This wiki has been deprecated
+|:-----------------------------------------|
+All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [Use preload to reduce load time](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/preload). |
+
 Use preload to reduce the load time of your embedded content, when your embedded content is in a different page.
 
 ```powerbi.preload()``` is used to the download the necessary scripts prior to embedding your content.

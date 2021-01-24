@@ -1,3 +1,7 @@
+| :information_source:  This wiki has been deprecated
+|:-----------------------------------------|
+All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [Apply report themes](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/apply-report-themes). |
+
 ## Background
 
 Power BI gives the ability to apply a style theme to your entire report, such as corporate colors, seasonal coloring, or other custom styles. When you apply a Report Theme, all visuals in your report use the style from your selected theme. You will find additional information about the feature in this document: [Use Report Themes in Power BI Desktop](https://docs.microsoft.com/en-us/power-bi/desktop-report-themes).

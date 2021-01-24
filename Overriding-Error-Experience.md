@@ -1,3 +1,7 @@
+| :information_source:  This wiki has been deprecated
+|:-----------------------------------------|
+All our Client APIs documentation and references can be found in the new [Power BI embedded analytics Client APIs](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/) documentation set.<br>For the content of this article see [Override default error messages](https://docs.microsoft.com/en-us/javascript/api/overview/powerbi/override-error-messages). |
+
 ## Overriding Error messages
 You can now hide default error messages on Embedded reports and show your own error message on top of the iframe.
 You should use this feature if you want to show your own custom errors that fit your app design instead of the default errors currently available.<br>
