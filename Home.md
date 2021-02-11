@@ -15,8 +15,8 @@ Embed:
 - [Dynamic binding](https://github.com/microsoft/PowerBI-JavaScript/wiki/Dynamic-Binding)
 - [Preload](https://github.com/microsoft/PowerBI-JavaScript/wiki/Preload)
 - [Bootstrap For Better Performance](https://github.com/microsoft/PowerBI-JavaScript/wiki/Bootstrap-For-Better-Performance)
-- [Accessibility (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Accessibility)
-- [Correlation ID (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Get-correlation-ID)
+- [Accessibility](https://github.com/microsoft/PowerBI-JavaScript/wiki/Accessibility)
+- [Correlation ID](https://github.com/microsoft/PowerBI-JavaScript/wiki/Get-correlation-ID)
 
 Reports:
 - [Update Settings](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Update-Settings)
