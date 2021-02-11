@@ -6,7 +6,7 @@ Welcome to the PowerBI-JavaScript wiki!
 
 Embed:
 - [Embedding Basics](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embedding-Basics)
-- [Embed Configuration Details (NEW Panes)](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details)
+- [Embed Configuration Details](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Configuration-Details)
 - [Create and Edit Report In Embed View](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Create-and-Edit-Report-in-Embed-View)
 - [Service Configuration](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Service-Details)
 - [Phased Embedding](https://github.com/microsoft/PowerBI-JavaScript/wiki/Phased-Embedding)
@@ -36,16 +36,16 @@ Reports:
 - [Visual header visibility](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Visual-header-visibility)
 - [Overriding Error Experience](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Overriding-Error-Experience)
 - [Apply Report Themes](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Apply-Report-Themes)
-- [Link Clicked Event (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Link-Clicked-Event)
-- [Page Operations (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Page-Operations)
-- [Persistent Filters (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Persistent-Filters)
-- [Personal Bookmarks (NEW)](https://github.com/microsoft/PowerBI-JavaScript/wiki/Personal-Bookmarks)
+- [Link Clicked Event](https://github.com/microsoft/PowerBI-JavaScript/wiki/Link-Clicked-Event)
+- [Page Operations](https://github.com/microsoft/PowerBI-JavaScript/wiki/Page-Operations)
+- [Persistent Filters](https://github.com/microsoft/PowerBI-JavaScript/wiki/Persistent-Filters)
+- [Personal Bookmarks](https://github.com/microsoft/PowerBI-JavaScript/wiki/Personal-Bookmarks)
 
 Visuals:
 - [Embed Single Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Embed-Single-Visual)
 - [Get Visuals in a page](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Get-Visuals)
 - [Clone Visual](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Clone-Visual)
-- [Sort Visual by (NEW)](http://github.com/Microsoft/PowerBI-JavaScript/wiki/Sort-Visual-By)
+- [Sort Visual by](http://github.com/Microsoft/PowerBI-JavaScript/wiki/Sort-Visual-By)
 
 Events:
 - [Handling Events](https://github.com/Microsoft/PowerBI-JavaScript/wiki/Handling-Events)
